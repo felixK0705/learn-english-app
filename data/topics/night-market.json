@@ -13,7 +13,8 @@
       "emoji": "🏮",
       "type": "word",
       "ex": "We go to the night market every Friday.",
-      "exZh": "我們每週五都去逛夜市。"
+      "exZh": "我們每週五都去逛夜市。",
+      "icon": "icons/w/night-market/night-market.svg"
     },
     {
       "en": "stall",
@@ -22,7 +23,8 @@
       "emoji": "🏪",
       "type": "word",
       "ex": "That stall sells the best fried chicken cutlets.",
-      "exZh": "那個攤位賣最好吃的炸雞排。"
+      "exZh": "那個攤位賣最好吃的炸雞排。",
+      "icon": "icons/w/night-market/stall.svg"
     },
     {
       "en": "vendor",
@@ -31,7 +33,8 @@
       "emoji": "🧑‍🍳",
       "type": "word",
       "ex": "The vendor was very friendly.",
-      "exZh": "那位攤販非常親切。"
+      "exZh": "那位攤販非常親切。",
+      "icon": "icons/w/night-market/vendor.svg"
     },
     {
       "en": "snack",
@@ -49,7 +52,8 @@
       "emoji": "🍢",
       "type": "word",
       "ex": "Stinky tofu smells strong but tastes great.",
-      "exZh": "臭豆腐聞起來很臭但很好吃。"
+      "exZh": "臭豆腐聞起來很臭但很好吃。",
+      "icon": "icons/w/night-market/stinky-tofu.svg"
     },
     {
       "en": "scallion pancake",
@@ -58,7 +62,8 @@
       "emoji": "🥞",
       "type": "word",
       "ex": "I want a scallion pancake with an egg.",
-      "exZh": "我要一份加蛋的蔥油餅。"
+      "exZh": "我要一份加蛋的蔥油餅。",
+      "icon": "icons/w/night-market/scallion-pancake.svg"
     },
     {
       "en": "potsticker",
@@ -67,7 +72,8 @@
       "emoji": "🥟",
       "type": "word",
       "ex": "I ordered ten potstickers.",
-      "exZh": "我點了十個鍋貼。"
+      "exZh": "我點了十個鍋貼。",
+      "icon": "icons/w/night-market/potsticker.svg"
     },
     {
       "en": "grilled squid",
@@ -76,7 +82,8 @@
       "emoji": "🦑",
       "type": "word",
       "ex": "Grilled squid smells great.",
-      "exZh": "烤魷魚聞起來好香。"
+      "exZh": "烤魷魚聞起來好香。",
+      "icon": "icons/w/night-market/grilled-squid.svg"
     },
     {
       "en": "oyster omelet",
@@ -85,7 +92,8 @@
       "emoji": "🍳",
       "type": "word",
       "ex": "The oyster omelet comes with sweet sauce.",
-      "exZh": "蚵仔煎淋上甜甜的醬。"
+      "exZh": "蚵仔煎淋上甜甜的醬。",
+      "icon": "icons/w/night-market/oyster-omelet.svg"
     },
     {
       "en": "beef noodle soup",
@@ -94,7 +102,8 @@
       "emoji": "🍜",
       "type": "word",
       "ex": "Beef noodle soup is a Taiwanese classic.",
-      "exZh": "牛肉麵是台灣的經典美食。"
+      "exZh": "牛肉麵是台灣的經典美食。",
+      "icon": "icons/w/night-market/beef-noodle-soup.svg"
     },
     {
       "en": "darts",
@@ -112,7 +121,8 @@
       "emoji": "🍗",
       "type": "word",
       "ex": "Popcorn chicken comes with basil.",
-      "exZh": "鹽酥雞會加九層塔。"
+      "exZh": "鹽酥雞會加九層塔。",
+      "icon": "icons/w/night-market/popcorn-chicken.svg"
     },
     {
       "en": "grilled corn",
@@ -121,7 +131,8 @@
       "emoji": "🌽",
       "type": "word",
       "ex": "The grilled corn is brushed with sweet soy sauce.",
-      "exZh": "烤玉米刷上了甜甜的醬油。"
+      "exZh": "烤玉米刷上了甜甜的醬油。",
+      "icon": "icons/w/night-market/grilled-corn.svg"
     },
     {
       "en": "fish ball",
@@ -130,7 +141,8 @@
       "emoji": "🍥",
       "type": "word",
       "ex": "Fish ball soup is light and warm.",
-      "exZh": "魚丸湯清淡又暖和。"
+      "exZh": "魚丸湯清淡又暖和。",
+      "icon": "icons/w/night-market/fish-ball.svg"
     },
     {
       "en": "tea egg",
@@ -139,7 +151,8 @@
       "emoji": "🥚",
       "type": "word",
       "ex": "A tea egg is a simple street snack.",
-      "exZh": "茶葉蛋是簡單的街頭小吃。"
+      "exZh": "茶葉蛋是簡單的街頭小吃。",
+      "icon": "icons/w/night-market/tea-egg.svg"
     },
     {
       "en": "peanut",
@@ -157,7 +170,8 @@
       "emoji": "🍠",
       "type": "word",
       "ex": "Taro balls are chewy and sweet.",
-      "exZh": "芋圓Ｑ彈又香甜。"
+      "exZh": "芋圓Ｑ彈又香甜。",
+      "icon": "icons/w/night-market/taro.svg"
     },
     {
       "en": "mochi",
@@ -166,7 +180,8 @@
       "emoji": "🍡",
       "type": "word",
       "ex": "Peanut mochi is a popular snack.",
-      "exZh": "花生麻糬是受歡迎的點心。"
+      "exZh": "花生麻糬是受歡迎的點心。",
+      "icon": "icons/w/night-market/mochi.svg"
     },
     {
       "en": "hot pot",
@@ -175,7 +190,8 @@
       "emoji": "🍲",
       "type": "word",
       "ex": "We had hot pot after the market.",
-      "exZh": "逛完夜市我們去吃火鍋。"
+      "exZh": "逛完夜市我們去吃火鍋。",
+      "icon": "icons/w/night-market/hot-pot.svg"
     },
     {
       "en": "sauce",
@@ -184,7 +200,8 @@
       "emoji": "🥫",
       "type": "word",
       "ex": "Do you want sweet sauce on top?",
-      "exZh": "你要在上面淋甜醬嗎？"
+      "exZh": "你要在上面淋甜醬嗎？",
+      "icon": "icons/w/night-market/sauce.svg"
     },
     {
       "en": "crowd",
@@ -202,7 +219,8 @@
       "emoji": "🧍",
       "type": "word",
       "ex": "The queue for fried chicken is long.",
-      "exZh": "炸雞排的隊伍好長。"
+      "exZh": "炸雞排的隊伍好長。",
+      "icon": "icons/w/night-market/queue.svg"
     },
     {
       "en": "bargain",
@@ -211,7 +229,8 @@
       "emoji": "🏷️",
       "type": "word",
       "ex": "These shoes are a real bargain.",
-      "exZh": "這些鞋子真的很划算。"
+      "exZh": "這些鞋子真的很划算。",
+      "icon": "icons/w/night-market/bargain.svg"
     },
     {
       "en": "goldfish scooping",
@@ -220,7 +239,8 @@
       "emoji": "🐠",
       "type": "word",
       "ex": "Goldfish scooping is a classic night market game.",
-      "exZh": "撈金魚是經典的夜市遊戲。"
+      "exZh": "撈金魚是經典的夜市遊戲。",
+      "icon": "icons/w/night-market/goldfish-scooping.svg"
     },
     {
       "en": "coin",
@@ -238,7 +258,8 @@
       "emoji": "🧸",
       "type": "word",
       "ex": "He won a toy from the claw machine.",
-      "exZh": "他從夾娃娃機夾到一個玩具。"
+      "exZh": "他從夾娃娃機夾到一個玩具。",
+      "icon": "icons/w/night-market/claw-machine.svg"
     },
     {
       "en": "ring toss",
@@ -247,7 +268,8 @@
       "emoji": "⭕",
       "type": "word",
       "ex": "Ring toss is a fun night market game.",
-      "exZh": "套圈圈是好玩的夜市遊戲。"
+      "exZh": "套圈圈是好玩的夜市遊戲。",
+      "icon": "icons/w/night-market/ring-toss.svg"
     },
     {
       "en": "bubble waffle",
@@ -256,7 +278,8 @@
       "emoji": "🧇",
       "type": "word",
       "ex": "Bubble waffles are crispy and sweet.",
-      "exZh": "雞蛋仔又酥又甜。"
+      "exZh": "雞蛋仔又酥又甜。",
+      "icon": "icons/w/night-market/bubble-waffle.svg"
     },
     {
       "en": "skewer",
@@ -283,7 +306,8 @@
       "emoji": "🧍",
       "type": "phrase",
       "ex": "We stood in line for twenty minutes.",
-      "exZh": "我們排隊排了二十分鐘。"
+      "exZh": "我們排隊排了二十分鐘。",
+      "icon": "icons/w/night-market/stand-in-line.svg"
     },
     {
       "en": "how much is it",
@@ -292,7 +316,8 @@
       "emoji": "💰",
       "type": "phrase",
       "ex": "How much is it for one?",
-      "exZh": "一份多少錢？"
+      "exZh": "一份多少錢？",
+      "icon": "icons/w/night-market/how-much-is-it.svg"
     },
     {
       "en": "give me a discount",
@@ -301,7 +326,8 @@
       "emoji": "🏷️",
       "type": "phrase",
       "ex": "Can you give me a discount?",
-      "exZh": "可以算我便宜一點嗎？"
+      "exZh": "可以算我便宜一點嗎？",
+      "icon": "icons/w/night-market/give-me-a-discount.svg"
     },
     {
       "en": "fried chicken cutlet",
@@ -310,7 +336,8 @@
       "emoji": "🍗",
       "type": "phrase",
       "ex": "The fried chicken cutlet is bigger than my face.",
-      "exZh": "這塊炸雞排比我的臉還大。"
+      "exZh": "這塊炸雞排比我的臉還大。",
+      "icon": "icons/w/night-market/fried-chicken-cutlet.svg"
     },
     {
       "en": "take a bite",
@@ -319,7 +346,8 @@
       "emoji": "😋",
       "type": "phrase",
       "ex": "Take a bite. You'll love it.",
-      "exZh": "咬一口，你會愛上它的。"
+      "exZh": "咬一口，你會愛上它的。",
+      "icon": "icons/w/night-market/take-a-bite.svg"
     },
     {
       "en": "walk around",
@@ -328,7 +356,8 @@
       "emoji": "🚶",
       "type": "phrase",
       "ex": "Let's walk around and look.",
-      "exZh": "我們到處逛逛看看吧。"
+      "exZh": "我們到處逛逛看看吧。",
+      "icon": "icons/w/night-market/walk-around.svg"
     },
     {
       "en": "sold out",
@@ -337,7 +366,8 @@
       "emoji": "🚫",
       "type": "phrase",
       "ex": "Sorry, the oyster omelet is sold out.",
-      "exZh": "抱歉，蚵仔煎賣完了。"
+      "exZh": "抱歉，蚵仔煎賣完了。",
+      "icon": "icons/w/night-market/sold-out.svg"
     }
   ],
   "sentences": [

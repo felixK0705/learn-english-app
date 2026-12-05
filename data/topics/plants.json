@@ -139,7 +139,8 @@
       "emoji": "🌱",
       "type": "word",
       "ex": "The grass is wet with dew.",
-      "exZh": "草上沾著露水。"
+      "exZh": "草上沾著露水。",
+      "icon": "icons/w/plants/grass.svg"
     },
     {
       "en": "leaf",
@@ -175,7 +176,8 @@
       "emoji": "🫚",
       "type": "word",
       "ex": "The roots take water from the soil.",
-      "exZh": "根從土壤中吸收水分。"
+      "exZh": "根從土壤中吸收水分。",
+      "icon": "icons/w/plants/root.svg"
     },
     {
       "en": "branch",
@@ -184,7 +186,8 @@
       "emoji": "🌿",
       "type": "word",
       "ex": "A bird sat on the branch.",
-      "exZh": "一隻鳥停在樹枝上。"
+      "exZh": "一隻鳥停在樹枝上。",
+      "icon": "icons/w/plants/branch.svg"
     },
     {
       "en": "seed",
@@ -193,7 +196,8 @@
       "emoji": "🌰",
       "type": "word",
       "ex": "I planted a seed in the pot.",
-      "exZh": "我在盆子裡種下一顆種子。"
+      "exZh": "我在盆子裡種下一顆種子。",
+      "icon": "icons/w/plants/seed.svg"
     },
     {
       "en": "lavender",
@@ -211,7 +215,8 @@
       "emoji": "🟤",
       "type": "word",
       "ex": "Plants grow in rich soil.",
-      "exZh": "植物生長在肥沃的土壤裡。"
+      "exZh": "植物生長在肥沃的土壤裡。",
+      "icon": "icons/w/plants/soil.svg"
     },
     {
       "en": "garden",
@@ -220,7 +225,8 @@
       "emoji": "🏡",
       "type": "word",
       "ex": "We have a small garden.",
-      "exZh": "我們有一座小花園。"
+      "exZh": "我們有一座小花園。",
+      "icon": "icons/w/plants/garden.svg"
     },
     {
       "en": "wilt",
@@ -247,7 +253,8 @@
       "emoji": "🍇",
       "type": "word",
       "ex": "The vine climbed up the wall.",
-      "exZh": "藤蔓爬上了牆。"
+      "exZh": "藤蔓爬上了牆。",
+      "icon": "icons/w/plants/vine.svg"
     },
     {
       "en": "weed",
@@ -256,7 +263,8 @@
       "emoji": "🌾",
       "type": "word",
       "ex": "I pulled out the weeds.",
-      "exZh": "我拔掉了雜草。"
+      "exZh": "我拔掉了雜草。",
+      "icon": "icons/w/plants/weed.svg"
     },
     {
       "en": "wood",
@@ -274,7 +282,8 @@
       "emoji": "🌸",
       "type": "word",
       "ex": "Each flower has five petals.",
-      "exZh": "每朵花有五片花瓣。"
+      "exZh": "每朵花有五片花瓣。",
+      "icon": "icons/w/plants/petal.svg"
     },
     {
       "en": "stem",
@@ -283,7 +292,8 @@
       "emoji": "🌿",
       "type": "word",
       "ex": "The stem is long and thin.",
-      "exZh": "莖又長又細。"
+      "exZh": "莖又長又細。",
+      "icon": "icons/w/plants/stem.svg"
     },
     {
       "en": "daisy",
@@ -292,7 +302,8 @@
       "emoji": "🌼",
       "type": "word",
       "ex": "Daisies grow in the grass.",
-      "exZh": "雛菊長在草地上。"
+      "exZh": "雛菊長在草地上。",
+      "icon": "icons/w/plants/daisy.svg"
     },
     {
       "en": "water the plants",
@@ -301,7 +312,8 @@
       "emoji": "🚿",
       "type": "phrase",
       "ex": "Please water the plants while I'm away.",
-      "exZh": "我不在時請幫忙澆花。"
+      "exZh": "我不在時請幫忙澆花。",
+      "icon": "icons/w/plants/water-the-plants.svg"
     },
     {
       "en": "plant a seed",
@@ -310,7 +322,8 @@
       "emoji": "🌱",
       "type": "phrase",
       "ex": "Let's plant a seed and watch it grow.",
-      "exZh": "我們種顆種子，看它長大。"
+      "exZh": "我們種顆種子，看它長大。",
+      "icon": "icons/w/plants/plant-a-seed.svg"
     },
     {
       "en": "in full bloom",
@@ -319,7 +332,8 @@
       "emoji": "🌺",
       "type": "phrase",
       "ex": "The garden is in full bloom.",
-      "exZh": "花園裡百花盛開。"
+      "exZh": "花園裡百花盛開。",
+      "icon": "icons/w/plants/in-full-bloom.svg"
     },
     {
       "en": "pick flowers",
@@ -328,7 +342,8 @@
       "emoji": "💐",
       "type": "phrase",
       "ex": "Please don't pick flowers in the park.",
-      "exZh": "請不要在公園裡摘花。"
+      "exZh": "請不要在公園裡摘花。",
+      "icon": "icons/w/plants/pick-flowers.svg"
     },
     {
       "en": "grow tall",
@@ -337,7 +352,8 @@
       "emoji": "📈",
       "type": "phrase",
       "ex": "Sunflowers grow tall in summer.",
-      "exZh": "向日葵在夏天長得很高。"
+      "exZh": "向日葵在夏天長得很高。",
+      "icon": "icons/w/plants/grow-tall.svg"
     },
     {
       "en": "fall off the tree",
@@ -346,7 +362,8 @@
       "emoji": "🍂",
       "type": "phrase",
       "ex": "Apples fall off the tree in autumn.",
-      "exZh": "蘋果在秋天從樹上掉下來。"
+      "exZh": "蘋果在秋天從樹上掉下來。",
+      "icon": "icons/w/plants/fall-off-the-tree.svg"
     },
     {
       "en": "green thumb",
@@ -355,7 +372,8 @@
       "emoji": "👍",
       "type": "phrase",
       "ex": "My grandma has a green thumb.",
-      "exZh": "我奶奶很會種植物。"
+      "exZh": "我奶奶很會種植物。",
+      "icon": "icons/w/plants/green-thumb.svg"
     }
   ],
   "sentences": [

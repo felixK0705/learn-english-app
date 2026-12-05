@@ -22,7 +22,8 @@
       "emoji": "🍋",
       "type": "word",
       "ex": "The lemon is very sour.",
-      "exZh": "這顆檸檬很酸。"
+      "exZh": "這顆檸檬很酸。",
+      "icon": "icons/w/tastes-cooking/sour.svg"
     },
     {
       "en": "salty",
@@ -40,7 +41,8 @@
       "emoji": "☕",
       "type": "word",
       "ex": "Black coffee tastes bitter.",
-      "exZh": "黑咖啡嚐起來是苦的。"
+      "exZh": "黑咖啡嚐起來是苦的。",
+      "icon": "icons/w/tastes-cooking/bitter.svg"
     },
     {
       "en": "spicy",
@@ -58,7 +60,8 @@
       "emoji": "🥣",
       "type": "word",
       "ex": "Hospital food is often bland.",
-      "exZh": "醫院的餐點常常很清淡。"
+      "exZh": "醫院的餐點常常很清淡。",
+      "icon": "icons/w/tastes-cooking/bland.svg"
     },
     {
       "en": "greasy",
@@ -67,7 +70,8 @@
       "emoji": "🍟",
       "type": "word",
       "ex": "Fried food is too greasy.",
-      "exZh": "炸的東西太油了。"
+      "exZh": "炸的東西太油了。",
+      "icon": "icons/w/tastes-cooking/greasy.svg"
     },
     {
       "en": "delicious",
@@ -85,7 +89,8 @@
       "emoji": "🥠",
       "type": "word",
       "ex": "The fries are hot and crispy.",
-      "exZh": "這些薯條熱熱脆脆的。"
+      "exZh": "這些薯條熱熱脆脆的。",
+      "icon": "icons/w/tastes-cooking/crispy.svg"
     },
     {
       "en": "tender",
@@ -121,7 +126,8 @@
       "emoji": "👅",
       "type": "word",
       "ex": "What flavor do you like?",
-      "exZh": "你喜歡什麼口味？"
+      "exZh": "你喜歡什麼口味？",
+      "icon": "icons/w/tastes-cooking/flavor.svg"
     },
     {
       "en": "recipe",
@@ -130,7 +136,8 @@
       "emoji": "📖",
       "type": "word",
       "ex": "Grandma shared her cake recipe.",
-      "exZh": "奶奶分享了她的蛋糕食譜。"
+      "exZh": "奶奶分享了她的蛋糕食譜。",
+      "icon": "icons/w/tastes-cooking/recipe.svg"
     },
     {
       "en": "ingredient",
@@ -139,7 +146,8 @@
       "emoji": "🥕",
       "type": "word",
       "ex": "Fresh ingredients make good food.",
-      "exZh": "新鮮食材才能做出好菜。"
+      "exZh": "新鮮食材才能做出好菜。",
+      "icon": "icons/w/tastes-cooking/ingredient.svg"
     },
     {
       "en": "vinegar",
@@ -148,7 +156,8 @@
       "emoji": "🍶",
       "type": "word",
       "ex": "Add a little vinegar to the dumplings.",
-      "exZh": "在水餃上加一點醋。"
+      "exZh": "在水餃上加一點醋。",
+      "icon": "icons/w/tastes-cooking/vinegar.svg"
     },
     {
       "en": "cook",
@@ -166,7 +175,8 @@
       "emoji": "♨️",
       "type": "word",
       "ex": "Boil the water first.",
-      "exZh": "先把水煮開。"
+      "exZh": "先把水煮開。",
+      "icon": "icons/w/tastes-cooking/boil.svg"
     },
     {
       "en": "fry",
@@ -184,7 +194,8 @@
       "emoji": "🥘",
       "type": "word",
       "ex": "I'll stir-fry some vegetables.",
-      "exZh": "我來炒一些蔬菜。"
+      "exZh": "我來炒一些蔬菜。",
+      "icon": "icons/w/tastes-cooking/stir-fry.svg"
     },
     {
       "en": "bake",
@@ -193,7 +204,8 @@
       "emoji": "🥧",
       "type": "word",
       "ex": "We bake cookies on weekends.",
-      "exZh": "我們週末會烤餅乾。"
+      "exZh": "我們週末會烤餅乾。",
+      "icon": "icons/w/tastes-cooking/bake.svg"
     },
     {
       "en": "roast",
@@ -202,7 +214,8 @@
       "emoji": "🍗",
       "type": "word",
       "ex": "Roast the chicken in the oven.",
-      "exZh": "把雞肉放進烤箱烤。"
+      "exZh": "把雞肉放進烤箱烤。",
+      "icon": "icons/w/tastes-cooking/roast.svg"
     },
     {
       "en": "grill",
@@ -211,7 +224,8 @@
       "emoji": "🍖",
       "type": "word",
       "ex": "Dad likes to grill outside.",
-      "exZh": "爸爸喜歡在外面烤肉。"
+      "exZh": "爸爸喜歡在外面烤肉。",
+      "icon": "icons/w/tastes-cooking/grill.svg"
     },
     {
       "en": "steam",
@@ -220,7 +234,8 @@
       "emoji": "🥟",
       "type": "word",
       "ex": "Steam the fish for ten minutes.",
-      "exZh": "把魚蒸十分鐘。"
+      "exZh": "把魚蒸十分鐘。",
+      "icon": "icons/w/tastes-cooking/steam.svg"
     },
     {
       "en": "simmer",
@@ -229,7 +244,8 @@
       "emoji": "🍲",
       "type": "word",
       "ex": "Let the soup simmer for an hour.",
-      "exZh": "讓湯小火慢燉一小時。"
+      "exZh": "讓湯小火慢燉一小時。",
+      "icon": "icons/w/tastes-cooking/simmer.svg"
     },
     {
       "en": "chop",
@@ -238,7 +254,8 @@
       "emoji": "🔪",
       "type": "word",
       "ex": "Chop the onion into small pieces.",
-      "exZh": "把洋蔥切成小塊。"
+      "exZh": "把洋蔥切成小塊。",
+      "icon": "icons/w/tastes-cooking/chop.svg"
     },
     {
       "en": "slice",
@@ -247,7 +264,8 @@
       "emoji": "🍞",
       "type": "word",
       "ex": "Please slice the bread.",
-      "exZh": "請把麵包切片。"
+      "exZh": "請把麵包切片。",
+      "icon": "icons/w/tastes-cooking/slice.svg"
     },
     {
       "en": "stir",
@@ -256,7 +274,8 @@
       "emoji": "🥄",
       "type": "word",
       "ex": "Stir the soup slowly.",
-      "exZh": "慢慢攪拌湯。"
+      "exZh": "慢慢攪拌湯。",
+      "icon": "icons/w/tastes-cooking/stir.svg"
     },
     {
       "en": "smell",
@@ -274,7 +293,8 @@
       "emoji": "🍍",
       "type": "phrase",
       "ex": "Sweet and sour pork is my favorite.",
-      "exZh": "糖醋排骨是我的最愛。"
+      "exZh": "糖醋排骨是我的最愛。",
+      "icon": "icons/w/tastes-cooking/sweet-and-sour.svg"
     },
     {
       "en": "soy sauce",
@@ -283,7 +303,8 @@
       "emoji": "🍶",
       "type": "phrase",
       "ex": "Add a spoonful of soy sauce.",
-      "exZh": "加一匙醬油。"
+      "exZh": "加一匙醬油。",
+      "icon": "icons/w/tastes-cooking/soy-sauce.svg"
     },
     {
       "en": "taste like",
@@ -292,7 +313,8 @@
       "emoji": "👅",
       "type": "phrase",
       "ex": "It tastes like chicken.",
-      "exZh": "它嚐起來像雞肉。"
+      "exZh": "它嚐起來像雞肉。",
+      "icon": "icons/w/tastes-cooking/taste-like.svg"
     },
     {
       "en": "a pinch of salt",
@@ -301,7 +323,8 @@
       "emoji": "🧂",
       "type": "phrase",
       "ex": "Add a pinch of salt.",
-      "exZh": "加一小撮鹽。"
+      "exZh": "加一小撮鹽。",
+      "icon": "icons/w/tastes-cooking/a-pinch-of-salt.svg"
     },
     {
       "en": "turn down the heat",
@@ -310,7 +333,8 @@
       "emoji": "🔥",
       "type": "phrase",
       "ex": "Turn down the heat and cover the pot.",
-      "exZh": "把火轉小然後蓋上鍋蓋。"
+      "exZh": "把火轉小然後蓋上鍋蓋。",
+      "icon": "icons/w/tastes-cooking/turn-down-the-heat.svg"
     },
     {
       "en": "mix well",
@@ -319,7 +343,8 @@
       "emoji": "🥣",
       "type": "phrase",
       "ex": "Mix well before you bake.",
-      "exZh": "烘烤前要攪拌均勻。"
+      "exZh": "烘烤前要攪拌均勻。",
+      "icon": "icons/w/tastes-cooking/mix-well.svg"
     },
     {
       "en": "cut into slices",
@@ -328,7 +353,8 @@
       "emoji": "🔪",
       "type": "phrase",
       "ex": "Cut the cucumber into slices.",
-      "exZh": "把小黃瓜切成片。"
+      "exZh": "把小黃瓜切成片。",
+      "icon": "icons/w/tastes-cooking/cut-into-slices.svg"
     }
   ],
   "sentences": [

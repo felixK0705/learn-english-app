@@ -112,7 +112,8 @@
       "emoji": "✨",
       "type": "word",
       "ex": "Fireflies glow in the dark.",
-      "exZh": "螢火蟲在黑暗中發光。"
+      "exZh": "螢火蟲在黑暗中發光。",
+      "icon": "icons/w/insects-birds/firefly.svg"
     },
     {
       "en": "caterpillar",
@@ -211,7 +212,8 @@
       "emoji": "🕊️",
       "type": "word",
       "ex": "Pigeons gather in the square.",
-      "exZh": "鴿子聚集在廣場上。"
+      "exZh": "鴿子聚集在廣場上。",
+      "icon": "icons/w/insects-birds/pigeon.svg"
     },
     {
       "en": "eagle",
@@ -274,7 +276,8 @@
       "emoji": "🐞",
       "type": "word",
       "ex": "An insect has six legs.",
-      "exZh": "昆蟲有六隻腳。"
+      "exZh": "昆蟲有六隻腳。",
+      "icon": "icons/w/insects-birds/insect.svg"
     },
     {
       "en": "dragonfly",
@@ -283,16 +286,18 @@
       "emoji": "🪰",
       "type": "word",
       "ex": "A dragonfly rested on the leaf.",
-      "exZh": "一隻蜻蜓停在葉子上。"
+      "exZh": "一隻蜻蜓停在葉子上。",
+      "icon": "icons/w/insects-birds/dragonfly.svg"
     },
     {
       "en": "spread its wings",
       "kk": "",
       "zh": "展開翅膀",
-      "emoji": "🪽",
+      "emoji": "🕊️",
       "type": "phrase",
       "ex": "The eagle spread its wings and flew.",
-      "exZh": "老鷹展開翅膀飛了起來。"
+      "exZh": "老鷹展開翅膀飛了起來。",
+      "icon": "icons/w/insects-birds/spread-its-wings.svg"
     },
     {
       "en": "build a nest",
@@ -301,7 +306,8 @@
       "emoji": "🪺",
       "type": "phrase",
       "ex": "Birds build a nest in spring.",
-      "exZh": "鳥兒在春天築巢。"
+      "exZh": "鳥兒在春天築巢。",
+      "icon": "icons/w/insects-birds/build-a-nest.svg"
     },
     {
       "en": "fly away",
@@ -310,7 +316,8 @@
       "emoji": "🛫",
       "type": "phrase",
       "ex": "The butterfly flew away.",
-      "exZh": "蝴蝶飛走了。"
+      "exZh": "蝴蝶飛走了。",
+      "icon": "icons/w/insects-birds/fly-away.svg"
     },
     {
       "en": "bug spray",
@@ -319,7 +326,8 @@
       "emoji": "🧴",
       "type": "phrase",
       "ex": "Use bug spray before the camping trip.",
-      "exZh": "露營前先噴防蚊液。"
+      "exZh": "露營前先噴防蚊液。",
+      "icon": "icons/w/insects-birds/bug-spray.svg"
     },
     {
       "en": "bird watching",
@@ -328,7 +336,8 @@
       "emoji": "🔭",
       "type": "phrase",
       "ex": "My grandpa loves bird watching.",
-      "exZh": "我爺爺很愛賞鳥。"
+      "exZh": "我爺爺很愛賞鳥。",
+      "icon": "icons/w/insects-birds/bird-watching.svg"
     },
     {
       "en": "lay eggs",
@@ -337,7 +346,8 @@
       "emoji": "🥚",
       "type": "phrase",
       "ex": "Birds lay eggs in their nests.",
-      "exZh": "鳥在巢裡下蛋。"
+      "exZh": "鳥在巢裡下蛋。",
+      "icon": "icons/w/insects-birds/lay-eggs.svg"
     },
     {
       "en": "mosquito bite",
@@ -346,7 +356,8 @@
       "emoji": "🩹",
       "type": "phrase",
       "ex": "I have a mosquito bite on my arm.",
-      "exZh": "我手臂上有一個蚊子叮的包。"
+      "exZh": "我手臂上有一個蚊子叮的包。",
+      "icon": "icons/w/insects-birds/mosquito-bite.svg"
     }
   ],
   "sentences": [

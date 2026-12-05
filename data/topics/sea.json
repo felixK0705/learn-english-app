@@ -76,7 +76,8 @@
       "emoji": "⭐",
       "type": "word",
       "ex": "I found a starfish on the rocks.",
-      "exZh": "我在岩石上發現一隻海星。"
+      "exZh": "我在岩石上發現一隻海星。",
+      "icon": "icons/w/sea/starfish.svg"
     },
     {
       "en": "crab",
@@ -148,7 +149,8 @@
       "emoji": "🌿",
       "type": "word",
       "ex": "Seaweed washed up on the beach.",
-      "exZh": "海藻被沖上了沙灘。"
+      "exZh": "海藻被沖上了沙灘。",
+      "icon": "icons/w/sea/seaweed.svg"
     },
     {
       "en": "sunglasses",
@@ -184,7 +186,8 @@
       "emoji": "⏳",
       "type": "word",
       "ex": "The sand is hot under my feet.",
-      "exZh": "沙子踩起來腳底好燙。"
+      "exZh": "沙子踩起來腳底好燙。",
+      "icon": "icons/w/sea/sand.svg"
     },
     {
       "en": "shell",
@@ -202,7 +205,8 @@
       "emoji": "🏰",
       "type": "word",
       "ex": "The kids built a huge sandcastle.",
-      "exZh": "孩子們堆了一座大沙堡。"
+      "exZh": "孩子們堆了一座大沙堡。",
+      "icon": "icons/w/sea/sandcastle.svg"
     },
     {
       "en": "swimsuit",
@@ -229,7 +233,8 @@
       "emoji": "🏄",
       "type": "word",
       "ex": "He carried his surfboard to the water.",
-      "exZh": "他扛著衝浪板走向海邊。"
+      "exZh": "他扛著衝浪板走向海邊。",
+      "icon": "icons/w/sea/surfboard.svg"
     },
     {
       "en": "lifeguard",
@@ -238,7 +243,8 @@
       "emoji": "🛟",
       "type": "word",
       "ex": "The lifeguard watched the swimmers.",
-      "exZh": "救生員看著游泳的人。"
+      "exZh": "救生員看著游泳的人。",
+      "icon": "icons/w/sea/lifeguard.svg"
     },
     {
       "en": "boat",
@@ -274,7 +280,8 @@
       "emoji": "🌊",
       "type": "word",
       "ex": "The ocean is deep and blue.",
-      "exZh": "海洋又深又藍。"
+      "exZh": "海洋又深又藍。",
+      "icon": "icons/w/sea/ocean.svg"
     },
     {
       "en": "go swimming",
@@ -301,7 +308,8 @@
       "emoji": "🐚",
       "type": "phrase",
       "ex": "The children collect shells by the shore.",
-      "exZh": "孩子們在岸邊撿貝殼。"
+      "exZh": "孩子們在岸邊撿貝殼。",
+      "icon": "icons/w/sea/collect-shells.svg"
     },
     {
       "en": "build a sandcastle",
@@ -310,7 +318,8 @@
       "emoji": "🏰",
       "type": "phrase",
       "ex": "Let's build a sandcastle together.",
-      "exZh": "我們一起來堆沙堡吧。"
+      "exZh": "我們一起來堆沙堡吧。",
+      "icon": "icons/w/sea/build-a-sandcastle.svg"
     },
     {
       "en": "catch a wave",
@@ -328,7 +337,8 @@
       "emoji": "🌊",
       "type": "phrase",
       "ex": "The beach is smaller at high tide.",
-      "exZh": "漲潮時海灘會變小。"
+      "exZh": "漲潮時海灘會變小。",
+      "icon": "icons/w/sea/high-tide.svg"
     },
     {
       "en": "low tide",
@@ -337,7 +347,8 @@
       "emoji": "🏖️",
       "type": "phrase",
       "ex": "We looked for crabs at low tide.",
-      "exZh": "我們在退潮時找螃蟹。"
+      "exZh": "我們在退潮時找螃蟹。",
+      "icon": "icons/w/sea/low-tide.svg"
     }
   ],
   "sentences": [
