@@ -51,7 +51,7 @@ const index = {
       const phrases = d.words.length - words;
       totals.topics++; totals.words += words; totals.phrases += phrases;
       totals.sentences += d.sentences.length; totals.dialogues += d.dialogues.length;
-      d.words.forEach((w, i) => search.push([w.en, w.zh, w.emoji, id, w.type === 'phrase' ? 'p' : 'w', i]));
+      d.words.forEach((w, i) => search.push([w.en, w.zh, w.icon || w.emoji, id, w.type === 'phrase' ? 'p' : 'w', i]));
       d.sentences.forEach((s, i) => search.push([s.en, s.zh, '💬', id, 's', i]));
       return { id, title: d.title, zh: d.zh, emoji: d.emoji, icon: fs.existsSync(path.join(root, 'icons', 'topics', id + '.svg')) ? `icons/topics/${id}.svg` : undefined, backdrop: d.backdrop, intro: d.intro,
         counts: { words, phrases, sentences: d.sentences.length, dialogues: d.dialogues.length } };

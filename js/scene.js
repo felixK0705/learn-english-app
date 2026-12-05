@@ -35,7 +35,7 @@ function buildIllustrated(topic) {
     const box = it.box;
     // 物件本體（emoji 或背景中的熱區）
     if (box) html += `<button class="si si-box" data-i="${w.i}" style="left:${px(box[0])};top:${py(box[1])};width:${px(box[2])};height:${py(box[3])}" aria-label="${esc(w.en)} ${esc(w.zh)}"></button>`;
-    else html += `<button class="si si-obj" data-i="${w.i}" style="left:${px(it.x)};top:${py(it.y)};font-size:${cq(it.s || 64)};--d:${n * 18}ms${it.r ? `;rotate:${it.r}deg` : ''}${it.flip ? ';scale:-1 1' : ''}" aria-label="${esc(w.en)} ${esc(w.zh)}">${emo(w.emoji)}</button>`;
+    else html += `<button class="si si-obj" data-i="${w.i}" style="left:${px(it.x)};top:${py(it.y)};font-size:${cq(it.s || 64)};--d:${n * 18}ms${it.r ? `;rotate:${it.r}deg` : ''}${it.flip ? ';scale:-1 1' : ''}" aria-label="${esc(w.en)} ${esc(w.zh)}">${emo(w.icon || w.emoji)}</button>`;
     // 標籤
     const la = it.la || 'c';
     html += `<button class="si si-tag la-${la}" data-i="${w.i}" style="left:${px(it.lx)};top:${py(it.ly)}" aria-label="${esc(w.en)}">
@@ -83,7 +83,7 @@ export function buildScene(topic) {
     const s = [0.86, 0.98, 1.12, 1.26][Math.floor(rand() * 4)];
     const dx = Math.round((rand() - 0.5) * 22), dy = Math.round((rand() - 0.5) * 22);
     return `<button class="si" data-i="${w.i}" style="--s:${s};--dx:${dx}%;--dy:${dy}%;--d:${no * 14}ms" aria-label="${esc(w.en)} ${esc(w.zh)}">
-      <span class="si-pic"><span class="si-ground"></span>${emo(w.emoji)}</span>
+      <span class="si-pic"><span class="si-ground"></span>${emo(w.icon || w.emoji)}</span>
       <span class="si-label${w.en.length > 11 ? ' long' : ''}"><b class="si-no">${no}</b><span class="si-en">${esc(w.en)}</span></span>
       ${showKK && w.kk ? `<span class="si-kk">[${esc(w.kk)}]</span>` : ''}
       <span class="si-zh">${esc(w.zh.split(/[；;]/)[0])}</span></button>`;
