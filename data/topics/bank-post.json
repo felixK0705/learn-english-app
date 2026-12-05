@@ -40,7 +40,8 @@
       "emoji": "📒",
       "type": "word",
       "ex": "I want to open a new account.",
-      "exZh": "我想開一個新帳戶。"
+      "exZh": "我想開一個新帳戶。",
+      "icon": "icons/w/bank-post/account.svg"
     },
     {
       "en": "savings account",
@@ -49,7 +50,8 @@
       "emoji": "🐷",
       "type": "word",
       "ex": "She has a savings account.",
-      "exZh": "她有一個儲蓄帳戶。"
+      "exZh": "她有一個儲蓄帳戶。",
+      "icon": "icons/w/bank-post/savings-account.svg"
     },
     {
       "en": "deposit",
@@ -58,7 +60,8 @@
       "emoji": "📥",
       "type": "word",
       "ex": "I made a deposit this morning.",
-      "exZh": "我今天早上存了一筆錢。"
+      "exZh": "我今天早上存了一筆錢。",
+      "icon": "icons/w/bank-post/deposit.svg"
     },
     {
       "en": "withdraw",
@@ -67,7 +70,8 @@
       "emoji": "📤",
       "type": "word",
       "ex": "I’d like to withdraw five thousand dollars.",
-      "exZh": "我想提領五千元。"
+      "exZh": "我想提領五千元。",
+      "icon": "icons/w/bank-post/withdraw.svg"
     },
     {
       "en": "balance",
@@ -76,7 +80,8 @@
       "emoji": "⚖️",
       "type": "word",
       "ex": "Please check my account balance.",
-      "exZh": "請查一下我的帳戶餘額。"
+      "exZh": "請查一下我的帳戶餘額。",
+      "icon": "icons/w/bank-post/balance.svg"
     },
     {
       "en": "transfer",
@@ -85,7 +90,8 @@
       "emoji": "🔁",
       "type": "word",
       "ex": "I need to transfer money to my mom.",
-      "exZh": "我需要轉帳給我媽媽。"
+      "exZh": "我需要轉帳給我媽媽。",
+      "icon": "icons/w/bank-post/transfer.svg"
     },
     {
       "en": "cash",
@@ -94,7 +100,8 @@
       "emoji": "💵",
       "type": "word",
       "ex": "Do you have enough cash?",
-      "exZh": "你的現金夠嗎？"
+      "exZh": "你的現金夠嗎？",
+      "icon": "icons/w/bank-post/cash.svg"
     },
     {
       "en": "coin",
@@ -130,7 +137,8 @@
       "emoji": "📈",
       "type": "word",
       "ex": "The interest rate is very low.",
-      "exZh": "利率非常低。"
+      "exZh": "利率非常低。",
+      "icon": "icons/w/bank-post/interest.svg"
     },
     {
       "en": "loan",
@@ -139,7 +147,8 @@
       "emoji": "📑",
       "type": "word",
       "ex": "He took out a loan to buy a house.",
-      "exZh": "他貸款買了房子。"
+      "exZh": "他貸款買了房子。",
+      "icon": "icons/w/bank-post/loan.svg"
     },
     {
       "en": "exchange rate",
@@ -148,7 +157,8 @@
       "emoji": "💱",
       "type": "word",
       "ex": "What is today’s exchange rate?",
-      "exZh": "今天的匯率是多少？"
+      "exZh": "今天的匯率是多少？",
+      "icon": "icons/w/bank-post/exchange-rate.svg"
     },
     {
       "en": "fee",
@@ -157,7 +167,8 @@
       "emoji": "🧮",
       "type": "word",
       "ex": "Is there a fee for this service?",
-      "exZh": "這項服務要收手續費嗎？"
+      "exZh": "這項服務要收手續費嗎？",
+      "icon": "icons/w/bank-post/fee.svg"
     },
     {
       "en": "teller",
@@ -184,7 +195,8 @@
       "emoji": "📘",
       "type": "word",
       "ex": "I forgot to bring my passbook.",
-      "exZh": "我忘了帶存摺。"
+      "exZh": "我忘了帶存摺。",
+      "icon": "icons/w/bank-post/passbook.svg"
     },
     {
       "en": "stamp",
@@ -193,7 +205,8 @@
       "emoji": "🏷️",
       "type": "word",
       "ex": "I need a stamp for this letter.",
-      "exZh": "這封信需要貼一張郵票。"
+      "exZh": "這封信需要貼一張郵票。",
+      "icon": "icons/w/bank-post/stamp.svg"
     },
     {
       "en": "envelope",
@@ -211,7 +224,8 @@
       "emoji": "💌",
       "type": "word",
       "ex": "I got a letter from my friend.",
-      "exZh": "我收到朋友寄來的信。"
+      "exZh": "我收到朋友寄來的信。",
+      "icon": "icons/w/bank-post/letter.svg"
     },
     {
       "en": "postcard",
@@ -220,7 +234,8 @@
       "emoji": "🖼️",
       "type": "word",
       "ex": "She sent me a postcard from Paris.",
-      "exZh": "她從巴黎寄給我一張明信片。"
+      "exZh": "她從巴黎寄給我一張明信片。",
+      "icon": "icons/w/bank-post/postcard.svg"
     },
     {
       "en": "package",
@@ -247,7 +262,8 @@
       "emoji": "🔢",
       "type": "word",
       "ex": "Please write your zip code.",
-      "exZh": "請寫下你的郵遞區號。"
+      "exZh": "請寫下你的郵遞區號。",
+      "icon": "icons/w/bank-post/zip-code.svg"
     },
     {
       "en": "registered mail",
@@ -256,7 +272,8 @@
       "emoji": "📨",
       "type": "word",
       "ex": "I want to send it by registered mail.",
-      "exZh": "我想用掛號寄出。"
+      "exZh": "我想用掛號寄出。",
+      "icon": "icons/w/bank-post/registered-mail.svg"
     },
     {
       "en": "delivery",
@@ -274,7 +291,8 @@
       "emoji": "📭",
       "type": "word",
       "ex": "Write the recipient’s name here.",
-      "exZh": "在這裡寫上收件人的姓名。"
+      "exZh": "在這裡寫上收件人的姓名。",
+      "icon": "icons/w/bank-post/recipient.svg"
     },
     {
       "en": "tracking number",
@@ -283,7 +301,8 @@
       "emoji": "🔎",
       "type": "word",
       "ex": "Here is your tracking number.",
-      "exZh": "這是您的追蹤號碼。"
+      "exZh": "這是您的追蹤號碼。",
+      "icon": "icons/w/bank-post/tracking-number.svg"
     },
     {
       "en": "open an account",
@@ -292,7 +311,8 @@
       "emoji": "🗂️",
       "type": "phrase",
       "ex": "I’d like to open an account.",
-      "exZh": "我想要開戶。"
+      "exZh": "我想要開戶。",
+      "icon": "icons/w/bank-post/open-an-account.svg"
     },
     {
       "en": "take out money",
@@ -301,7 +321,8 @@
       "emoji": "🏧",
       "type": "phrase",
       "ex": "I need to take out some money.",
-      "exZh": "我需要領一些錢。"
+      "exZh": "我需要領一些錢。",
+      "icon": "icons/w/bank-post/take-out-money.svg"
     },
     {
       "en": "save money",
@@ -319,7 +340,8 @@
       "emoji": "🌍",
       "type": "phrase",
       "ex": "Where can I exchange money?",
-      "exZh": "我可以在哪裡換錢？"
+      "exZh": "我可以在哪裡換錢？",
+      "icon": "icons/w/bank-post/exchange-money.svg"
     },
     {
       "en": "mail a letter",
@@ -337,7 +359,8 @@
       "emoji": "📤",
       "type": "phrase",
       "ex": "I want to send a package to Japan.",
-      "exZh": "我想寄一個包裹到日本。"
+      "exZh": "我想寄一個包裹到日本。",
+      "icon": "icons/w/bank-post/send-a-package.svg"
     },
     {
       "en": "sign your name",
@@ -346,7 +369,8 @@
       "emoji": "🖊️",
       "type": "phrase",
       "ex": "Please sign your name below.",
-      "exZh": "請在下方簽名。"
+      "exZh": "請在下方簽名。",
+      "icon": "icons/w/bank-post/sign-your-name.svg"
     }
   ],
   "sentences": [

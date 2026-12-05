@@ -31,7 +31,8 @@
       "emoji": "🧶",
       "type": "word",
       "ex": "Put on a sweater. It’s cold.",
-      "exZh": "穿件毛衣吧，天氣很冷。"
+      "exZh": "穿件毛衣吧，天氣很冷。",
+      "icon": "icons/w/clothes/sweater.svg"
     },
     {
       "en": "jacket",
@@ -49,7 +50,8 @@
       "emoji": "☔",
       "type": "word",
       "ex": "Bring your raincoat today.",
-      "exZh": "今天要帶雨衣。"
+      "exZh": "今天要帶雨衣。",
+      "icon": "icons/w/clothes/raincoat.svg"
     },
     {
       "en": "dress",
@@ -67,7 +69,8 @@
       "emoji": "💃",
       "type": "word",
       "ex": "This skirt is too short for me.",
-      "exZh": "這條裙子對我來說太短了。"
+      "exZh": "這條裙子對我來說太短了。",
+      "icon": "icons/w/clothes/skirt.svg"
     },
     {
       "en": "pants",
@@ -76,7 +79,8 @@
       "emoji": "👖",
       "type": "word",
       "ex": "These pants are a little tight.",
-      "exZh": "這條褲子有點緊。"
+      "exZh": "這條褲子有點緊。",
+      "icon": "icons/w/clothes/pants.svg"
     },
     {
       "en": "high heels",
@@ -238,7 +242,8 @@
       "emoji": "👛",
       "type": "word",
       "ex": "I left my wallet at home.",
-      "exZh": "我把皮夾忘在家裡了。"
+      "exZh": "我把皮夾忘在家裡了。",
+      "icon": "icons/w/clothes/wallet.svg"
     },
     {
       "en": "necklace",
@@ -247,7 +252,8 @@
       "emoji": "📿",
       "type": "word",
       "ex": "This necklace is very pretty.",
-      "exZh": "這條項鍊很漂亮。"
+      "exZh": "這條項鍊很漂亮。",
+      "icon": "icons/w/clothes/necklace.svg"
     },
     {
       "en": "ring",
@@ -265,7 +271,8 @@
       "emoji": "🛌",
       "type": "word",
       "ex": "I change into my pajamas at ten.",
-      "exZh": "我十點換上睡衣。"
+      "exZh": "我十點換上睡衣。",
+      "icon": "icons/w/clothes/pajamas.svg"
     },
     {
       "en": "size",
@@ -274,7 +281,8 @@
       "emoji": "📏",
       "type": "word",
       "ex": "What size do you wear?",
-      "exZh": "你穿什麼尺寸？"
+      "exZh": "你穿什麼尺寸？",
+      "icon": "icons/w/clothes/size.svg"
     },
     {
       "en": "jeans",
@@ -292,7 +300,8 @@
       "emoji": "👔",
       "type": "word",
       "ex": "My dad ties his tie every morning.",
-      "exZh": "我爸爸每天早上打領帶。"
+      "exZh": "我爸爸每天早上打領帶。",
+      "icon": "icons/w/clothes/tie.svg"
     },
     {
       "en": "put on",
@@ -301,7 +310,8 @@
       "emoji": "🙋",
       "type": "phrase",
       "ex": "Put on your jacket before you go.",
-      "exZh": "出門前把外套穿上。"
+      "exZh": "出門前把外套穿上。",
+      "icon": "icons/w/clothes/put-on.svg"
     },
     {
       "en": "take off",
@@ -310,7 +320,8 @@
       "emoji": "🙅",
       "type": "phrase",
       "ex": "Please take off your shoes at the door.",
-      "exZh": "請在門口脫鞋。"
+      "exZh": "請在門口脫鞋。",
+      "icon": "icons/w/clothes/take-off.svg"
     },
     {
       "en": "try on",
@@ -319,7 +330,8 @@
       "emoji": "🪞",
       "type": "phrase",
       "ex": "Can I try on this shirt?",
-      "exZh": "我可以試穿這件襯衫嗎？"
+      "exZh": "我可以試穿這件襯衫嗎？",
+      "icon": "icons/w/clothes/try-on.svg"
     },
     {
       "en": "dress up",
@@ -328,7 +340,8 @@
       "emoji": "🎩",
       "type": "phrase",
       "ex": "We dressed up for the wedding.",
-      "exZh": "我們盛裝出席婚禮。"
+      "exZh": "我們盛裝出席婚禮。",
+      "icon": "icons/w/clothes/dress-up.svg"
     },
     {
       "en": "fit well",
@@ -337,7 +350,8 @@
       "emoji": "✅",
       "type": "phrase",
       "ex": "This jacket fits you well.",
-      "exZh": "這件外套你穿很合身。"
+      "exZh": "這件外套你穿很合身。",
+      "icon": "icons/w/clothes/fit-well.svg"
     },
     {
       "en": "be made of",
@@ -346,7 +360,8 @@
       "emoji": "🧵",
       "type": "phrase",
       "ex": "This sweater is made of wool.",
-      "exZh": "這件毛衣是羊毛做的。"
+      "exZh": "這件毛衣是羊毛做的。",
+      "icon": "icons/w/clothes/be-made-of.svg"
     },
     {
       "en": "hang up",
@@ -355,7 +370,8 @@
       "emoji": "🪝",
       "type": "phrase",
       "ex": "Hang up your coat on the hook.",
-      "exZh": "把外套掛在掛鉤上。"
+      "exZh": "把外套掛在掛鉤上。",
+      "icon": "icons/w/clothes/hang-up.svg"
     }
   ],
   "sentences": [

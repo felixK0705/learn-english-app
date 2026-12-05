@@ -22,7 +22,8 @@
       "emoji": "🥧",
       "type": "word",
       "ex": "The hot apple pie is crispy outside.",
-      "exZh": "熱蘋果派外皮酥脆。"
+      "exZh": "熱蘋果派外皮酥脆。",
+      "icon": "icons/w/fast-food/apple-pie.svg"
     },
     {
       "en": "fries",
@@ -40,7 +41,8 @@
       "emoji": "🍗",
       "type": "word",
       "ex": "A box of six nuggets, please.",
-      "exZh": "請給我一盒六塊雞塊。"
+      "exZh": "請給我一盒六塊雞塊。",
+      "icon": "icons/w/fast-food/nuggets.svg"
     },
     {
       "en": "hot dog",
@@ -58,7 +60,8 @@
       "emoji": "🧅",
       "type": "word",
       "ex": "The onion rings are crunchy.",
-      "exZh": "洋蔥圈酥酥脆脆的。"
+      "exZh": "洋蔥圈酥酥脆脆的。",
+      "icon": "icons/w/fast-food/onion-rings.svg"
     },
     {
       "en": "taco",
@@ -94,7 +97,8 @@
       "emoji": "🥤",
       "type": "word",
       "ex": "A strawberry milkshake, please.",
-      "exZh": "請給我一杯草莓奶昔。"
+      "exZh": "請給我一杯草莓奶昔。",
+      "icon": "icons/w/fast-food/milkshake.svg"
     },
     {
       "en": "cone",
@@ -112,7 +116,8 @@
       "emoji": "🍅",
       "type": "word",
       "ex": "Can I have more ketchup?",
-      "exZh": "我可以多要一些番茄醬嗎？"
+      "exZh": "我可以多要一些番茄醬嗎？",
+      "icon": "icons/w/fast-food/ketchup.svg"
     },
     {
       "en": "salt",
@@ -130,7 +135,8 @@
       "emoji": "🥫",
       "type": "word",
       "ex": "I don't like mayonnaise.",
-      "exZh": "我不喜歡美乃滋。"
+      "exZh": "我不喜歡美乃滋。",
+      "icon": "icons/w/fast-food/mayonnaise.svg"
     },
     {
       "en": "combo",
@@ -139,7 +145,8 @@
       "emoji": "🍱",
       "type": "word",
       "ex": "I'll take the combo.",
-      "exZh": "我要點套餐。"
+      "exZh": "我要點套餐。",
+      "icon": "icons/w/fast-food/combo.svg"
     },
     {
       "en": "size",
@@ -148,7 +155,8 @@
       "emoji": "📏",
       "type": "word",
       "ex": "What size would you like?",
-      "exZh": "你想要什麼尺寸？"
+      "exZh": "你想要什麼尺寸？",
+      "icon": "icons/w/fast-food/size.svg"
     },
     {
       "en": "small",
@@ -157,7 +165,8 @@
       "emoji": "🤏",
       "type": "word",
       "ex": "I'll have a small cola.",
-      "exZh": "我要一杯小杯可樂。"
+      "exZh": "我要一杯小杯可樂。",
+      "icon": "icons/w/fast-food/small.svg"
     },
     {
       "en": "pretzel",
@@ -175,7 +184,8 @@
       "emoji": "🥔",
       "type": "word",
       "ex": "I want a baked potato with cheese.",
-      "exZh": "我要一個加起司的烤馬鈴薯。"
+      "exZh": "我要一個加起司的烤馬鈴薯。",
+      "icon": "icons/w/fast-food/baked-potato.svg"
     },
     {
       "en": "refill",
@@ -184,7 +194,8 @@
       "emoji": "🔄",
       "type": "word",
       "ex": "Soft drinks come with free refills.",
-      "exZh": "汽水可以免費續杯。"
+      "exZh": "汽水可以免費續杯。",
+      "icon": "icons/w/fast-food/refill.svg"
     },
     {
       "en": "kids’ meal",
@@ -193,7 +204,8 @@
       "emoji": "🧸",
       "type": "word",
       "ex": "The kids’ meal comes with a toy.",
-      "exZh": "兒童餐附一個玩具。"
+      "exZh": "兒童餐附一個玩具。",
+      "icon": "icons/w/fast-food/kids-meal.svg"
     },
     {
       "en": "tray",
@@ -202,7 +214,8 @@
       "emoji": "🍽️",
       "type": "word",
       "ex": "Put your tray on the table.",
-      "exZh": "把你的餐盤放在桌上。"
+      "exZh": "把你的餐盤放在桌上。",
+      "icon": "icons/w/fast-food/tray.svg"
     },
     {
       "en": "counter",
@@ -211,7 +224,8 @@
       "emoji": "🛎️",
       "type": "word",
       "ex": "Order at the counter.",
-      "exZh": "請在櫃檯點餐。"
+      "exZh": "請在櫃檯點餐。",
+      "icon": "icons/w/fast-food/counter.svg"
     },
     {
       "en": "cashier",
@@ -220,7 +234,8 @@
       "emoji": "🧑‍💼",
       "type": "word",
       "ex": "The cashier gave me the receipt.",
-      "exZh": "收銀員給了我收據。"
+      "exZh": "收銀員給了我收據。",
+      "icon": "icons/w/fast-food/cashier.svg"
     },
     {
       "en": "coupon",
@@ -229,7 +244,8 @@
       "emoji": "🎟️",
       "type": "word",
       "ex": "I have a coupon for a free drink.",
-      "exZh": "我有一張免費飲料的優惠券。"
+      "exZh": "我有一張免費飲料的優惠券。",
+      "icon": "icons/w/fast-food/coupon.svg"
     },
     {
       "en": "drive-thru",
@@ -238,7 +254,8 @@
       "emoji": "🚗",
       "type": "word",
       "ex": "We got dinner at the drive-thru.",
-      "exZh": "我們在得來速買了晚餐。"
+      "exZh": "我們在得來速買了晚餐。",
+      "icon": "icons/w/fast-food/drive-thru.svg"
     },
     {
       "en": "takeout",
@@ -265,7 +282,8 @@
       "emoji": "📱",
       "type": "word",
       "ex": "You can order through the app.",
-      "exZh": "你可以用 app 點餐。"
+      "exZh": "你可以用 app 點餐。",
+      "icon": "icons/w/fast-food/app.svg"
     },
     {
       "en": "cheeseburger",
@@ -274,7 +292,8 @@
       "emoji": "🧀",
       "type": "word",
       "ex": "One cheeseburger without onions.",
-      "exZh": "一個起司漢堡，不要洋蔥。"
+      "exZh": "一個起司漢堡，不要洋蔥。",
+      "icon": "icons/w/fast-food/cheeseburger.svg"
     },
     {
       "en": "medium",
@@ -283,7 +302,8 @@
       "emoji": "🥤",
       "type": "word",
       "ex": "A medium fries, please.",
-      "exZh": "請給我一份中薯。"
+      "exZh": "請給我一份中薯。",
+      "icon": "icons/w/fast-food/medium.svg"
     },
     {
       "en": "large",
@@ -292,7 +312,8 @@
       "emoji": "🪣",
       "type": "word",
       "ex": "Make the drink large.",
-      "exZh": "飲料要換大杯。"
+      "exZh": "飲料要換大杯。",
+      "icon": "icons/w/fast-food/large.svg"
     },
     {
       "en": "fried chicken",
@@ -310,7 +331,8 @@
       "emoji": "🛍️",
       "type": "phrase",
       "ex": "For here or to go?",
-      "exZh": "內用還是外帶？"
+      "exZh": "內用還是外帶？",
+      "icon": "icons/w/fast-food/for-here-or-to-go.svg"
     },
     {
       "en": "make it a combo",
@@ -319,7 +341,8 @@
       "emoji": "🍱",
       "type": "phrase",
       "ex": "Can you make it a combo?",
-      "exZh": "可以幫我換成套餐嗎？"
+      "exZh": "可以幫我換成套餐嗎？",
+      "icon": "icons/w/fast-food/make-it-a-combo.svg"
     },
     {
       "en": "hold the onions",
@@ -328,7 +351,8 @@
       "emoji": "🚫",
       "type": "phrase",
       "ex": "A burger, and hold the onions.",
-      "exZh": "一個漢堡，不要洋蔥。"
+      "exZh": "一個漢堡，不要洋蔥。",
+      "icon": "icons/w/fast-food/hold-the-onions.svg"
     },
     {
       "en": "extra ketchup",
@@ -337,7 +361,8 @@
       "emoji": "🍅",
       "type": "phrase",
       "ex": "I'd like extra ketchup, please.",
-      "exZh": "請多給我一些番茄醬。"
+      "exZh": "請多給我一些番茄醬。",
+      "icon": "icons/w/fast-food/extra-ketchup.svg"
     },
     {
       "en": "free refill",
@@ -346,7 +371,8 @@
       "emoji": "🥤",
       "type": "phrase",
       "ex": "The drinks come with a free refill.",
-      "exZh": "飲料可以免費續杯。"
+      "exZh": "飲料可以免費續杯。",
+      "icon": "icons/w/fast-food/free-refill.svg"
     },
     {
       "en": "pick up the order",
@@ -355,7 +381,8 @@
       "emoji": "🛍️",
       "type": "phrase",
       "ex": "I'm here to pick up the order for Lin.",
-      "exZh": "我來幫林先生取餐。"
+      "exZh": "我來幫林先生取餐。",
+      "icon": "icons/w/fast-food/pick-up-the-order.svg"
     }
   ],
   "sentences": [

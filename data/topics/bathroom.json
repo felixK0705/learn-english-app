@@ -40,7 +40,8 @@
       "emoji": "🧖",
       "type": "word",
       "ex": "Can I borrow a clean towel?",
-      "exZh": "我可以借一條乾淨的毛巾嗎？"
+      "exZh": "我可以借一條乾淨的毛巾嗎？",
+      "icon": "icons/w/bathroom/towel.svg"
     },
     {
       "en": "soap",
@@ -58,7 +59,8 @@
       "emoji": "🧴",
       "type": "word",
       "ex": "This shampoo smells like apples.",
-      "exZh": "這瓶洗髮精聞起來像蘋果。"
+      "exZh": "這瓶洗髮精聞起來像蘋果。",
+      "icon": "icons/w/bathroom/shampoo.svg"
     },
     {
       "en": "toothbrush",
@@ -76,7 +78,8 @@
       "emoji": "🦷",
       "type": "word",
       "ex": "We're out of toothpaste.",
-      "exZh": "我們的牙膏用完了。"
+      "exZh": "我們的牙膏用完了。",
+      "icon": "icons/w/bathroom/toothpaste.svg"
     },
     {
       "en": "comb",
@@ -85,7 +88,8 @@
       "emoji": "💇",
       "type": "word",
       "ex": "She combed her hair with a small comb.",
-      "exZh": "她用一把小梳子梳頭髮。"
+      "exZh": "她用一把小梳子梳頭髮。",
+      "icon": "icons/w/bathroom/comb.svg"
     },
     {
       "en": "razor",
@@ -103,7 +107,8 @@
       "emoji": "🟦",
       "type": "word",
       "ex": "Step on the bath mat, not the wet floor.",
-      "exZh": "踩在浴室踏墊上，不要踩濕地板。"
+      "exZh": "踩在浴室踏墊上，不要踩濕地板。",
+      "icon": "icons/w/bathroom/bath-mat.svg"
     },
     {
       "en": "shower curtain",
@@ -112,7 +117,8 @@
       "emoji": "🪟",
       "type": "word",
       "ex": "Pull the shower curtain closed.",
-      "exZh": "把浴簾拉上。"
+      "exZh": "把浴簾拉上。",
+      "icon": "icons/w/bathroom/shower-curtain.svg"
     },
     {
       "en": "toilet paper",
@@ -130,7 +136,8 @@
       "emoji": "🤧",
       "type": "word",
       "ex": "I need a tissue for my nose.",
-      "exZh": "我需要一張面紙擤鼻涕。"
+      "exZh": "我需要一張面紙擤鼻涕。",
+      "icon": "icons/w/bathroom/tissue.svg"
     },
     {
       "en": "scale",
@@ -139,7 +146,8 @@
       "emoji": "⚖️",
       "type": "word",
       "ex": "I stepped on the scale this morning.",
-      "exZh": "我今天早上站上了體重計。"
+      "exZh": "我今天早上站上了體重計。",
+      "icon": "icons/w/bathroom/scale.svg"
     },
     {
       "en": "nail clipper",
@@ -148,7 +156,8 @@
       "emoji": "✂️",
       "type": "word",
       "ex": "Can I use your nail clipper?",
-      "exZh": "我可以用你的指甲剪嗎？"
+      "exZh": "我可以用你的指甲剪嗎？",
+      "icon": "icons/w/bathroom/nail-clipper.svg"
     },
     {
       "en": "wastebasket",
@@ -166,7 +175,8 @@
       "emoji": "🕳️",
       "type": "word",
       "ex": "The drain is blocked by hair.",
-      "exZh": "排水孔被頭髮堵住了。"
+      "exZh": "排水孔被頭髮堵住了。",
+      "icon": "icons/w/bathroom/drain.svg"
     },
     {
       "en": "bucket",
@@ -184,7 +194,8 @@
       "emoji": "🧽",
       "type": "word",
       "ex": "Use a washcloth to wash your face.",
-      "exZh": "用小方巾洗臉。"
+      "exZh": "用小方巾洗臉。",
+      "icon": "icons/w/bathroom/washcloth.svg"
     },
     {
       "en": "bathrobe",
@@ -193,7 +204,8 @@
       "emoji": "🥋",
       "type": "word",
       "ex": "He wore a bathrobe after the bath.",
-      "exZh": "他洗完澡穿上了浴袍。"
+      "exZh": "他洗完澡穿上了浴袍。",
+      "icon": "icons/w/bathroom/bathrobe.svg"
     },
     {
       "en": "slippers",
@@ -220,7 +232,8 @@
       "emoji": "🧵",
       "type": "word",
       "ex": "The dentist told me to use dental floss.",
-      "exZh": "牙醫要我使用牙線。"
+      "exZh": "牙醫要我使用牙線。",
+      "icon": "icons/w/bathroom/dental-floss.svg"
     },
     {
       "en": "plunger",
@@ -247,7 +260,8 @@
       "emoji": "🪮",
       "type": "word",
       "ex": "Where is my hairbrush?",
-      "exZh": "我的髮梳在哪裡？"
+      "exZh": "我的髮梳在哪裡？",
+      "icon": "icons/w/bathroom/hairbrush.svg"
     },
     {
       "en": "lotion",
@@ -265,7 +279,8 @@
       "emoji": "🚿",
       "type": "phrase",
       "ex": "I take a shower every evening.",
-      "exZh": "我每天晚上沖澡。"
+      "exZh": "我每天晚上沖澡。",
+      "icon": "icons/w/bathroom/take-a-shower.svg"
     },
     {
       "en": "take a bath",
@@ -283,7 +298,8 @@
       "emoji": "🚽",
       "type": "phrase",
       "ex": "Remember to flush the toilet.",
-      "exZh": "記得要沖馬桶。"
+      "exZh": "記得要沖馬桶。",
+      "icon": "icons/w/bathroom/flush-the-toilet.svg"
     },
     {
       "en": "wash your hands",
@@ -292,7 +308,8 @@
       "emoji": "🙌",
       "type": "phrase",
       "ex": "Wash your hands before dinner.",
-      "exZh": "吃飯前要洗手。"
+      "exZh": "吃飯前要洗手。",
+      "icon": "icons/w/bathroom/wash-your-hands.svg"
     },
     {
       "en": "wash your face",
@@ -301,7 +318,8 @@
       "emoji": "😊",
       "type": "phrase",
       "ex": "He washes his face with cold water.",
-      "exZh": "他用冷水洗臉。"
+      "exZh": "他用冷水洗臉。",
+      "icon": "icons/w/bathroom/wash-your-face.svg"
     },
     {
       "en": "dry your hair",
@@ -310,7 +328,8 @@
       "emoji": "💆",
       "type": "phrase",
       "ex": "Dry your hair before you go out.",
-      "exZh": "出門前把頭髮吹乾。"
+      "exZh": "出門前把頭髮吹乾。",
+      "icon": "icons/w/bathroom/dry-your-hair.svg"
     },
     {
       "en": "rinse off",
@@ -319,7 +338,8 @@
       "emoji": "💦",
       "type": "phrase",
       "ex": "Rinse off the soap with warm water.",
-      "exZh": "用溫水把肥皂沖乾淨。"
+      "exZh": "用溫水把肥皂沖乾淨。",
+      "icon": "icons/w/bathroom/rinse-off.svg"
     }
   ],
   "sentences": [

@@ -49,7 +49,8 @@
       "emoji": "🗓️",
       "type": "word",
       "ex": "I have three classes this week.",
-      "exZh": "我這週有三堂課。"
+      "exZh": "我這週有三堂課。",
+      "icon": "icons/w/time-calendar/week.svg"
     },
     {
       "en": "month",
@@ -58,7 +59,8 @@
       "emoji": "🈷️",
       "type": "word",
       "ex": "My birthday is next month.",
-      "exZh": "我的生日在下個月。"
+      "exZh": "我的生日在下個月。",
+      "icon": "icons/w/time-calendar/month.svg"
     },
     {
       "en": "year",
@@ -67,7 +69,8 @@
       "emoji": "🎆",
       "type": "word",
       "ex": "We visit Grandma once a year.",
-      "exZh": "我們一年去看外婆一次。"
+      "exZh": "我們一年去看外婆一次。",
+      "icon": "icons/w/time-calendar/year.svg"
     },
     {
       "en": "morning",
@@ -85,7 +88,8 @@
       "emoji": "🌞",
       "type": "word",
       "ex": "We have art class this afternoon.",
-      "exZh": "我們今天下午有美術課。"
+      "exZh": "我們今天下午有美術課。",
+      "icon": "icons/w/time-calendar/afternoon.svg"
     },
     {
       "en": "evening",
@@ -103,7 +107,8 @@
       "emoji": "🕛",
       "type": "word",
       "ex": "Lunch is at noon.",
-      "exZh": "午餐在中午。"
+      "exZh": "午餐在中午。",
+      "icon": "icons/w/time-calendar/noon.svg"
     },
     {
       "en": "midnight",
@@ -112,7 +117,8 @@
       "emoji": "🌃",
       "type": "word",
       "ex": "The party ended at midnight.",
-      "exZh": "派對在午夜結束。"
+      "exZh": "派對在午夜結束。",
+      "icon": "icons/w/time-calendar/midnight.svg"
     },
     {
       "en": "today",
@@ -121,7 +127,8 @@
       "emoji": "📍",
       "type": "word",
       "ex": "Today is my lucky day.",
-      "exZh": "今天是我的幸運日。"
+      "exZh": "今天是我的幸運日。",
+      "icon": "icons/w/time-calendar/today.svg"
     },
     {
       "en": "tomorrow",
@@ -130,7 +137,8 @@
       "emoji": "➡️",
       "type": "word",
       "ex": "I'll see you tomorrow.",
-      "exZh": "我明天會見到你。"
+      "exZh": "我明天會見到你。",
+      "icon": "icons/w/time-calendar/tomorrow.svg"
     },
     {
       "en": "yesterday",
@@ -139,7 +147,8 @@
       "emoji": "⬅️",
       "type": "word",
       "ex": "I was sick yesterday.",
-      "exZh": "我昨天生病了。"
+      "exZh": "我昨天生病了。",
+      "icon": "icons/w/time-calendar/yesterday.svg"
     },
     {
       "en": "weekend",
@@ -148,7 +157,8 @@
       "emoji": "🎉",
       "type": "word",
       "ex": "What are you doing this weekend?",
-      "exZh": "你這個週末要做什麼？"
+      "exZh": "你這個週末要做什麼？",
+      "icon": "icons/w/time-calendar/weekend.svg"
     },
     {
       "en": "calendar",
@@ -175,7 +185,8 @@
       "emoji": "1️⃣",
       "type": "word",
       "ex": "I hate Monday mornings.",
-      "exZh": "我討厭星期一早上。"
+      "exZh": "我討厭星期一早上。",
+      "icon": "icons/w/time-calendar/monday.svg"
     },
     {
       "en": "Tuesday",
@@ -184,7 +195,8 @@
       "emoji": "2️⃣",
       "type": "word",
       "ex": "We have a test on Tuesday.",
-      "exZh": "我們星期二有考試。"
+      "exZh": "我們星期二有考試。",
+      "icon": "icons/w/time-calendar/tuesday.svg"
     },
     {
       "en": "Wednesday",
@@ -193,7 +205,8 @@
       "emoji": "3️⃣",
       "type": "word",
       "ex": "Wednesday is halfway through the week.",
-      "exZh": "星期三是一週的一半。"
+      "exZh": "星期三是一週的一半。",
+      "icon": "icons/w/time-calendar/wednesday.svg"
     },
     {
       "en": "Thursday",
@@ -202,7 +215,8 @@
       "emoji": "4️⃣",
       "type": "word",
       "ex": "I play basketball on Thursday.",
-      "exZh": "我星期四打籃球。"
+      "exZh": "我星期四打籃球。",
+      "icon": "icons/w/time-calendar/thursday.svg"
     },
     {
       "en": "Friday",
@@ -211,7 +225,8 @@
       "emoji": "5️⃣",
       "type": "word",
       "ex": "Friday is my favorite day.",
-      "exZh": "星期五是我最喜歡的日子。"
+      "exZh": "星期五是我最喜歡的日子。",
+      "icon": "icons/w/time-calendar/friday.svg"
     },
     {
       "en": "Saturday",
@@ -220,7 +235,8 @@
       "emoji": "6️⃣",
       "type": "word",
       "ex": "We go hiking on Saturday.",
-      "exZh": "我們星期六去健行。"
+      "exZh": "我們星期六去健行。",
+      "icon": "icons/w/time-calendar/saturday.svg"
     },
     {
       "en": "Sunday",
@@ -229,7 +245,8 @@
       "emoji": "7️⃣",
       "type": "word",
       "ex": "Sunday is a day of rest.",
-      "exZh": "星期日是休息的日子。"
+      "exZh": "星期日是休息的日子。",
+      "icon": "icons/w/time-calendar/sunday.svg"
     },
     {
       "en": "January",
@@ -238,7 +255,8 @@
       "emoji": "❄️",
       "type": "word",
       "ex": "New Year's Day is in January.",
-      "exZh": "元旦在一月。"
+      "exZh": "元旦在一月。",
+      "icon": "icons/w/time-calendar/january.svg"
     },
     {
       "en": "April",
@@ -247,7 +265,8 @@
       "emoji": "🌦️",
       "type": "word",
       "ex": "It rains a lot in April.",
-      "exZh": "四月常常下雨。"
+      "exZh": "四月常常下雨。",
+      "icon": "icons/w/time-calendar/april.svg"
     },
     {
       "en": "July",
@@ -256,7 +275,8 @@
       "emoji": "☀️",
       "type": "word",
       "ex": "Summer vacation starts in July.",
-      "exZh": "暑假從七月開始。"
+      "exZh": "暑假從七月開始。",
+      "icon": "icons/w/time-calendar/july.svg"
     },
     {
       "en": "October",
@@ -265,7 +285,8 @@
       "emoji": "🎃",
       "type": "word",
       "ex": "Halloween is in October.",
-      "exZh": "萬聖節在十月。"
+      "exZh": "萬聖節在十月。",
+      "icon": "icons/w/time-calendar/october.svg"
     },
     {
       "en": "December",
@@ -274,7 +295,8 @@
       "emoji": "🎄",
       "type": "word",
       "ex": "Christmas is in December.",
-      "exZh": "聖誕節在十二月。"
+      "exZh": "聖誕節在十二月。",
+      "icon": "icons/w/time-calendar/december.svg"
     },
     {
       "en": "half past",
@@ -283,7 +305,8 @@
       "emoji": "🕧",
       "type": "phrase",
       "ex": "It's half past three.",
-      "exZh": "現在是三點半。"
+      "exZh": "現在是三點半。",
+      "icon": "icons/w/time-calendar/half-past.svg"
     },
     {
       "en": "a quarter to",
@@ -292,7 +315,8 @@
       "emoji": "🕒",
       "type": "phrase",
       "ex": "The class starts at a quarter to nine.",
-      "exZh": "課在八點四十五分開始。"
+      "exZh": "課在八點四十五分開始。",
+      "icon": "icons/w/time-calendar/a-quarter-to.svg"
     },
     {
       "en": "on time",
@@ -301,7 +325,8 @@
       "emoji": "✅",
       "type": "phrase",
       "ex": "Please be on time for school.",
-      "exZh": "上學請準時。"
+      "exZh": "上學請準時。",
+      "icon": "icons/w/time-calendar/on-time.svg"
     },
     {
       "en": "in the morning",
@@ -319,7 +344,8 @@
       "emoji": "🔁",
       "type": "phrase",
       "ex": "I read English every day.",
-      "exZh": "我每天讀英文。"
+      "exZh": "我每天讀英文。",
+      "icon": "icons/w/time-calendar/every-day.svg"
     },
     {
       "en": "days of the week",
@@ -328,7 +354,8 @@
       "emoji": "🗓️",
       "type": "phrase",
       "ex": "Can you say the days of the week?",
-      "exZh": "你會說一週七天嗎？"
+      "exZh": "你會說一週七天嗎？",
+      "icon": "icons/w/time-calendar/days-of-the-week.svg"
     },
     {
       "en": "next week",
@@ -337,7 +364,8 @@
       "emoji": "⏭️",
       "type": "phrase",
       "ex": "We have a trip next week.",
-      "exZh": "我們下週有一趟旅行。"
+      "exZh": "我們下週有一趟旅行。",
+      "icon": "icons/w/time-calendar/next-week.svg"
     },
     {
       "en": "last year",
@@ -346,7 +374,8 @@
       "emoji": "⏮️",
       "type": "phrase",
       "ex": "I moved here last year.",
-      "exZh": "我去年搬來這裡。"
+      "exZh": "我去年搬來這裡。",
+      "icon": "icons/w/time-calendar/last-year.svg"
     }
   ],
   "sentences": [

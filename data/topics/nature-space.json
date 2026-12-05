@@ -22,7 +22,8 @@
       "emoji": "⛰️",
       "type": "word",
       "ex": "The house is on a small hill.",
-      "exZh": "房子在一座小山丘上。"
+      "exZh": "房子在一座小山丘上。",
+      "icon": "icons/w/nature-space/hill.svg"
     },
     {
       "en": "river",
@@ -31,7 +32,8 @@
       "emoji": "🏞️",
       "type": "word",
       "ex": "The river flows into the sea.",
-      "exZh": "河流流入大海。"
+      "exZh": "河流流入大海。",
+      "icon": "icons/w/nature-space/river.svg"
     },
     {
       "en": "lake",
@@ -40,7 +42,8 @@
       "emoji": "🛶",
       "type": "word",
       "ex": "We rowed a boat on the lake.",
-      "exZh": "我們在湖上划船。"
+      "exZh": "我們在湖上划船。",
+      "icon": "icons/w/nature-space/lake.svg"
     },
     {
       "en": "waterfall",
@@ -49,7 +52,8 @@
       "emoji": "💦",
       "type": "word",
       "ex": "The waterfall is very high.",
-      "exZh": "這座瀑布非常高。"
+      "exZh": "這座瀑布非常高。",
+      "icon": "icons/w/nature-space/waterfall.svg"
     },
     {
       "en": "forest",
@@ -58,7 +62,8 @@
       "emoji": "🌲",
       "type": "word",
       "ex": "Many animals live in the forest.",
-      "exZh": "許多動物住在森林裡。"
+      "exZh": "許多動物住在森林裡。",
+      "icon": "icons/w/nature-space/forest.svg"
     },
     {
       "en": "desert",
@@ -85,7 +90,8 @@
       "emoji": "🌄",
       "type": "word",
       "ex": "A small village lies in the valley.",
-      "exZh": "山谷裡有一座小村莊。"
+      "exZh": "山谷裡有一座小村莊。",
+      "icon": "icons/w/nature-space/valley.svg"
     },
     {
       "en": "volcano",
@@ -103,7 +109,8 @@
       "emoji": "🕳️",
       "type": "word",
       "ex": "Bats live in the cave.",
-      "exZh": "蝙蝠住在洞穴裡。"
+      "exZh": "蝙蝠住在洞穴裡。",
+      "icon": "icons/w/nature-space/cave.svg"
     },
     {
       "en": "cliff",
@@ -112,7 +119,8 @@
       "emoji": "🧗",
       "type": "word",
       "ex": "Don't stand near the cliff.",
-      "exZh": "不要站在懸崖邊。"
+      "exZh": "不要站在懸崖邊。",
+      "icon": "icons/w/nature-space/cliff.svg"
     },
     {
       "en": "rock",
@@ -130,7 +138,8 @@
       "emoji": "🌤️",
       "type": "word",
       "ex": "The sky is clear and blue.",
-      "exZh": "天空晴朗又湛藍。"
+      "exZh": "天空晴朗又湛藍。",
+      "icon": "icons/w/nature-space/sky.svg"
     },
     {
       "en": "sun",
@@ -184,7 +193,8 @@
       "emoji": "🌌",
       "type": "word",
       "ex": "Our galaxy has billions of stars.",
-      "exZh": "我們的銀河系有數十億顆星星。"
+      "exZh": "我們的銀河系有數十億顆星星。",
+      "icon": "icons/w/nature-space/galaxy.svg"
     },
     {
       "en": "comet",
@@ -193,7 +203,8 @@
       "emoji": "☄️",
       "type": "word",
       "ex": "A comet has a long bright tail.",
-      "exZh": "彗星有一條明亮的長尾巴。"
+      "exZh": "彗星有一條明亮的長尾巴。",
+      "icon": "icons/w/nature-space/comet.svg"
     },
     {
       "en": "meteor",
@@ -202,7 +213,8 @@
       "emoji": "🌠",
       "type": "word",
       "ex": "We saw a meteor last night.",
-      "exZh": "我們昨晚看到一顆流星。"
+      "exZh": "我們昨晚看到一顆流星。",
+      "icon": "icons/w/nature-space/meteor.svg"
     },
     {
       "en": "rocket",
@@ -220,7 +232,8 @@
       "emoji": "🛸",
       "type": "word",
       "ex": "The spaceship landed on the moon.",
-      "exZh": "太空船降落在月球上。"
+      "exZh": "太空船降落在月球上。",
+      "icon": "icons/w/nature-space/spaceship.svg"
     },
     {
       "en": "astronaut",
@@ -274,7 +287,8 @@
       "emoji": "🌌",
       "type": "word",
       "ex": "The universe is very large.",
-      "exZh": "宇宙非常遼闊。"
+      "exZh": "宇宙非常遼闊。",
+      "icon": "icons/w/nature-space/universe.svg"
     },
     {
       "en": "solar system",
@@ -283,7 +297,8 @@
       "emoji": "🪐",
       "type": "phrase",
       "ex": "Earth is in the solar system.",
-      "exZh": "地球在太陽系裡。"
+      "exZh": "地球在太陽系裡。",
+      "icon": "icons/w/nature-space/solar-system.svg"
     },
     {
       "en": "outer space",
@@ -292,7 +307,8 @@
       "emoji": "🌌",
       "type": "phrase",
       "ex": "There is no air in outer space.",
-      "exZh": "外太空沒有空氣。"
+      "exZh": "外太空沒有空氣。",
+      "icon": "icons/w/nature-space/outer-space.svg"
     },
     {
       "en": "full moon",
@@ -301,7 +317,8 @@
       "emoji": "🌕",
       "type": "phrase",
       "ex": "There is a full moon tonight.",
-      "exZh": "今晚是滿月。"
+      "exZh": "今晚是滿月。",
+      "icon": "icons/w/nature-space/full-moon.svg"
     },
     {
       "en": "shooting star",
@@ -319,7 +336,8 @@
       "emoji": "🕳️",
       "type": "phrase",
       "ex": "A black hole pulls in everything.",
-      "exZh": "黑洞會吸入所有東西。"
+      "exZh": "黑洞會吸入所有東西。",
+      "icon": "icons/w/nature-space/black-hole.svg"
     },
     {
       "en": "Milky Way",
@@ -337,7 +355,8 @@
       "emoji": "⛺",
       "type": "phrase",
       "ex": "We love to go camping by the lake.",
-      "exZh": "我們喜歡去湖邊露營。"
+      "exZh": "我們喜歡去湖邊露營。",
+      "icon": "icons/w/nature-space/go-camping.svg"
     }
   ],
   "sentences": [

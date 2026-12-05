@@ -13,7 +13,8 @@
       "emoji": "🔪",
       "type": "word",
       "ex": "The butcher cut the pork into small pieces.",
-      "exZh": "肉販把豬肉切成小塊。"
+      "exZh": "肉販把豬肉切成小塊。",
+      "icon": "icons/w/meat-seafood/butcher.svg"
     },
     {
       "en": "beef",
@@ -22,7 +23,8 @@
       "emoji": "🐄",
       "type": "word",
       "ex": "Beef is more expensive than pork.",
-      "exZh": "牛肉比豬肉貴。"
+      "exZh": "牛肉比豬肉貴。",
+      "icon": "icons/w/meat-seafood/beef.svg"
     },
     {
       "en": "pork",
@@ -31,7 +33,8 @@
       "emoji": "🐖",
       "type": "word",
       "ex": "We made dumplings with pork.",
-      "exZh": "我們用豬肉做水餃。"
+      "exZh": "我們用豬肉做水餃。",
+      "icon": "icons/w/meat-seafood/pork.svg"
     },
     {
       "en": "chicken",
@@ -67,7 +70,8 @@
       "emoji": "🦃",
       "type": "word",
       "ex": "Americans eat turkey on Thanksgiving.",
-      "exZh": "美國人在感恩節吃火雞。"
+      "exZh": "美國人在感恩節吃火雞。",
+      "icon": "icons/w/meat-seafood/turkey.svg"
     },
     {
       "en": "sausage",
@@ -76,7 +80,8 @@
       "emoji": "🌭",
       "type": "word",
       "ex": "Grilled sausage smells so good.",
-      "exZh": "烤香腸聞起來好香。"
+      "exZh": "烤香腸聞起來好香。",
+      "icon": "icons/w/meat-seafood/sausage.svg"
     },
     {
       "en": "bacon",
@@ -94,7 +99,8 @@
       "emoji": "🍲",
       "type": "word",
       "ex": "Mom made beef stew for dinner.",
-      "exZh": "媽媽晚餐做了燉牛肉。"
+      "exZh": "媽媽晚餐做了燉牛肉。",
+      "icon": "icons/w/meat-seafood/stew.svg"
     },
     {
       "en": "steak",
@@ -112,7 +118,8 @@
       "emoji": "🍖",
       "type": "word",
       "ex": "Pork ribs cook well in soup.",
-      "exZh": "豬排骨很適合煮湯。"
+      "exZh": "豬排骨很適合煮湯。",
+      "icon": "icons/w/meat-seafood/ribs.svg"
     },
     {
       "en": "drumstick",
@@ -130,7 +137,8 @@
       "emoji": "🪽",
       "type": "word",
       "ex": "Do you want some spicy chicken wings?",
-      "exZh": "你要來點辣味雞翅嗎？"
+      "exZh": "你要來點辣味雞翅嗎？",
+      "icon": "icons/w/meat-seafood/wing.svg"
     },
     {
       "en": "frozen",
@@ -139,7 +147,8 @@
       "emoji": "🧊",
       "type": "word",
       "ex": "Is this shrimp fresh or frozen?",
-      "exZh": "這些蝦子是新鮮的還是冷凍的？"
+      "exZh": "這些蝦子是新鮮的還是冷凍的？",
+      "icon": "icons/w/meat-seafood/frozen.svg"
     },
     {
       "en": "bone",
@@ -175,7 +184,8 @@
       "emoji": "🍣",
       "type": "word",
       "ex": "Salmon sushi is my favorite.",
-      "exZh": "鮭魚壽司是我的最愛。"
+      "exZh": "鮭魚壽司是我的最愛。",
+      "icon": "icons/w/meat-seafood/salmon.svg"
     },
     {
       "en": "tuna",
@@ -184,7 +194,8 @@
       "emoji": "🥫",
       "type": "word",
       "ex": "She made a tuna sandwich.",
-      "exZh": "她做了鮪魚三明治。"
+      "exZh": "她做了鮪魚三明治。",
+      "icon": "icons/w/meat-seafood/tuna.svg"
     },
     {
       "en": "fish cake",
@@ -256,7 +267,8 @@
       "emoji": "🐚",
       "type": "word",
       "ex": "Clam soup is light and tasty.",
-      "exZh": "蛤蜊湯清淡又好喝。"
+      "exZh": "蛤蜊湯清淡又好喝。",
+      "icon": "icons/w/meat-seafood/clam.svg"
     },
     {
       "en": "meat",
@@ -274,7 +286,8 @@
       "emoji": "🦪",
       "type": "word",
       "ex": "We had seafood by the sea.",
-      "exZh": "我們在海邊吃海鮮。"
+      "exZh": "我們在海邊吃海鮮。",
+      "icon": "icons/w/meat-seafood/seafood.svg"
     },
     {
       "en": "chicken breast",
@@ -283,7 +296,8 @@
       "emoji": "🍗",
       "type": "phrase",
       "ex": "Chicken breast is low in fat.",
-      "exZh": "雞胸肉脂肪很少。"
+      "exZh": "雞胸肉脂肪很少。",
+      "icon": "icons/w/meat-seafood/chicken-breast.svg"
     },
     {
       "en": "ground beef",
@@ -292,7 +306,8 @@
       "emoji": "🥩",
       "type": "phrase",
       "ex": "We need ground beef for the burgers.",
-      "exZh": "我們做漢堡需要牛絞肉。"
+      "exZh": "我們做漢堡需要牛絞肉。",
+      "icon": "icons/w/meat-seafood/ground-beef.svg"
     },
     {
       "en": "a pound of pork",
@@ -301,7 +316,8 @@
       "emoji": "⚖️",
       "type": "phrase",
       "ex": "I'd like a pound of pork, please.",
-      "exZh": "請給我一磅豬肉。"
+      "exZh": "請給我一磅豬肉。",
+      "icon": "icons/w/meat-seafood/a-pound-of-pork.svg"
     },
     {
       "en": "medium rare",
@@ -310,7 +326,8 @@
       "emoji": "🥩",
       "type": "phrase",
       "ex": "I like my steak medium rare.",
-      "exZh": "我的牛排要三分熟。"
+      "exZh": "我的牛排要三分熟。",
+      "icon": "icons/w/meat-seafood/medium-rare.svg"
     },
     {
       "en": "cut up",
@@ -319,7 +336,8 @@
       "emoji": "🔪",
       "type": "phrase",
       "ex": "Please cut up the chicken for me.",
-      "exZh": "請幫我把雞肉切塊。"
+      "exZh": "請幫我把雞肉切塊。",
+      "icon": "icons/w/meat-seafood/cut-up.svg"
     },
     {
       "en": "remove the bones",
@@ -328,7 +346,8 @@
       "emoji": "🦴",
       "type": "phrase",
       "ex": "Can you remove the bones for me?",
-      "exZh": "你可以幫我去骨嗎？"
+      "exZh": "你可以幫我去骨嗎？",
+      "icon": "icons/w/meat-seafood/remove-the-bones.svg"
     }
   ],
   "sentences": [

@@ -49,7 +49,8 @@
       "emoji": "🏖️",
       "type": "word",
       "ex": "The baby plays in the sandbox.",
-      "exZh": "寶寶在沙坑裡玩。"
+      "exZh": "寶寶在沙坑裡玩。",
+      "icon": "icons/w/park/sandbox.svg"
     },
     {
       "en": "jungle gym",
@@ -58,7 +59,8 @@
       "emoji": "🧗",
       "type": "word",
       "ex": "He climbed to the top of the jungle gym.",
-      "exZh": "他爬到了攀爬架的頂端。"
+      "exZh": "他爬到了攀爬架的頂端。",
+      "icon": "icons/w/park/jungle-gym.svg"
     },
     {
       "en": "fountain",
@@ -76,7 +78,8 @@
       "emoji": "🪷",
       "type": "word",
       "ex": "There are ducks in the pond.",
-      "exZh": "池塘裡有幾隻鴨子。"
+      "exZh": "池塘裡有幾隻鴨子。",
+      "icon": "icons/w/park/pond.svg"
     },
     {
       "en": "duck",
@@ -94,7 +97,8 @@
       "emoji": "🪑",
       "type": "word",
       "ex": "Let's sit on that bench.",
-      "exZh": "我們坐在那張長椅上吧。"
+      "exZh": "我們坐在那張長椅上吧。",
+      "icon": "icons/w/park/bench.svg"
     },
     {
       "en": "ball",
@@ -112,7 +116,8 @@
       "emoji": "🌿",
       "type": "word",
       "ex": "Please keep off the lawn.",
-      "exZh": "請勿踐踏草坪。"
+      "exZh": "請勿踐踏草坪。",
+      "icon": "icons/w/park/lawn.svg"
     },
     {
       "en": "tree",
@@ -148,7 +153,8 @@
       "emoji": "🧺",
       "type": "word",
       "ex": "We packed a picnic lunch.",
-      "exZh": "我們準備了野餐午餐。"
+      "exZh": "我們準備了野餐午餐。",
+      "icon": "icons/w/park/picnic.svg"
     },
     {
       "en": "jogger",
@@ -193,7 +199,8 @@
       "emoji": "🪢",
       "type": "word",
       "ex": "The girls are playing jump rope on the path.",
-      "exZh": "女孩們在小路上跳繩。"
+      "exZh": "女孩們在小路上跳繩。",
+      "icon": "icons/w/park/jump-rope.svg"
     },
     {
       "en": "squirrel",
@@ -211,7 +218,8 @@
       "emoji": "🕊️",
       "type": "word",
       "ex": "Pigeons are eating bread crumbs.",
-      "exZh": "鴿子正在吃麵包屑。"
+      "exZh": "鴿子正在吃麵包屑。",
+      "icon": "icons/w/park/pigeon.svg"
     },
     {
       "en": "statue",
@@ -229,7 +237,8 @@
       "emoji": "🦮",
       "type": "word",
       "ex": "Keep your dog on a leash.",
-      "exZh": "請用牽繩牽好你的狗。"
+      "exZh": "請用牽繩牽好你的狗。",
+      "icon": "icons/w/park/leash.svg"
     },
     {
       "en": "puppy",
@@ -247,7 +256,8 @@
       "emoji": "💦",
       "type": "word",
       "ex": "Kids ran through the sprinkler.",
-      "exZh": "孩子們跑過灑水器。"
+      "exZh": "孩子們跑過灑水器。",
+      "icon": "icons/w/park/sprinkler.svg"
     },
     {
       "en": "hill",
@@ -256,7 +266,8 @@
       "emoji": "⛰️",
       "type": "word",
       "ex": "We rolled down the grassy hill.",
-      "exZh": "我們從長滿草的山坡上滾下來。"
+      "exZh": "我們從長滿草的山坡上滾下來。",
+      "icon": "icons/w/park/hill.svg"
     },
     {
       "en": "bridge",
@@ -265,7 +276,8 @@
       "emoji": "🌉",
       "type": "word",
       "ex": "A small bridge crosses the stream.",
-      "exZh": "一座小橋橫跨溪流。"
+      "exZh": "一座小橋橫跨溪流。",
+      "icon": "icons/w/park/bridge.svg"
     },
     {
       "en": "recycling bin",
@@ -274,7 +286,8 @@
       "emoji": "♻️",
       "type": "word",
       "ex": "Put the bottle in the recycling bin.",
-      "exZh": "把瓶子丟進資源回收桶。"
+      "exZh": "把瓶子丟進資源回收桶。",
+      "icon": "icons/w/park/recycling-bin.svg"
     },
     {
       "en": "ice cream truck",
@@ -283,7 +296,8 @@
       "emoji": "🍦",
       "type": "word",
       "ex": "The ice cream truck is here!",
-      "exZh": "冰淇淋車來了！"
+      "exZh": "冰淇淋車來了！",
+      "icon": "icons/w/park/ice-cream-truck.svg"
     },
     {
       "en": "playground",
@@ -292,7 +306,8 @@
       "emoji": "🛝",
       "type": "word",
       "ex": "Kids are running on the playground.",
-      "exZh": "孩子們在遊樂場上跑來跑去。"
+      "exZh": "孩子們在遊樂場上跑來跑去。",
+      "icon": "icons/w/park/playground.svg"
     },
     {
       "en": "swing",
@@ -301,7 +316,8 @@
       "emoji": "🎠",
       "type": "word",
       "ex": "Push me on the swing, please.",
-      "exZh": "請在鞦韆上推我。"
+      "exZh": "請在鞦韆上推我。",
+      "icon": "icons/w/park/swing.svg"
     },
     {
       "en": "seesaw",
@@ -310,7 +326,8 @@
       "emoji": "⚖️",
       "type": "word",
       "ex": "Two kids are on the seesaw.",
-      "exZh": "兩個孩子在玩蹺蹺板。"
+      "exZh": "兩個孩子在玩蹺蹺板。",
+      "icon": "icons/w/park/seesaw.svg"
     },
     {
       "en": "stroller",
@@ -319,7 +336,8 @@
       "emoji": "👶",
       "type": "word",
       "ex": "A mom pushes a stroller down the path.",
-      "exZh": "一位媽媽推著嬰兒車走在小徑上。"
+      "exZh": "一位媽媽推著嬰兒車走在小徑上。",
+      "icon": "icons/w/park/stroller.svg"
     },
     {
       "en": "have a picnic",
@@ -328,7 +346,8 @@
       "emoji": "🥪",
       "type": "phrase",
       "ex": "Let's have a picnic by the lake.",
-      "exZh": "我們到湖邊野餐吧。"
+      "exZh": "我們到湖邊野餐吧。",
+      "icon": "icons/w/park/have-a-picnic.svg"
     },
     {
       "en": "fly a kite",
@@ -337,7 +356,8 @@
       "emoji": "🌬️",
       "type": "phrase",
       "ex": "It's windy, so we can fly a kite.",
-      "exZh": "今天有風，我們可以放風箏。"
+      "exZh": "今天有風，我們可以放風箏。",
+      "icon": "icons/w/park/fly-a-kite.svg"
     },
     {
       "en": "feed the ducks",
@@ -346,7 +366,8 @@
       "emoji": "🍞",
       "type": "phrase",
       "ex": "The children feed the ducks with bread.",
-      "exZh": "孩子們用麵包餵鴨子。"
+      "exZh": "孩子們用麵包餵鴨子。",
+      "icon": "icons/w/park/feed-the-ducks.svg"
     },
     {
       "en": "walk the dog",
@@ -355,7 +376,8 @@
       "emoji": "🐕",
       "type": "phrase",
       "ex": "I walk the dog every evening.",
-      "exZh": "我每天傍晚遛狗。"
+      "exZh": "我每天傍晚遛狗。",
+      "icon": "icons/w/park/walk-the-dog.svg"
     },
     {
       "en": "ride a bike",
@@ -373,7 +395,8 @@
       "emoji": "🏃‍♀️",
       "type": "phrase",
       "ex": "We played tag until it got dark.",
-      "exZh": "我們玩鬼抓人一直到天黑。"
+      "exZh": "我們玩鬼抓人一直到天黑。",
+      "icon": "icons/w/park/play-tag.svg"
     },
     {
       "en": "take a walk",

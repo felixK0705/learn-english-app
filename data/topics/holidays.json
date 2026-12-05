@@ -13,7 +13,8 @@
       "emoji": "🎌",
       "type": "word",
       "ex": "Is Monday a holiday?",
-      "exZh": "星期一是假日嗎？"
+      "exZh": "星期一是假日嗎？",
+      "icon": "icons/w/holidays/holiday.svg"
     },
     {
       "en": "festival",
@@ -22,7 +23,8 @@
       "emoji": "🎪",
       "type": "word",
       "ex": "The Lantern Festival is fun.",
-      "exZh": "元宵燈會很好玩。"
+      "exZh": "元宵燈會很好玩。",
+      "icon": "icons/w/holidays/festival.svg"
     },
     {
       "en": "celebrate",
@@ -40,7 +42,8 @@
       "emoji": "🐉",
       "type": "word",
       "ex": "We visit relatives at Lunar New Year.",
-      "exZh": "農曆新年我們會拜訪親戚。"
+      "exZh": "農曆新年我們會拜訪親戚。",
+      "icon": "icons/w/holidays/lunar-new-year.svg"
     },
     {
       "en": "red envelope",
@@ -94,7 +97,8 @@
       "emoji": "🍙",
       "type": "word",
       "ex": "We eat rice dumplings at the Dragon Boat Festival.",
-      "exZh": "端午節時我們吃粽子。"
+      "exZh": "端午節時我們吃粽子。",
+      "icon": "icons/w/holidays/rice-dumpling.svg"
     },
     {
       "en": "Dragon Boat Festival",
@@ -103,7 +107,8 @@
       "emoji": "🐲",
       "type": "word",
       "ex": "The Dragon Boat Festival is in summer.",
-      "exZh": "端午節在夏天。"
+      "exZh": "端午節在夏天。",
+      "icon": "icons/w/holidays/dragon-boat-festival.svg"
     },
     {
       "en": "dragon boat",
@@ -112,7 +117,8 @@
       "emoji": "🚣",
       "type": "word",
       "ex": "The dragon boat team practiced hard.",
-      "exZh": "龍舟隊努力練習。"
+      "exZh": "龍舟隊努力練習。",
+      "icon": "icons/w/holidays/dragon-boat.svg"
     },
     {
       "en": "Moon Festival",
@@ -121,7 +127,8 @@
       "emoji": "🌕",
       "type": "word",
       "ex": "The Moon Festival is in autumn.",
-      "exZh": "中秋節在秋天。"
+      "exZh": "中秋節在秋天。",
+      "icon": "icons/w/holidays/moon-festival.svg"
     },
     {
       "en": "mooncake",
@@ -139,7 +146,8 @@
       "emoji": "🍊",
       "type": "word",
       "ex": "We eat pomelos at the Moon Festival.",
-      "exZh": "中秋節我們吃文旦。"
+      "exZh": "中秋節我們吃文旦。",
+      "icon": "icons/w/holidays/pomelo.svg"
     },
     {
       "en": "barbecue",
@@ -148,7 +156,8 @@
       "emoji": "🍖",
       "type": "word",
       "ex": "Many families have a barbecue at the Moon Festival.",
-      "exZh": "中秋節時許多家庭會烤肉。"
+      "exZh": "中秋節時許多家庭會烤肉。",
+      "icon": "icons/w/holidays/barbecue.svg"
     },
     {
       "en": "Christmas",
@@ -211,7 +220,8 @@
       "emoji": "🐰",
       "type": "word",
       "ex": "Children hunt for eggs at Easter.",
-      "exZh": "孩子們在復活節找彩蛋。"
+      "exZh": "孩子們在復活節找彩蛋。",
+      "icon": "icons/w/holidays/easter.svg"
     },
     {
       "en": "Thanksgiving",
@@ -229,7 +239,8 @@
       "emoji": "💐",
       "type": "word",
       "ex": "I made a card for Mother’s Day.",
-      "exZh": "我為母親節做了一張卡片。"
+      "exZh": "我為母親節做了一張卡片。",
+      "icon": "icons/w/holidays/mother-s-day.svg"
     },
     {
       "en": "birthday",
@@ -256,7 +267,8 @@
       "emoji": "🥁",
       "type": "word",
       "ex": "The parade goes down Main Street.",
-      "exZh": "遊行隊伍走過大街。"
+      "exZh": "遊行隊伍走過大街。",
+      "icon": "icons/w/holidays/parade.svg"
     },
     {
       "en": "decoration",
@@ -265,7 +277,8 @@
       "emoji": "🪅",
       "type": "word",
       "ex": "The decorations look beautiful.",
-      "exZh": "這些裝飾很漂亮。"
+      "exZh": "這些裝飾很漂亮。",
+      "icon": "icons/w/holidays/decoration.svg"
     },
     {
       "en": "Happy New Year",
@@ -274,7 +287,8 @@
       "emoji": "🎉",
       "type": "phrase",
       "ex": "Happy New Year, everyone!",
-      "exZh": "大家新年快樂！"
+      "exZh": "大家新年快樂！",
+      "icon": "icons/w/holidays/happy-new-year.svg"
     },
     {
       "en": "Merry Christmas",
@@ -283,7 +297,8 @@
       "emoji": "🎄",
       "type": "phrase",
       "ex": "Merry Christmas and Happy New Year!",
-      "exZh": "聖誕快樂，新年快樂！"
+      "exZh": "聖誕快樂，新年快樂！",
+      "icon": "icons/w/holidays/merry-christmas.svg"
     },
     {
       "en": "New Year’s Eve",
@@ -292,7 +307,8 @@
       "emoji": "🕛",
       "type": "phrase",
       "ex": "We stay up late on New Year’s Eve.",
-      "exZh": "除夕夜我們熬夜守歲。"
+      "exZh": "除夕夜我們熬夜守歲。",
+      "icon": "icons/w/holidays/new-year-s-eve.svg"
     },
     {
       "en": "trick or treat",
@@ -301,7 +317,8 @@
       "emoji": "🍬",
       "type": "phrase",
       "ex": "The kids shout, “Trick or treat!”",
-      "exZh": "孩子們喊著不給糖就搗蛋。"
+      "exZh": "孩子們喊著不給糖就搗蛋。",
+      "icon": "icons/w/holidays/trick-or-treat.svg"
     },
     {
       "en": "get together",
@@ -328,7 +345,8 @@
       "emoji": "🤲",
       "type": "phrase",
       "ex": "Adults hand out red envelopes.",
-      "exZh": "大人們分發紅包。"
+      "exZh": "大人們分發紅包。",
+      "icon": "icons/w/holidays/hand-out.svg"
     },
     {
       "en": "wish you",
@@ -337,7 +355,8 @@
       "emoji": "💫",
       "type": "phrase",
       "ex": "I wish you good health.",
-      "exZh": "我祝福你身體健康。"
+      "exZh": "我祝福你身體健康。",
+      "icon": "icons/w/holidays/wish-you.svg"
     }
   ],
   "sentences": [

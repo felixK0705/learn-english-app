@@ -1,12 +1,12 @@
-<!doctype html><meta charset="utf-8"><title>Word art preview</title>
+<!doctype html><meta charset="utf-8"><title>Word art preview</title><base href="../">
 <body style="margin:0;padding:14px;background:#f3f2ee;font:14px Fredoka,'PingFang TC',sans-serif;color:#26221e">
 <div id="g" style="display:grid;grid-template-columns:repeat(auto-fill,150px);gap:10px"></div>
 <script type="module">
-import { emo } from '../js/emoji.js';
+import { emo } from './js/emoji.js';
 const ids = (new URLSearchParams(location.search).get('t') || 'kitchen').split(',');
 let html = '';
 for (const id of ids) {
-  const t = await (await fetch(`../data/topics/${id}.json?` + Date.now())).json();
+  const t = await (await fetch(`data/topics/${id}.json?` + Date.now())).json();
   html += `<h2 style="grid-column:1/-1;margin:8px 0 0">${id}</h2>`;
   t.words.forEach((w, i) => html += `<div style="background:#fff;border-radius:18px;padding:10px;text-align:center">
     <div style="font-size:64px;line-height:1.1">${emo(w.icon || w.emoji)}</div>

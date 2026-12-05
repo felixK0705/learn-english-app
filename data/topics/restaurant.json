@@ -13,7 +13,8 @@
       "emoji": "📋",
       "type": "word",
       "ex": "Can I see the menu, please?",
-      "exZh": "我可以看一下菜單嗎？"
+      "exZh": "我可以看一下菜單嗎？",
+      "icon": "icons/w/restaurant/menu.svg"
     },
     {
       "en": "waiter",
@@ -22,7 +23,8 @@
       "emoji": "🤵",
       "type": "word",
       "ex": "The waiter brought us some water.",
-      "exZh": "服務生幫我們送來了水。"
+      "exZh": "服務生幫我們送來了水。",
+      "icon": "icons/w/restaurant/waiter.svg"
     },
     {
       "en": "waitress",
@@ -31,7 +33,8 @@
       "emoji": "💁",
       "type": "word",
       "ex": "The waitress was very friendly.",
-      "exZh": "那位女服務生非常親切。"
+      "exZh": "那位女服務生非常親切。",
+      "icon": "icons/w/restaurant/waitress.svg"
     },
     {
       "en": "chef",
@@ -49,7 +52,8 @@
       "emoji": "🧑‍💼",
       "type": "word",
       "ex": "The customer wants to pay.",
-      "exZh": "這位顧客想結帳。"
+      "exZh": "這位顧客想結帳。",
+      "icon": "icons/w/restaurant/customer.svg"
     },
     {
       "en": "reservation",
@@ -58,7 +62,8 @@
       "emoji": "📅",
       "type": "word",
       "ex": "I have a reservation for seven o’clock.",
-      "exZh": "我七點有訂位。"
+      "exZh": "我七點有訂位。",
+      "icon": "icons/w/restaurant/reservation.svg"
     },
     {
       "en": "seat",
@@ -67,7 +72,8 @@
       "emoji": "💺",
       "type": "word",
       "ex": "Is this seat taken?",
-      "exZh": "這個位子有人坐嗎？"
+      "exZh": "這個位子有人坐嗎？",
+      "icon": "icons/w/restaurant/seat.svg"
     },
     {
       "en": "table",
@@ -76,7 +82,8 @@
       "emoji": "🍽️",
       "type": "word",
       "ex": "We'd like a table by the window.",
-      "exZh": "我們想要靠窗的桌子。"
+      "exZh": "我們想要靠窗的桌子。",
+      "icon": "icons/w/restaurant/table.svg"
     },
     {
       "en": "order",
@@ -94,7 +101,8 @@
       "emoji": "⭐",
       "type": "word",
       "ex": "Today’s special is fish and chips.",
-      "exZh": "今日特餐是炸魚薯條。"
+      "exZh": "今日特餐是炸魚薯條。",
+      "icon": "icons/w/restaurant/special.svg"
     },
     {
       "en": "fried rice",
@@ -103,7 +111,8 @@
       "emoji": "🍚",
       "type": "word",
       "ex": "I'll have the shrimp fried rice.",
-      "exZh": "我要點蝦仁炒飯。"
+      "exZh": "我要點蝦仁炒飯。",
+      "icon": "icons/w/restaurant/fried-rice.svg"
     },
     {
       "en": "salad",
@@ -121,7 +130,8 @@
       "emoji": "🍲",
       "type": "word",
       "ex": "The soup of the day is corn soup.",
-      "exZh": "今日例湯是玉米濃湯。"
+      "exZh": "今日例湯是玉米濃湯。",
+      "icon": "icons/w/restaurant/soup.svg"
     },
     {
       "en": "pasta",
@@ -211,7 +221,8 @@
       "emoji": "🧻",
       "type": "word",
       "ex": "Can we have more napkins?",
-      "exZh": "可以多給我們一些餐巾紙嗎？"
+      "exZh": "可以多給我們一些餐巾紙嗎？",
+      "icon": "icons/w/restaurant/napkin.svg"
     },
     {
       "en": "bill",
@@ -220,7 +231,8 @@
       "emoji": "🧾",
       "type": "word",
       "ex": "Could we have the bill, please?",
-      "exZh": "請幫我們結帳。"
+      "exZh": "請幫我們結帳。",
+      "icon": "icons/w/restaurant/bill.svg"
     },
     {
       "en": "doggy bag",
@@ -238,7 +250,8 @@
       "emoji": "💵",
       "type": "word",
       "ex": "We left a ten percent tip.",
-      "exZh": "我們留了百分之十的小費。"
+      "exZh": "我們留了百分之十的小費。",
+      "icon": "icons/w/restaurant/tip.svg"
     },
     {
       "en": "allergy",
@@ -256,7 +269,8 @@
       "emoji": "🌱",
       "type": "word",
       "ex": "Do you have vegetarian dishes?",
-      "exZh": "你們有素食餐點嗎？"
+      "exZh": "你們有素食餐點嗎？",
+      "icon": "icons/w/restaurant/vegetarian.svg"
     },
     {
       "en": "dish",
@@ -274,7 +288,8 @@
       "emoji": "⚖️",
       "type": "word",
       "ex": "The portion is big enough to share.",
-      "exZh": "這份量大到可以分著吃。"
+      "exZh": "這份量大到可以分著吃。",
+      "icon": "icons/w/restaurant/portion.svg"
     },
     {
       "en": "plate",
@@ -301,7 +316,8 @@
       "emoji": "👫",
       "type": "phrase",
       "ex": "A table for two, please.",
-      "exZh": "麻煩給我兩人桌。"
+      "exZh": "麻煩給我兩人桌。",
+      "icon": "icons/w/restaurant/a-table-for-two.svg"
     },
     {
       "en": "ready to order",
@@ -319,7 +335,8 @@
       "emoji": "💸",
       "type": "phrase",
       "ex": "Let's split the bill.",
-      "exZh": "我們各付各的吧。"
+      "exZh": "我們各付各的吧。",
+      "icon": "icons/w/restaurant/split-the-bill.svg"
     },
     {
       "en": "keep the change",
@@ -328,7 +345,8 @@
       "emoji": "🪙",
       "type": "phrase",
       "ex": "Keep the change, thank you.",
-      "exZh": "不用找了，謝謝。"
+      "exZh": "不用找了，謝謝。",
+      "icon": "icons/w/restaurant/keep-the-change.svg"
     },
     {
       "en": "credit card",
@@ -346,7 +364,8 @@
       "emoji": "🍽️",
       "type": "phrase",
       "ex": "What would you like for the main course?",
-      "exZh": "主餐你想吃什麼？"
+      "exZh": "主餐你想吃什麼？",
+      "icon": "icons/w/restaurant/main-course.svg"
     },
     {
       "en": "on the house",
@@ -355,7 +374,8 @@
       "emoji": "🎁",
       "type": "phrase",
       "ex": "The dessert is on the house.",
-      "exZh": "這份甜點由本店招待。"
+      "exZh": "這份甜點由本店招待。",
+      "icon": "icons/w/restaurant/on-the-house.svg"
     },
     {
       "en": "take your order",
@@ -364,7 +384,8 @@
       "emoji": "✍️",
       "type": "phrase",
       "ex": "I'll be back to take your order.",
-      "exZh": "我等一下回來幫你們點餐。"
+      "exZh": "我等一下回來幫你們點餐。",
+      "icon": "icons/w/restaurant/take-your-order.svg"
     }
   ],
   "sentences": [

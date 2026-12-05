@@ -22,7 +22,8 @@
       "emoji": "😪",
       "type": "word",
       "ex": "I need a softer pillow.",
-      "exZh": "我需要一個更軟的枕頭。"
+      "exZh": "我需要一個更軟的枕頭。",
+      "icon": "icons/w/bedroom/pillow.svg"
     },
     {
       "en": "comforter",
@@ -31,7 +32,8 @@
       "emoji": "🛌",
       "type": "word",
       "ex": "The comforter keeps me warm.",
-      "exZh": "這條被子讓我很暖和。"
+      "exZh": "這條被子讓我很暖和。",
+      "icon": "icons/w/bedroom/comforter.svg"
     },
     {
       "en": "sheet",
@@ -40,7 +42,8 @@
       "emoji": "🏳️",
       "type": "word",
       "ex": "Mom changes the sheets every week.",
-      "exZh": "媽媽每週都換床單。"
+      "exZh": "媽媽每週都換床單。",
+      "icon": "icons/w/bedroom/sheet.svg"
     },
     {
       "en": "mattress",
@@ -49,7 +52,8 @@
       "emoji": "🟦",
       "type": "word",
       "ex": "This mattress is a little hard.",
-      "exZh": "這張床墊有點硬。"
+      "exZh": "這張床墊有點硬。",
+      "icon": "icons/w/bedroom/mattress.svg"
     },
     {
       "en": "doll",
@@ -67,7 +71,8 @@
       "emoji": "🚪",
       "type": "word",
       "ex": "Her dresses are in the wardrobe.",
-      "exZh": "她的洋裝在衣櫃裡。"
+      "exZh": "她的洋裝在衣櫃裡。",
+      "icon": "icons/w/bedroom/wardrobe.svg"
     },
     {
       "en": "closet",
@@ -76,7 +81,8 @@
       "emoji": "👗",
       "type": "word",
       "ex": "I hung my jacket in the closet.",
-      "exZh": "我把外套掛在衣櫥裡。"
+      "exZh": "我把外套掛在衣櫥裡。",
+      "icon": "icons/w/bedroom/closet.svg"
     },
     {
       "en": "dresser",
@@ -85,7 +91,8 @@
       "emoji": "🗄️",
       "type": "word",
       "ex": "Your socks are in the dresser.",
-      "exZh": "你的襪子在五斗櫃裡。"
+      "exZh": "你的襪子在五斗櫃裡。",
+      "icon": "icons/w/bedroom/dresser.svg"
     },
     {
       "en": "nightstand",
@@ -94,7 +101,8 @@
       "emoji": "🕯️",
       "type": "word",
       "ex": "I keep a glass of water on the nightstand.",
-      "exZh": "我在床頭櫃上放了一杯水。"
+      "exZh": "我在床頭櫃上放了一杯水。",
+      "icon": "icons/w/bedroom/nightstand.svg"
     },
     {
       "en": "alarm clock",
@@ -112,7 +120,8 @@
       "emoji": "🌙",
       "type": "word",
       "ex": "The baby sleeps with a night light.",
-      "exZh": "寶寶開著小夜燈睡覺。"
+      "exZh": "寶寶開著小夜燈睡覺。",
+      "icon": "icons/w/bedroom/night-light.svg"
     },
     {
       "en": "bunk bed",
@@ -121,7 +130,8 @@
       "emoji": "🪜",
       "type": "word",
       "ex": "My brother and I share a bunk bed.",
-      "exZh": "我和弟弟睡同一張雙層床。"
+      "exZh": "我和弟弟睡同一張雙層床。",
+      "icon": "icons/w/bedroom/bunk-bed.svg"
     },
     {
       "en": "hanger",
@@ -130,7 +140,8 @@
       "emoji": "🧥",
       "type": "word",
       "ex": "Put your shirt on a hanger.",
-      "exZh": "把你的襯衫掛在衣架上。"
+      "exZh": "把你的襯衫掛在衣架上。",
+      "icon": "icons/w/bedroom/hanger.svg"
     },
     {
       "en": "pajamas",
@@ -139,7 +150,8 @@
       "emoji": "🩳",
       "type": "word",
       "ex": "He put on his pajamas at nine.",
-      "exZh": "他九點換上睡衣。"
+      "exZh": "他九點換上睡衣。",
+      "icon": "icons/w/bedroom/pajamas.svg"
     },
     {
       "en": "teddy bear",
@@ -175,7 +187,8 @@
       "emoji": "🐷",
       "type": "word",
       "ex": "I keep my coins in a piggy bank.",
-      "exZh": "我把硬幣存在小豬撲滿裡。"
+      "exZh": "我把硬幣存在小豬撲滿裡。",
+      "icon": "icons/w/bedroom/piggy-bank.svg"
     },
     {
       "en": "quilt",
@@ -184,7 +197,8 @@
       "emoji": "🧵",
       "type": "word",
       "ex": "Grandma made this quilt by hand.",
-      "exZh": "這條棉被是奶奶手工做的。"
+      "exZh": "這條棉被是奶奶手工做的。",
+      "icon": "icons/w/bedroom/quilt.svg"
     },
     {
       "en": "mosquito net",
@@ -193,7 +207,8 @@
       "emoji": "🦟",
       "type": "word",
       "ex": "We hang a mosquito net over the bed.",
-      "exZh": "我們在床上掛了蚊帳。"
+      "exZh": "我們在床上掛了蚊帳。",
+      "icon": "icons/w/bedroom/mosquito-net.svg"
     },
     {
       "en": "suitcase",
@@ -211,7 +226,8 @@
       "emoji": "💍",
       "type": "word",
       "ex": "She keeps her ring in a jewelry box.",
-      "exZh": "她把戒指放在珠寶盒裡。"
+      "exZh": "她把戒指放在珠寶盒裡。",
+      "icon": "icons/w/bedroom/jewelry-box.svg"
     },
     {
       "en": "perfume",
@@ -220,7 +236,8 @@
       "emoji": "🌸",
       "type": "word",
       "ex": "This perfume smells like flowers.",
-      "exZh": "這瓶香水聞起來像花香。"
+      "exZh": "這瓶香水聞起來像花香。",
+      "icon": "icons/w/bedroom/perfume.svg"
     },
     {
       "en": "poster",
@@ -229,7 +246,8 @@
       "emoji": "🖼️",
       "type": "word",
       "ex": "He has a space poster on the wall.",
-      "exZh": "他的牆上有一張太空海報。"
+      "exZh": "他的牆上有一張太空海報。",
+      "icon": "icons/w/bedroom/poster.svg"
     },
     {
       "en": "desk",
@@ -238,7 +256,8 @@
       "emoji": "🖥️",
       "type": "word",
       "ex": "I do my homework at my desk.",
-      "exZh": "我在書桌前寫功課。"
+      "exZh": "我在書桌前寫功課。",
+      "icon": "icons/w/bedroom/desk.svg"
     },
     {
       "en": "toy",
@@ -274,7 +293,8 @@
       "emoji": "😴",
       "type": "phrase",
       "ex": "I go to bed at ten.",
-      "exZh": "我十點上床睡覺。"
+      "exZh": "我十點上床睡覺。",
+      "icon": "icons/w/bedroom/go-to-bed.svg"
     },
     {
       "en": "make the bed",
@@ -283,13 +303,14 @@
       "emoji": "🛏️",
       "type": "phrase",
       "ex": "Please make the bed before school.",
-      "exZh": "上學前請整理好床鋪。"
+      "exZh": "上學前請整理好床鋪。",
+      "icon": "icons/w/bedroom/make-the-bed.svg"
     },
     {
       "en": "fall asleep",
       "kk": "",
       "zh": "睡著",
-      "emoji": "💤",
+      "emoji": "😴",
       "type": "phrase",
       "ex": "I fell asleep during the movie.",
       "exZh": "我看電影時睡著了。"
@@ -310,7 +331,8 @@
       "emoji": "⏰",
       "type": "phrase",
       "ex": "Don't forget to set the alarm.",
-      "exZh": "別忘了設定鬧鐘。"
+      "exZh": "別忘了設定鬧鐘。",
+      "icon": "icons/w/bedroom/set-the-alarm.svg"
     },
     {
       "en": "turn off the light",
@@ -319,7 +341,8 @@
       "emoji": "🌑",
       "type": "phrase",
       "ex": "Turn off the light and go to sleep.",
-      "exZh": "把燈關掉去睡覺。"
+      "exZh": "把燈關掉去睡覺。",
+      "icon": "icons/w/bedroom/turn-off-the-light.svg"
     },
     {
       "en": "sleep in",
@@ -328,7 +351,8 @@
       "emoji": "🥱",
       "type": "phrase",
       "ex": "I like to sleep in on Sundays.",
-      "exZh": "我週日喜歡賴床。"
+      "exZh": "我週日喜歡賴床。",
+      "icon": "icons/w/bedroom/sleep-in.svg"
     },
     {
       "en": "stay up late",
@@ -337,7 +361,8 @@
       "emoji": "🦉",
       "type": "phrase",
       "ex": "Don't stay up late tonight.",
-      "exZh": "今晚不要熬夜。"
+      "exZh": "今晚不要熬夜。",
+      "icon": "icons/w/bedroom/stay-up-late.svg"
     }
   ],
   "sentences": [

@@ -13,13 +13,14 @@
       "emoji": "✈️",
       "type": "word",
       "ex": "We arrived at the airport early.",
-      "exZh": "我們很早就到機場了。"
+      "exZh": "我們很早就到機場了。",
+      "icon": "icons/w/airport/airport.svg"
     },
     {
       "en": "airplane",
       "kk": "ˋɛrˏplen",
       "zh": "飛機",
-      "emoji": "🛩️",
+      "emoji": "✈️",
       "type": "word",
       "ex": "The airplane is very large.",
       "exZh": "這架飛機非常大。"
@@ -40,7 +41,8 @@
       "emoji": "👩‍✈️",
       "type": "word",
       "ex": "The flight attendant brought us water.",
-      "exZh": "空服員拿水給我們。"
+      "exZh": "空服員拿水給我們。",
+      "icon": "icons/w/airport/flight-attendant.svg"
     },
     {
       "en": "flight",
@@ -49,7 +51,8 @@
       "emoji": "🛫",
       "type": "word",
       "ex": "Our flight is at noon.",
-      "exZh": "我們的班機在中午。"
+      "exZh": "我們的班機在中午。",
+      "icon": "icons/w/airport/flight.svg"
     },
     {
       "en": "passport",
@@ -58,7 +61,8 @@
       "emoji": "🛂",
       "type": "word",
       "ex": "Don’t forget your passport.",
-      "exZh": "別忘了帶護照。"
+      "exZh": "別忘了帶護照。",
+      "icon": "icons/w/airport/passport.svg"
     },
     {
       "en": "visa",
@@ -67,7 +71,8 @@
       "emoji": "📄",
       "type": "word",
       "ex": "Do I need a visa for Japan?",
-      "exZh": "去日本需要簽證嗎？"
+      "exZh": "去日本需要簽證嗎？",
+      "icon": "icons/w/airport/visa.svg"
     },
     {
       "en": "boarding pass",
@@ -76,7 +81,8 @@
       "emoji": "🎫",
       "type": "word",
       "ex": "Please show your boarding pass.",
-      "exZh": "請出示您的登機證。"
+      "exZh": "請出示您的登機證。",
+      "icon": "icons/w/airport/boarding-pass.svg"
     },
     {
       "en": "luggage",
@@ -85,7 +91,8 @@
       "emoji": "🧳",
       "type": "word",
       "ex": "My luggage is very heavy.",
-      "exZh": "我的行李很重。"
+      "exZh": "我的行李很重。",
+      "icon": "icons/w/airport/luggage.svg"
     },
     {
       "en": "tourist",
@@ -94,7 +101,8 @@
       "emoji": "📸",
       "type": "word",
       "ex": "Many tourists visit Taiwan every year.",
-      "exZh": "每年都有許多觀光客來台灣。"
+      "exZh": "每年都有許多觀光客來台灣。",
+      "icon": "icons/w/airport/tourist.svg"
     },
     {
       "en": "carry-on",
@@ -103,7 +111,8 @@
       "emoji": "🎒",
       "type": "word",
       "ex": "I only have one carry-on bag.",
-      "exZh": "我只有一個隨身行李。"
+      "exZh": "我只有一個隨身行李。",
+      "icon": "icons/w/airport/carry-on.svg"
     },
     {
       "en": "baggage claim",
@@ -121,7 +130,8 @@
       "emoji": "💁",
       "type": "word",
       "ex": "The check-in counter opens at six.",
-      "exZh": "報到櫃台六點開放。"
+      "exZh": "報到櫃台六點開放。",
+      "icon": "icons/w/airport/check-in-counter.svg"
     },
     {
       "en": "security check",
@@ -130,7 +140,8 @@
       "emoji": "🔍",
       "type": "word",
       "ex": "The security check took twenty minutes.",
-      "exZh": "安檢花了二十分鐘。"
+      "exZh": "安檢花了二十分鐘。",
+      "icon": "icons/w/airport/security-check.svg"
     },
     {
       "en": "customs",
@@ -145,7 +156,7 @@
       "en": "immigration",
       "kk": "ˏɪməˋgreʃən",
       "zh": "入境審查；移民",
-      "emoji": "🪪",
+      "emoji": "🛂",
       "type": "word",
       "ex": "The immigration line is long.",
       "exZh": "入境審查的隊伍很長。"
@@ -157,7 +168,8 @@
       "emoji": "🚪",
       "type": "word",
       "ex": "Your gate is number twelve.",
-      "exZh": "你的登機門是十二號。"
+      "exZh": "你的登機門是十二號。",
+      "icon": "icons/w/airport/gate.svg"
     },
     {
       "en": "terminal",
@@ -166,13 +178,14 @@
       "emoji": "🏢",
       "type": "word",
       "ex": "Our flight leaves from Terminal Two.",
-      "exZh": "我們的班機從第二航廈起飛。"
+      "exZh": "我們的班機從第二航廈起飛。",
+      "icon": "icons/w/airport/terminal.svg"
     },
     {
       "en": "departure",
       "kk": "dɪˋpɑrtʃɚ",
       "zh": "出發；起飛",
-      "emoji": "🕙",
+      "emoji": "🛫",
       "type": "word",
       "ex": "The departure time is ten forty.",
       "exZh": "出發時間是十點四十分。"
@@ -184,7 +197,8 @@
       "emoji": "📥",
       "type": "word",
       "ex": "The arrival time is six in the evening.",
-      "exZh": "抵達時間是傍晚六點。"
+      "exZh": "抵達時間是傍晚六點。",
+      "icon": "icons/w/airport/arrival.svg"
     },
     {
       "en": "currency exchange",
@@ -211,7 +225,8 @@
       "emoji": "🪟",
       "type": "word",
       "ex": "I always ask for a window seat.",
-      "exZh": "我總是要求靠窗的座位。"
+      "exZh": "我總是要求靠窗的座位。",
+      "icon": "icons/w/airport/window-seat.svg"
     },
     {
       "en": "cabin",
@@ -220,7 +235,8 @@
       "emoji": "💺",
       "type": "word",
       "ex": "The cabin is quiet at night.",
-      "exZh": "夜晚的機艙很安靜。"
+      "exZh": "夜晚的機艙很安靜。",
+      "icon": "icons/w/airport/cabin.svg"
     },
     {
       "en": "jet lag",
@@ -229,7 +245,8 @@
       "emoji": "😴",
       "type": "word",
       "ex": "I still have jet lag.",
-      "exZh": "我還在調時差。"
+      "exZh": "我還在調時差。",
+      "icon": "icons/w/airport/jet-lag.svg"
     },
     {
       "en": "duty-free shop",
@@ -238,7 +255,8 @@
       "emoji": "🍾",
       "type": "word",
       "ex": "We bought gifts at the duty-free shop.",
-      "exZh": "我們在免稅店買了禮物。"
+      "exZh": "我們在免稅店買了禮物。",
+      "icon": "icons/w/airport/duty-free-shop.svg"
     },
     {
       "en": "announcement",
@@ -256,7 +274,8 @@
       "emoji": "📍",
       "type": "word",
       "ex": "What is your final destination?",
-      "exZh": "你的最終目的地是哪裡？"
+      "exZh": "你的最終目的地是哪裡？",
+      "icon": "icons/w/airport/destination.svg"
     },
     {
       "en": "layover",
@@ -265,7 +284,8 @@
       "emoji": "⏳",
       "type": "word",
       "ex": "We have a three-hour layover in Tokyo.",
-      "exZh": "我們在東京轉機要停留三小時。"
+      "exZh": "我們在東京轉機要停留三小時。",
+      "icon": "icons/w/airport/layover.svg"
     },
     {
       "en": "life jacket",
@@ -274,7 +294,8 @@
       "emoji": "🦺",
       "type": "word",
       "ex": "The life jacket is under your seat.",
-      "exZh": "救生衣在您的座位下方。"
+      "exZh": "救生衣在您的座位下方。",
+      "icon": "icons/w/airport/life-jacket.svg"
     },
     {
       "en": "suitcase",
@@ -292,7 +313,8 @@
       "emoji": "✅",
       "type": "phrase",
       "ex": "We need to check in two hours early.",
-      "exZh": "我們要提早兩小時辦理登機。"
+      "exZh": "我們要提早兩小時辦理登機。",
+      "icon": "icons/w/airport/check-in.svg"
     },
     {
       "en": "go through security",
@@ -301,7 +323,8 @@
       "emoji": "🧐",
       "type": "phrase",
       "ex": "Please go through security first.",
-      "exZh": "請先通過安檢。"
+      "exZh": "請先通過安檢。",
+      "icon": "icons/w/airport/go-through-security.svg"
     },
     {
       "en": "board the plane",
@@ -310,7 +333,8 @@
       "emoji": "🛫",
       "type": "phrase",
       "ex": "Passengers can board the plane now.",
-      "exZh": "乘客現在可以登機了。"
+      "exZh": "乘客現在可以登機了。",
+      "icon": "icons/w/airport/board-the-plane.svg"
     },
     {
       "en": "fasten your seat belt",
@@ -319,7 +343,8 @@
       "emoji": "🔒",
       "type": "phrase",
       "ex": "Please fasten your seat belt.",
-      "exZh": "請繫好安全帶。"
+      "exZh": "請繫好安全帶。",
+      "icon": "icons/w/airport/fasten-your-seat-belt.svg"
     },
     {
       "en": "fill out a form",
@@ -337,7 +362,8 @@
       "emoji": "🔁",
       "type": "phrase",
       "ex": "I missed my connecting flight.",
-      "exZh": "我錯過了轉機的班機。"
+      "exZh": "我錯過了轉機的班機。",
+      "icon": "icons/w/airport/connecting-flight.svg"
     }
   ],
   "sentences": [

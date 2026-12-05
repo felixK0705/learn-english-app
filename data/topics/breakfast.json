@@ -13,7 +13,8 @@
       "emoji": "🍳",
       "type": "word",
       "ex": "Breakfast is ready on the table.",
-      "exZh": "早餐已經擺在桌上了。"
+      "exZh": "早餐已經擺在桌上了。",
+      "icon": "icons/w/breakfast/breakfast.svg"
     },
     {
       "en": "rice ball",
@@ -67,7 +68,8 @@
       "emoji": "🍓",
       "type": "word",
       "ex": "Strawberry jam is my favorite.",
-      "exZh": "草莓醬是我的最愛。"
+      "exZh": "草莓醬是我的最愛。",
+      "icon": "icons/w/breakfast/jam.svg"
     },
     {
       "en": "orange juice",
@@ -76,7 +78,8 @@
       "emoji": "🧃",
       "type": "word",
       "ex": "Can I have a glass of orange juice?",
-      "exZh": "可以給我一杯柳橙汁嗎？"
+      "exZh": "可以給我一杯柳橙汁嗎？",
+      "icon": "icons/w/breakfast/orange-juice.svg"
     },
     {
       "en": "honey",
@@ -94,7 +97,8 @@
       "emoji": "☕",
       "type": "word",
       "ex": "A large iced black tea, please.",
-      "exZh": "請給我一杯大杯冰紅茶。"
+      "exZh": "請給我一杯大杯冰紅茶。",
+      "icon": "icons/w/breakfast/black-tea.svg"
     },
     {
       "en": "cereal",
@@ -103,7 +107,8 @@
       "emoji": "🥣",
       "type": "word",
       "ex": "My kids eat cereal every morning.",
-      "exZh": "我的孩子每天早上吃穀片。"
+      "exZh": "我的孩子每天早上吃穀片。",
+      "icon": "icons/w/breakfast/cereal.svg"
     },
     {
       "en": "ham",
@@ -112,7 +117,8 @@
       "emoji": "🍖",
       "type": "word",
       "ex": "I want ham and egg on my toast.",
-      "exZh": "我的吐司要加火腿和蛋。"
+      "exZh": "我的吐司要加火腿和蛋。",
+      "icon": "icons/w/breakfast/ham.svg"
     },
     {
       "en": "milk",
@@ -121,7 +127,8 @@
       "emoji": "🥛",
       "type": "word",
       "ex": "A glass of milk, please.",
-      "exZh": "請給我一杯牛奶。"
+      "exZh": "請給我一杯牛奶。",
+      "icon": "icons/w/breakfast/milk.svg"
     },
     {
       "en": "soy milk",
@@ -130,7 +137,8 @@
       "emoji": "🫘",
       "type": "word",
       "ex": "Hot soy milk is a classic breakfast.",
-      "exZh": "熱豆漿是經典的早餐。"
+      "exZh": "熱豆漿是經典的早餐。",
+      "icon": "icons/w/breakfast/soy-milk.svg"
     },
     {
       "en": "breakfast shop",
@@ -139,7 +147,8 @@
       "emoji": "🏪",
       "type": "word",
       "ex": "There is a breakfast shop near my school.",
-      "exZh": "我學校附近有一家早餐店。"
+      "exZh": "我學校附近有一家早餐店。",
+      "icon": "icons/w/breakfast/breakfast-shop.svg"
     },
     {
       "en": "cheese",
@@ -157,7 +166,8 @@
       "emoji": "🌯",
       "type": "word",
       "ex": "I ordered an egg pancake with corn.",
-      "exZh": "我點了一份玉米蛋餅。"
+      "exZh": "我點了一份玉米蛋餅。",
+      "icon": "icons/w/breakfast/egg-pancake.svg"
     },
     {
       "en": "pancake",
@@ -211,7 +221,8 @@
       "emoji": "🧁",
       "type": "word",
       "ex": "She baked blueberry muffins.",
-      "exZh": "她烤了藍莓瑪芬。"
+      "exZh": "她烤了藍莓瑪芬。",
+      "icon": "icons/w/breakfast/muffin.svg"
     },
     {
       "en": "sesame flatbread",
@@ -220,7 +231,8 @@
       "emoji": "🫓",
       "type": "word",
       "ex": "Grandpa eats sesame flatbread with soy milk.",
-      "exZh": "爺爺吃燒餅配豆漿。"
+      "exZh": "爺爺吃燒餅配豆漿。",
+      "icon": "icons/w/breakfast/sesame-flatbread.svg"
     },
     {
       "en": "dumpling",
@@ -238,7 +250,8 @@
       "emoji": "🍲",
       "type": "word",
       "ex": "Porridge is easy on the stomach.",
-      "exZh": "稀飯對腸胃溫和。"
+      "exZh": "稀飯對腸胃溫和。",
+      "icon": "icons/w/breakfast/porridge.svg"
     },
     {
       "en": "hash browns",
@@ -247,7 +260,8 @@
       "emoji": "🥔",
       "type": "word",
       "ex": "Hash browns are crispy outside.",
-      "exZh": "薯餅外皮酥脆。"
+      "exZh": "薯餅外皮酥脆。",
+      "icon": "icons/w/breakfast/hash-browns.svg"
     },
     {
       "en": "corn soup",
@@ -256,7 +270,8 @@
       "emoji": "🌽",
       "type": "word",
       "ex": "A bowl of hot corn soup warms me up.",
-      "exZh": "一碗熱玉米濃湯讓我暖和起來。"
+      "exZh": "一碗熱玉米濃湯讓我暖和起來。",
+      "icon": "icons/w/breakfast/corn-soup.svg"
     },
     {
       "en": "fried egg",
@@ -274,7 +289,8 @@
       "emoji": "🍳",
       "type": "phrase",
       "ex": "Scrambled eggs are quick to make.",
-      "exZh": "炒蛋很快就能做好。"
+      "exZh": "炒蛋很快就能做好。",
+      "icon": "icons/w/breakfast/scrambled-eggs.svg"
     },
     {
       "en": "peanut butter",
@@ -283,7 +299,8 @@
       "emoji": "🥜",
       "type": "phrase",
       "ex": "Peanut butter toast is my favorite.",
-      "exZh": "花生醬吐司是我的最愛。"
+      "exZh": "花生醬吐司是我的最愛。",
+      "icon": "icons/w/breakfast/peanut-butter.svg"
     },
     {
       "en": "skip breakfast",
@@ -292,7 +309,8 @@
       "emoji": "🚫",
       "type": "phrase",
       "ex": "Don't skip breakfast before school.",
-      "exZh": "上學前不要不吃早餐。"
+      "exZh": "上學前不要不吃早餐。",
+      "icon": "icons/w/breakfast/skip-breakfast.svg"
     },
     {
       "en": "grab a bite",
@@ -301,7 +319,8 @@
       "emoji": "🏃",
       "type": "phrase",
       "ex": "Let's grab a bite before work.",
-      "exZh": "上班前我們去隨便吃點東西吧。"
+      "exZh": "上班前我們去隨便吃點東西吧。",
+      "icon": "icons/w/breakfast/grab-a-bite.svg"
     },
     {
       "en": "breakfast set",
@@ -310,7 +329,8 @@
       "emoji": "🍱",
       "type": "phrase",
       "ex": "I'll have the breakfast set.",
-      "exZh": "我要點早餐套餐。"
+      "exZh": "我要點早餐套餐。",
+      "icon": "icons/w/breakfast/breakfast-set.svg"
     }
   ],
   "sentences": [

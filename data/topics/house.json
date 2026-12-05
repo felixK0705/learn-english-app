@@ -31,7 +31,8 @@
       "emoji": "🪵",
       "type": "word",
       "ex": "The kitchen floor is very clean.",
-      "exZh": "廚房的地板很乾淨。"
+      "exZh": "廚房的地板很乾淨。",
+      "icon": "icons/w/house/floor.svg"
     },
     {
       "en": "ceiling",
@@ -40,7 +41,8 @@
       "emoji": "⬆️",
       "type": "word",
       "ex": "There is a spider on the ceiling.",
-      "exZh": "天花板上有一隻蜘蛛。"
+      "exZh": "天花板上有一隻蜘蛛。",
+      "icon": "icons/w/house/ceiling.svg"
     },
     {
       "en": "wall",
@@ -58,7 +60,8 @@
       "emoji": "🔺",
       "type": "word",
       "ex": "Snow covered the roof this morning.",
-      "exZh": "今天早上雪覆蓋了屋頂。"
+      "exZh": "今天早上雪覆蓋了屋頂。",
+      "icon": "icons/w/house/roof.svg"
     },
     {
       "en": "door",
@@ -85,7 +88,8 @@
       "emoji": "🪜",
       "type": "word",
       "ex": "Be careful on the stairs.",
-      "exZh": "上下樓梯要小心。"
+      "exZh": "上下樓梯要小心。",
+      "icon": "icons/w/house/stairs.svg"
     },
     {
       "en": "garage",
@@ -94,7 +98,8 @@
       "emoji": "🚗",
       "type": "word",
       "ex": "Dad parked the car in the garage.",
-      "exZh": "爸爸把車停在車庫裡。"
+      "exZh": "爸爸把車停在車庫裡。",
+      "icon": "icons/w/house/garage.svg"
     },
     {
       "en": "yard",
@@ -103,7 +108,8 @@
       "emoji": "🌳",
       "type": "word",
       "ex": "The kids are playing in the yard.",
-      "exZh": "孩子們在院子裡玩。"
+      "exZh": "孩子們在院子裡玩。",
+      "icon": "icons/w/house/yard.svg"
     },
     {
       "en": "fence",
@@ -112,7 +118,8 @@
       "emoji": "🚧",
       "type": "word",
       "ex": "We painted the fence white.",
-      "exZh": "我們把圍籬漆成白色。"
+      "exZh": "我們把圍籬漆成白色。",
+      "icon": "icons/w/house/fence.svg"
     },
     {
       "en": "bedroom",
@@ -130,7 +137,8 @@
       "emoji": "🚶",
       "type": "word",
       "ex": "Leave your umbrella in the hallway.",
-      "exZh": "把你的雨傘放在玄關。"
+      "exZh": "把你的雨傘放在玄關。",
+      "icon": "icons/w/house/hallway.svg"
     },
     {
       "en": "basement",
@@ -139,7 +147,8 @@
       "emoji": "🕳️",
       "type": "word",
       "ex": "We keep old boxes in the basement.",
-      "exZh": "我們把舊箱子放在地下室。"
+      "exZh": "我們把舊箱子放在地下室。",
+      "icon": "icons/w/house/basement.svg"
     },
     {
       "en": "attic",
@@ -148,7 +157,8 @@
       "emoji": "📦",
       "type": "word",
       "ex": "The attic is dusty and dark.",
-      "exZh": "閣樓滿是灰塵又很暗。"
+      "exZh": "閣樓滿是灰塵又很暗。",
+      "icon": "icons/w/house/attic.svg"
     },
     {
       "en": "chimney",
@@ -157,7 +167,8 @@
       "emoji": "🏭",
       "type": "word",
       "ex": "Smoke came out of the chimney.",
-      "exZh": "煙從煙囪冒出來。"
+      "exZh": "煙從煙囪冒出來。",
+      "icon": "icons/w/house/chimney.svg"
     },
     {
       "en": "doorbell",
@@ -166,7 +177,8 @@
       "emoji": "🔔",
       "type": "word",
       "ex": "Someone just rang the doorbell.",
-      "exZh": "剛才有人按了門鈴。"
+      "exZh": "剛才有人按了門鈴。",
+      "icon": "icons/w/house/doorbell.svg"
     },
     {
       "en": "mailbox",
@@ -175,7 +187,8 @@
       "emoji": "📮",
       "type": "word",
       "ex": "I checked the mailbox for letters.",
-      "exZh": "我去信箱看有沒有信。"
+      "exZh": "我去信箱看有沒有信。",
+      "icon": "icons/w/house/mailbox.svg"
     },
     {
       "en": "key",
@@ -211,7 +224,8 @@
       "emoji": "🙋",
       "type": "word",
       "ex": "Our neighbor is very friendly.",
-      "exZh": "我們的鄰居非常友善。"
+      "exZh": "我們的鄰居非常友善。",
+      "icon": "icons/w/house/neighbor.svg"
     },
     {
       "en": "address",
@@ -220,7 +234,8 @@
       "emoji": "📍",
       "type": "word",
       "ex": "What's your home address?",
-      "exZh": "你家的地址是什麼？"
+      "exZh": "你家的地址是什麼？",
+      "icon": "icons/w/house/address.svg"
     },
     {
       "en": "rent",
@@ -229,7 +244,8 @@
       "emoji": "💰",
       "type": "word",
       "ex": "The rent is due on the first of the month.",
-      "exZh": "房租每個月一號要繳。"
+      "exZh": "房租每個月一號要繳。",
+      "icon": "icons/w/house/rent.svg"
     },
     {
       "en": "landlord",
@@ -238,7 +254,8 @@
       "emoji": "🧑‍💼",
       "type": "word",
       "ex": "The landlord fixed the heater.",
-      "exZh": "房東修好了暖氣。"
+      "exZh": "房東修好了暖氣。",
+      "icon": "icons/w/house/landlord.svg"
     },
     {
       "en": "doormat",
@@ -247,7 +264,8 @@
       "emoji": "🟫",
       "type": "word",
       "ex": "Wipe your feet on the doormat.",
-      "exZh": "在門墊上擦一下腳。"
+      "exZh": "在門墊上擦一下腳。",
+      "icon": "icons/w/house/doormat.svg"
     },
     {
       "en": "lawn",
@@ -256,7 +274,8 @@
       "emoji": "🌱",
       "type": "word",
       "ex": "Dad mows the lawn every weekend.",
-      "exZh": "爸爸每個週末都割草。"
+      "exZh": "爸爸每個週末都割草。",
+      "icon": "icons/w/house/lawn.svg"
     },
     {
       "en": "gate",
@@ -265,7 +284,8 @@
       "emoji": "⛩️",
       "type": "word",
       "ex": "Please shut the gate.",
-      "exZh": "請把大門關上。"
+      "exZh": "請把大門關上。",
+      "icon": "icons/w/house/gate.svg"
     },
     {
       "en": "porch",
@@ -274,7 +294,8 @@
       "emoji": "🪑",
       "type": "word",
       "ex": "We drink tea on the porch.",
-      "exZh": "我們在門廊喝茶。"
+      "exZh": "我們在門廊喝茶。",
+      "icon": "icons/w/house/porch.svg"
     },
     {
       "en": "balcony",
@@ -283,7 +304,8 @@
       "emoji": "🌇",
       "type": "word",
       "ex": "I water my plants on the balcony.",
-      "exZh": "我在陽台幫植物澆水。"
+      "exZh": "我在陽台幫植物澆水。",
+      "icon": "icons/w/house/balcony.svg"
     },
     {
       "en": "move in",
@@ -292,7 +314,8 @@
       "emoji": "🚚",
       "type": "phrase",
       "ex": "We're moving in next Monday.",
-      "exZh": "我們下週一要搬進來。"
+      "exZh": "我們下週一要搬進來。",
+      "icon": "icons/w/house/move-in.svg"
     },
     {
       "en": "move out",
@@ -301,7 +324,8 @@
       "emoji": "📦",
       "type": "phrase",
       "ex": "We're moving out of this apartment in June.",
-      "exZh": "我們六月要搬離這間公寓。"
+      "exZh": "我們六月要搬離這間公寓。",
+      "icon": "icons/w/house/move-out.svg"
     },
     {
       "en": "lock up",
@@ -310,7 +334,8 @@
       "emoji": "🔐",
       "type": "phrase",
       "ex": "Don't forget to lock up when you leave.",
-      "exZh": "離開時別忘了鎖好門窗。"
+      "exZh": "離開時別忘了鎖好門窗。",
+      "icon": "icons/w/house/lock-up.svg"
     },
     {
       "en": "next door",
@@ -328,7 +353,8 @@
       "emoji": "🔼",
       "type": "phrase",
       "ex": "I'll go upstairs and get my bag.",
-      "exZh": "我上樓去拿我的包包。"
+      "exZh": "我上樓去拿我的包包。",
+      "icon": "icons/w/house/go-upstairs.svg"
     },
     {
       "en": "go downstairs",
@@ -337,7 +363,8 @@
       "emoji": "🔽",
       "type": "phrase",
       "ex": "Let's go downstairs for dinner.",
-      "exZh": "我們下樓去吃晚餐吧。"
+      "exZh": "我們下樓去吃晚餐吧。",
+      "icon": "icons/w/house/go-downstairs.svg"
     },
     {
       "en": "knock on the door",
@@ -346,7 +373,8 @@
       "emoji": "✊",
       "type": "phrase",
       "ex": "Please knock on the door first.",
-      "exZh": "請先敲門。"
+      "exZh": "請先敲門。",
+      "icon": "icons/w/house/knock-on-the-door.svg"
     }
   ],
   "sentences": [

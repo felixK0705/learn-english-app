@@ -22,7 +22,8 @@
       "emoji": "🔷",
       "type": "word",
       "ex": "This shape has three sides.",
-      "exZh": "這個形狀有三個邊。"
+      "exZh": "這個形狀有三個邊。",
+      "icon": "icons/w/colors-shapes/shape.svg"
     },
     {
       "en": "rainbow",
@@ -76,7 +77,8 @@
       "emoji": "🔵",
       "type": "word",
       "ex": "The sky is blue today.",
-      "exZh": "今天天空是藍色的。"
+      "exZh": "今天天空是藍色的。",
+      "icon": "icons/w/colors-shapes/blue.svg"
     },
     {
       "en": "purple",
@@ -94,7 +96,8 @@
       "emoji": "🩷",
       "type": "word",
       "ex": "She has a pink bicycle.",
-      "exZh": "她有一輛粉紅色的腳踏車。"
+      "exZh": "她有一輛粉紅色的腳踏車。",
+      "icon": "icons/w/colors-shapes/pink.svg"
     },
     {
       "en": "brown",
@@ -130,7 +133,8 @@
       "emoji": "🩶",
       "type": "word",
       "ex": "The clouds look gray today.",
-      "exZh": "今天的雲看起來是灰色的。"
+      "exZh": "今天的雲看起來是灰色的。",
+      "icon": "icons/w/colors-shapes/gray.svg"
     },
     {
       "en": "gold",
@@ -139,7 +143,8 @@
       "emoji": "🥇",
       "type": "word",
       "ex": "He wears a gold ring.",
-      "exZh": "他戴著一枚金戒指。"
+      "exZh": "他戴著一枚金戒指。",
+      "icon": "icons/w/colors-shapes/gold.svg"
     },
     {
       "en": "silver",
@@ -148,7 +153,8 @@
       "emoji": "🥈",
       "type": "word",
       "ex": "The spoon is silver.",
-      "exZh": "這支湯匙是銀色的。"
+      "exZh": "這支湯匙是銀色的。",
+      "icon": "icons/w/colors-shapes/silver.svg"
     },
     {
       "en": "circle",
@@ -166,7 +172,8 @@
       "emoji": "🔲",
       "type": "word",
       "ex": "A square has four equal sides.",
-      "exZh": "正方形有四個等長的邊。"
+      "exZh": "正方形有四個等長的邊。",
+      "icon": "icons/w/colors-shapes/square.svg"
     },
     {
       "en": "triangle",
@@ -184,7 +191,8 @@
       "emoji": "🚪",
       "type": "word",
       "ex": "The door is a rectangle.",
-      "exZh": "門是長方形的。"
+      "exZh": "門是長方形的。",
+      "icon": "icons/w/colors-shapes/rectangle.svg"
     },
     {
       "en": "oval",
@@ -193,7 +201,8 @@
       "emoji": "🥚",
       "type": "word",
       "ex": "An egg is oval.",
-      "exZh": "蛋是橢圓形的。"
+      "exZh": "蛋是橢圓形的。",
+      "icon": "icons/w/colors-shapes/oval.svg"
     },
     {
       "en": "diamond",
@@ -247,7 +256,8 @@
       "emoji": "🔮",
       "type": "word",
       "ex": "The globe is a sphere.",
-      "exZh": "地球儀是一個球體。"
+      "exZh": "地球儀是一個球體。",
+      "icon": "icons/w/colors-shapes/sphere.svg"
     },
     {
       "en": "cone",
@@ -256,7 +266,8 @@
       "emoji": "🍦",
       "type": "word",
       "ex": "The ice cream cone is shaped like a cone.",
-      "exZh": "冰淇淋甜筒的形狀像圓錐體。"
+      "exZh": "冰淇淋甜筒的形狀像圓錐體。",
+      "icon": "icons/w/colors-shapes/cone.svg"
     },
     {
       "en": "cylinder",
@@ -265,7 +276,8 @@
       "emoji": "🥫",
       "type": "word",
       "ex": "A can is a cylinder.",
-      "exZh": "罐頭是圓柱體。"
+      "exZh": "罐頭是圓柱體。",
+      "icon": "icons/w/colors-shapes/cylinder.svg"
     },
     {
       "en": "octagon",
@@ -274,7 +286,8 @@
       "emoji": "🛑",
       "type": "word",
       "ex": "A stop sign is an octagon.",
-      "exZh": "停車標誌是八邊形的。"
+      "exZh": "停車標誌是八邊形的。",
+      "icon": "icons/w/colors-shapes/octagon.svg"
     },
     {
       "en": "stripe",
@@ -283,7 +296,8 @@
       "emoji": "🦓",
       "type": "word",
       "ex": "The zebra has black and white stripes.",
-      "exZh": "斑馬有黑白相間的條紋。"
+      "exZh": "斑馬有黑白相間的條紋。",
+      "icon": "icons/w/colors-shapes/stripe.svg"
     },
     {
       "en": "light blue",
@@ -292,7 +306,8 @@
       "emoji": "🩵",
       "type": "phrase",
       "ex": "She painted the wall light blue.",
-      "exZh": "她把牆壁漆成淺藍色。"
+      "exZh": "她把牆壁漆成淺藍色。",
+      "icon": "icons/w/colors-shapes/light-blue.svg"
     },
     {
       "en": "dark green",
@@ -301,7 +316,8 @@
       "emoji": "🌲",
       "type": "phrase",
       "ex": "The pine tree is dark green.",
-      "exZh": "松樹是深綠色的。"
+      "exZh": "松樹是深綠色的。",
+      "icon": "icons/w/colors-shapes/dark-green.svg"
     },
     {
       "en": "mix colors",
@@ -310,7 +326,8 @@
       "emoji": "🧪",
       "type": "phrase",
       "ex": "If you mix red and yellow, you get orange.",
-      "exZh": "把紅色和黃色混在一起就會變成橘色。"
+      "exZh": "把紅色和黃色混在一起就會變成橘色。",
+      "icon": "icons/w/colors-shapes/mix-colors.svg"
     },
     {
       "en": "color in",
@@ -319,7 +336,8 @@
       "emoji": "🖍️",
       "type": "phrase",
       "ex": "Please color in the star with yellow.",
-      "exZh": "請把星星塗成黃色。"
+      "exZh": "請把星星塗成黃色。",
+      "icon": "icons/w/colors-shapes/color-in.svg"
     },
     {
       "en": "in the shape of",
@@ -328,7 +346,8 @@
       "emoji": "🧩",
       "type": "phrase",
       "ex": "The cake is in the shape of a heart.",
-      "exZh": "這個蛋糕做成愛心的形狀。"
+      "exZh": "這個蛋糕做成愛心的形狀。",
+      "icon": "icons/w/colors-shapes/in-the-shape-of.svg"
     },
     {
       "en": "straight line",
@@ -337,7 +356,8 @@
       "emoji": "📏",
       "type": "phrase",
       "ex": "Draw a straight line with a ruler.",
-      "exZh": "用尺畫一條直線。"
+      "exZh": "用尺畫一條直線。",
+      "icon": "icons/w/colors-shapes/straight-line.svg"
     }
   ],
   "sentences": [

@@ -37,7 +37,7 @@
       "en": "receptionist",
       "kk": "rɪˋsɛpʃənɪst",
       "zh": "接待人員",
-      "emoji": "🧑‍💼",
+      "emoji": "💁",
       "type": "word",
       "ex": "The receptionist smiled at us.",
       "exZh": "接待人員對我們微笑。"
@@ -49,7 +49,8 @@
       "emoji": "🙆",
       "type": "word",
       "ex": "The hotel has two hundred guests.",
-      "exZh": "這間飯店有兩百位房客。"
+      "exZh": "這間飯店有兩百位房客。",
+      "icon": "icons/w/hotel/guest.svg"
     },
     {
       "en": "reservation",
@@ -58,7 +59,8 @@
       "emoji": "📖",
       "type": "word",
       "ex": "I have a reservation under Lin.",
-      "exZh": "我用林的名字訂了房。"
+      "exZh": "我用林的名字訂了房。",
+      "icon": "icons/w/hotel/reservation.svg"
     },
     {
       "en": "single room",
@@ -76,7 +78,8 @@
       "emoji": "🛌",
       "type": "word",
       "ex": "A double room has a large bed.",
-      "exZh": "雙人房有一張大床。"
+      "exZh": "雙人房有一張大床。",
+      "icon": "icons/w/hotel/double-room.svg"
     },
     {
       "en": "view",
@@ -94,7 +97,8 @@
       "emoji": "🔑",
       "type": "word",
       "ex": "I lost my key card.",
-      "exZh": "我弄丟了我的房卡。"
+      "exZh": "我弄丟了我的房卡。",
+      "icon": "icons/w/hotel/key-card.svg"
     },
     {
       "en": "room number",
@@ -103,7 +107,8 @@
       "emoji": "🔢",
       "type": "word",
       "ex": "What is your room number?",
-      "exZh": "您的房號是幾號？"
+      "exZh": "您的房號是幾號？",
+      "icon": "icons/w/hotel/room-number.svg"
     },
     {
       "en": "floor",
@@ -112,7 +117,8 @@
       "emoji": "🏢",
       "type": "word",
       "ex": "Our room is on the fifth floor.",
-      "exZh": "我們的房間在五樓。"
+      "exZh": "我們的房間在五樓。",
+      "icon": "icons/w/hotel/floor.svg"
     },
     {
       "en": "elevator",
@@ -130,7 +136,8 @@
       "emoji": "🪶",
       "type": "word",
       "ex": "Could I have an extra pillow?",
-      "exZh": "我可以多要一個枕頭嗎？"
+      "exZh": "我可以多要一個枕頭嗎？",
+      "icon": "icons/w/hotel/pillow.svg"
     },
     {
       "en": "blanket",
@@ -139,7 +146,8 @@
       "emoji": "💤",
       "type": "word",
       "ex": "It’s cold. I need another blanket.",
-      "exZh": "好冷，我需要多一條毯子。"
+      "exZh": "好冷，我需要多一條毯子。",
+      "icon": "icons/w/hotel/blanket.svg"
     },
     {
       "en": "towel",
@@ -148,7 +156,8 @@
       "emoji": "🧖",
       "type": "word",
       "ex": "There are no clean towels.",
-      "exZh": "沒有乾淨的毛巾了。"
+      "exZh": "沒有乾淨的毛巾了。",
+      "icon": "icons/w/hotel/towel.svg"
     },
     {
       "en": "shower",
@@ -175,7 +184,8 @@
       "emoji": "❄️",
       "type": "word",
       "ex": "The air conditioner doesn’t work.",
-      "exZh": "冷氣壞了。"
+      "exZh": "冷氣壞了。",
+      "icon": "icons/w/hotel/air-conditioner.svg"
     },
     {
       "en": "remote control",
@@ -184,7 +194,8 @@
       "emoji": "📺",
       "type": "word",
       "ex": "Where is the remote control?",
-      "exZh": "遙控器在哪裡？"
+      "exZh": "遙控器在哪裡？",
+      "icon": "icons/w/hotel/remote-control.svg"
     },
     {
       "en": "hair dryer",
@@ -193,7 +204,8 @@
       "emoji": "💨",
       "type": "word",
       "ex": "Does the room have a hair dryer?",
-      "exZh": "房間有吹風機嗎？"
+      "exZh": "房間有吹風機嗎？",
+      "icon": "icons/w/hotel/hair-dryer.svg"
     },
     {
       "en": "Wi-Fi",
@@ -202,7 +214,8 @@
       "emoji": "📶",
       "type": "word",
       "ex": "What is the Wi-Fi password?",
-      "exZh": "無線網路的密碼是什麼？"
+      "exZh": "無線網路的密碼是什麼？",
+      "icon": "icons/w/hotel/wi-fi.svg"
     },
     {
       "en": "password",
@@ -211,7 +224,8 @@
       "emoji": "🔐",
       "type": "word",
       "ex": "The password is on the card.",
-      "exZh": "密碼寫在卡片上。"
+      "exZh": "密碼寫在卡片上。",
+      "icon": "icons/w/hotel/password.svg"
     },
     {
       "en": "breakfast",
@@ -229,7 +243,8 @@
       "emoji": "🍴",
       "type": "word",
       "ex": "We ordered room service for dinner.",
-      "exZh": "我們點了客房服務當晚餐。"
+      "exZh": "我們點了客房服務當晚餐。",
+      "icon": "icons/w/hotel/room-service.svg"
     },
     {
       "en": "housekeeping",
@@ -247,7 +262,8 @@
       "emoji": "🌇",
       "type": "word",
       "ex": "We had coffee on the balcony.",
-      "exZh": "我們在陽台上喝咖啡。"
+      "exZh": "我們在陽台上喝咖啡。",
+      "icon": "icons/w/hotel/balcony.svg"
     },
     {
       "en": "swimming pool",
@@ -256,7 +272,8 @@
       "emoji": "🏊",
       "type": "word",
       "ex": "The swimming pool is on the roof.",
-      "exZh": "游泳池在屋頂上。"
+      "exZh": "游泳池在屋頂上。",
+      "icon": "icons/w/hotel/swimming-pool.svg"
     },
     {
       "en": "gym",
@@ -274,7 +291,8 @@
       "emoji": "🧺",
       "type": "word",
       "ex": "Is there a laundry service?",
-      "exZh": "有洗衣服務嗎？"
+      "exZh": "有洗衣服務嗎？",
+      "icon": "icons/w/hotel/laundry.svg"
     },
     {
       "en": "check out",
@@ -283,7 +301,8 @@
       "emoji": "✅",
       "type": "phrase",
       "ex": "Please check out by eleven.",
-      "exZh": "請在十一點前退房。"
+      "exZh": "請在十一點前退房。",
+      "icon": "icons/w/hotel/check-out.svg"
     },
     {
       "en": "book a room",
@@ -292,7 +311,8 @@
       "emoji": "📞",
       "type": "phrase",
       "ex": "I’d like to book a room for Friday night.",
-      "exZh": "我想訂星期五晚上的房間。"
+      "exZh": "我想訂星期五晚上的房間。",
+      "icon": "icons/w/hotel/book-a-room.svg"
     },
     {
       "en": "stay at",
@@ -310,7 +330,8 @@
       "emoji": "☎️",
       "type": "phrase",
       "ex": "Can I get a wake-up call at six?",
-      "exZh": "可以六點打電話叫我起床嗎？"
+      "exZh": "可以六點打電話叫我起床嗎？",
+      "icon": "icons/w/hotel/wake-up-call.svg"
     },
     {
       "en": "be fully booked",
@@ -319,7 +340,8 @@
       "emoji": "🈵",
       "type": "phrase",
       "ex": "The hotel is fully booked tonight.",
-      "exZh": "飯店今晚客滿了。"
+      "exZh": "飯店今晚客滿了。",
+      "icon": "icons/w/hotel/be-fully-booked.svg"
     },
     {
       "en": "do not disturb",
@@ -328,7 +350,8 @@
       "emoji": "🔕",
       "type": "phrase",
       "ex": "Hang the do not disturb sign outside.",
-      "exZh": "把請勿打擾的牌子掛在門外。"
+      "exZh": "把請勿打擾的牌子掛在門外。",
+      "icon": "icons/w/hotel/do-not-disturb.svg"
     },
     {
       "en": "ask for",

@@ -67,7 +67,8 @@
       "emoji": "🐟",
       "type": "word",
       "ex": "We have two goldfish in a bowl.",
-      "exZh": "我們有兩隻金魚養在魚缸裡。"
+      "exZh": "我們有兩隻金魚養在魚缸裡。",
+      "icon": "icons/w/pets-farm/goldfish.svg"
     },
     {
       "en": "lizard",
@@ -85,7 +86,8 @@
       "emoji": "🦮",
       "type": "word",
       "ex": "Please keep your dog on a leash.",
-      "exZh": "請用牽繩拴好你的狗。"
+      "exZh": "請用牽繩拴好你的狗。",
+      "icon": "icons/w/pets-farm/leash.svg"
     },
     {
       "en": "paw",
@@ -112,7 +114,8 @@
       "emoji": "🏚️",
       "type": "word",
       "ex": "The cows sleep in the barn.",
-      "exZh": "牛在畜舍裡睡覺。"
+      "exZh": "牛在畜舍裡睡覺。",
+      "icon": "icons/w/pets-farm/barn.svg"
     },
     {
       "en": "farmer",
@@ -256,7 +259,8 @@
       "emoji": "🌾",
       "type": "word",
       "ex": "The horse is eating hay.",
-      "exZh": "馬正在吃乾草。"
+      "exZh": "馬正在吃乾草。",
+      "icon": "icons/w/pets-farm/hay.svg"
     },
     {
       "en": "fence",
@@ -265,7 +269,8 @@
       "emoji": "🚧",
       "type": "word",
       "ex": "The sheep are behind the fence.",
-      "exZh": "羊群在柵欄後面。"
+      "exZh": "羊群在柵欄後面。",
+      "icon": "icons/w/pets-farm/fence.svg"
     },
     {
       "en": "water buffalo",
@@ -283,7 +288,8 @@
       "emoji": "🐹",
       "type": "word",
       "ex": "The guinea pig eats fresh grass.",
-      "exZh": "天竺鼠吃新鮮的草。"
+      "exZh": "天竺鼠吃新鮮的草。",
+      "icon": "icons/w/pets-farm/guinea-pig.svg"
     },
     {
       "en": "walk the dog",
@@ -292,7 +298,8 @@
       "emoji": "🚶",
       "type": "phrase",
       "ex": "I walk the dog every morning.",
-      "exZh": "我每天早上遛狗。"
+      "exZh": "我每天早上遛狗。",
+      "icon": "icons/w/pets-farm/walk-the-dog.svg"
     },
     {
       "en": "feed the cat",
@@ -301,7 +308,8 @@
       "emoji": "🍽️",
       "type": "phrase",
       "ex": "Please feed the cat before you leave.",
-      "exZh": "出門前請先餵貓。"
+      "exZh": "出門前請先餵貓。",
+      "icon": "icons/w/pets-farm/feed-the-cat.svg"
     },
     {
       "en": "milk a cow",
@@ -310,7 +318,8 @@
       "emoji": "🥛",
       "type": "phrase",
       "ex": "The farmer milks a cow at dawn.",
-      "exZh": "農夫在黎明時擠牛奶。"
+      "exZh": "農夫在黎明時擠牛奶。",
+      "icon": "icons/w/pets-farm/milk-a-cow.svg"
     },
     {
       "en": "pet owner",
@@ -319,7 +328,8 @@
       "emoji": "🧑",
       "type": "phrase",
       "ex": "Every pet owner must clean up after the pet.",
-      "exZh": "每位寵物飼主都要清理寵物的排泄物。"
+      "exZh": "每位寵物飼主都要清理寵物的排泄物。",
+      "icon": "icons/w/pets-farm/pet-owner.svg"
     },
     {
       "en": "take care of",
@@ -328,7 +338,8 @@
       "emoji": "🤲",
       "type": "phrase",
       "ex": "I take care of my rabbit.",
-      "exZh": "我照顧我的兔子。"
+      "exZh": "我照顧我的兔子。",
+      "icon": "icons/w/pets-farm/take-care-of.svg"
     },
     {
       "en": "house-trained",
@@ -337,7 +348,8 @@
       "emoji": "🏠",
       "type": "phrase",
       "ex": "Our puppy isn't house-trained yet.",
-      "exZh": "我們的小狗還沒學會如廁訓練。"
+      "exZh": "我們的小狗還沒學會如廁訓練。",
+      "icon": "icons/w/pets-farm/house-trained.svg"
     },
     {
       "en": "pick up eggs",
@@ -346,7 +358,8 @@
       "emoji": "🧺",
       "type": "phrase",
       "ex": "Kids can pick up eggs at the farm.",
-      "exZh": "小朋友可以在農場撿雞蛋。"
+      "exZh": "小朋友可以在農場撿雞蛋。",
+      "icon": "icons/w/pets-farm/pick-up-eggs.svg"
     }
   ],
   "sentences": [

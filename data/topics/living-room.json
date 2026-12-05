@@ -22,7 +22,8 @@
       "emoji": "💺",
       "type": "word",
       "ex": "Grandpa is reading in his armchair.",
-      "exZh": "爺爺坐在他的扶手椅上看書。"
+      "exZh": "爺爺坐在他的扶手椅上看書。",
+      "icon": "icons/w/living-room/armchair.svg"
     },
     {
       "en": "coffee table",
@@ -31,7 +32,8 @@
       "emoji": "☕",
       "type": "word",
       "ex": "Put the snacks on the coffee table.",
-      "exZh": "把點心放在茶几上。"
+      "exZh": "把點心放在茶几上。",
+      "icon": "icons/w/living-room/coffee-table.svg"
     },
     {
       "en": "bookshelf",
@@ -40,7 +42,8 @@
       "emoji": "📚",
       "type": "word",
       "ex": "The bookshelf is full of comic books.",
-      "exZh": "書架上擺滿了漫畫書。"
+      "exZh": "書架上擺滿了漫畫書。",
+      "icon": "icons/w/living-room/bookshelf.svg"
     },
     {
       "en": "carpet",
@@ -49,7 +52,8 @@
       "emoji": "🟥",
       "type": "word",
       "ex": "The cat is sleeping on the carpet.",
-      "exZh": "貓咪睡在地毯上。"
+      "exZh": "貓咪睡在地毯上。",
+      "icon": "icons/w/living-room/carpet.svg"
     },
     {
       "en": "curtain",
@@ -58,7 +62,8 @@
       "emoji": "🪟",
       "type": "word",
       "ex": "Please open the curtains.",
-      "exZh": "請把窗簾拉開。"
+      "exZh": "請把窗簾拉開。",
+      "icon": "icons/w/living-room/curtain.svg"
     },
     {
       "en": "lamp",
@@ -67,7 +72,8 @@
       "emoji": "🪔",
       "type": "word",
       "ex": "A lamp stands next to the sofa.",
-      "exZh": "沙發旁邊有一盞立燈。"
+      "exZh": "沙發旁邊有一盞立燈。",
+      "icon": "icons/w/living-room/lamp.svg"
     },
     {
       "en": "cushion",
@@ -76,7 +82,8 @@
       "emoji": "🧸",
       "type": "word",
       "ex": "This cushion is soft and comfortable.",
-      "exZh": "這個靠墊又軟又舒服。"
+      "exZh": "這個靠墊又軟又舒服。",
+      "icon": "icons/w/living-room/cushion.svg"
     },
     {
       "en": "picture",
@@ -103,7 +110,8 @@
       "emoji": "🏺",
       "type": "word",
       "ex": "She put some roses in the vase.",
-      "exZh": "她把幾朵玫瑰插進花瓶。"
+      "exZh": "她把幾朵玫瑰插進花瓶。",
+      "icon": "icons/w/living-room/vase.svg"
     },
     {
       "en": "fireplace",
@@ -112,7 +120,8 @@
       "emoji": "🔥",
       "type": "word",
       "ex": "We sat around the fireplace and talked.",
-      "exZh": "我們圍著壁爐聊天。"
+      "exZh": "我們圍著壁爐聊天。",
+      "icon": "icons/w/living-room/fireplace.svg"
     },
     {
       "en": "remote control",
@@ -121,7 +130,8 @@
       "emoji": "🎛️",
       "type": "word",
       "ex": "Where is the remote control?",
-      "exZh": "遙控器在哪裡？"
+      "exZh": "遙控器在哪裡？",
+      "icon": "icons/w/living-room/remote-control.svg"
     },
     {
       "en": "cabinet",
@@ -130,7 +140,8 @@
       "emoji": "🗄️",
       "type": "word",
       "ex": "The glasses are in the cabinet.",
-      "exZh": "玻璃杯放在櫃子裡。"
+      "exZh": "玻璃杯放在櫃子裡。",
+      "icon": "icons/w/living-room/cabinet.svg"
     },
     {
       "en": "plant",
@@ -157,7 +168,8 @@
       "emoji": "💡",
       "type": "word",
       "ex": "The light switch is next to the door.",
-      "exZh": "電燈開關在門旁邊。"
+      "exZh": "電燈開關在門旁邊。",
+      "icon": "icons/w/living-room/light-switch.svg"
     },
     {
       "en": "outlet",
@@ -166,7 +178,8 @@
       "emoji": "🔌",
       "type": "word",
       "ex": "I need an outlet for my laptop.",
-      "exZh": "我的筆電需要一個插座。"
+      "exZh": "我的筆電需要一個插座。",
+      "icon": "icons/w/living-room/outlet.svg"
     },
     {
       "en": "magazine",
@@ -175,7 +188,8 @@
       "emoji": "📰",
       "type": "word",
       "ex": "He is reading a sports magazine.",
-      "exZh": "他在看一本運動雜誌。"
+      "exZh": "他在看一本運動雜誌。",
+      "icon": "icons/w/living-room/magazine.svg"
     },
     {
       "en": "newspaper",
@@ -193,7 +207,8 @@
       "emoji": "🛌",
       "type": "word",
       "ex": "Cover yourself with a blanket.",
-      "exZh": "蓋條毯子吧。"
+      "exZh": "蓋條毯子吧。",
+      "icon": "icons/w/living-room/blanket.svg"
     },
     {
       "en": "piano",
@@ -211,7 +226,8 @@
       "emoji": "🪑",
       "type": "word",
       "ex": "Sit on the stool by the piano.",
-      "exZh": "坐在鋼琴旁的小凳子上。"
+      "exZh": "坐在鋼琴旁的小凳子上。",
+      "icon": "icons/w/living-room/stool.svg"
     },
     {
       "en": "candle",
@@ -229,7 +245,8 @@
       "emoji": "🐠",
       "type": "word",
       "ex": "There are five goldfish in our fish tank.",
-      "exZh": "我們的魚缸裡有五條金魚。"
+      "exZh": "我們的魚缸裡有五條金魚。",
+      "icon": "icons/w/living-room/fish-tank.svg"
     },
     {
       "en": "decoration",
@@ -238,7 +255,8 @@
       "emoji": "🎀",
       "type": "word",
       "ex": "The decorations make the room warm.",
-      "exZh": "這些裝飾品讓房間很溫馨。"
+      "exZh": "這些裝飾品讓房間很溫馨。",
+      "icon": "icons/w/living-room/decoration.svg"
     },
     {
       "en": "game console",
@@ -256,7 +274,8 @@
       "emoji": "🫘",
       "type": "word",
       "ex": "The kids love jumping on the bean bag.",
-      "exZh": "孩子們愛跳到懶骨頭上。"
+      "exZh": "孩子們愛跳到懶骨頭上。",
+      "icon": "icons/w/living-room/bean-bag.svg"
     },
     {
       "en": "sit down",
@@ -265,7 +284,8 @@
       "emoji": "🧎",
       "type": "phrase",
       "ex": "Please sit down and relax.",
-      "exZh": "請坐下來放鬆一下。"
+      "exZh": "請坐下來放鬆一下。",
+      "icon": "icons/w/living-room/sit-down.svg"
     },
     {
       "en": "have a seat",
@@ -274,7 +294,8 @@
       "emoji": "🪑",
       "type": "phrase",
       "ex": "Have a seat. I'll bring some tea.",
-      "exZh": "請坐，我去拿茶來。"
+      "exZh": "請坐，我去拿茶來。",
+      "icon": "icons/w/living-room/have-a-seat.svg"
     },
     {
       "en": "watch TV",
@@ -283,7 +304,8 @@
       "emoji": "📺",
       "type": "phrase",
       "ex": "We watch TV after dinner.",
-      "exZh": "我們晚餐後看電視。"
+      "exZh": "我們晚餐後看電視。",
+      "icon": "icons/w/living-room/watch-tv.svg"
     },
     {
       "en": "turn on the light",
@@ -292,7 +314,8 @@
       "emoji": "💡",
       "type": "phrase",
       "ex": "Can you turn on the light, please?",
-      "exZh": "可以請你開燈嗎？"
+      "exZh": "可以請你開燈嗎？",
+      "icon": "icons/w/living-room/turn-on-the-light.svg"
     },
     {
       "en": "make yourself at home",
@@ -301,7 +324,8 @@
       "emoji": "🤗",
       "type": "phrase",
       "ex": "Come in and make yourself at home.",
-      "exZh": "進來吧，不要拘束。"
+      "exZh": "進來吧，不要拘束。",
+      "icon": "icons/w/living-room/make-yourself-at-home.svg"
     },
     {
       "en": "take a nap",
@@ -310,7 +334,8 @@
       "emoji": "😴",
       "type": "phrase",
       "ex": "Grandpa likes to take a nap on the sofa.",
-      "exZh": "爺爺喜歡在沙發上小睡一下。"
+      "exZh": "爺爺喜歡在沙發上小睡一下。",
+      "icon": "icons/w/living-room/take-a-nap.svg"
     },
     {
       "en": "put your feet up",
@@ -319,7 +344,8 @@
       "emoji": "🦶",
       "type": "phrase",
       "ex": "After work, I put my feet up.",
-      "exZh": "下班後我把腳抬高休息。"
+      "exZh": "下班後我把腳抬高休息。",
+      "icon": "icons/w/living-room/put-your-feet-up.svg"
     }
   ],
   "sentences": [

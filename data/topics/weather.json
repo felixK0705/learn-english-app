@@ -13,7 +13,8 @@
       "emoji": "🌤️",
       "type": "word",
       "ex": "The weather is great today.",
-      "exZh": "今天天氣很好。"
+      "exZh": "今天天氣很好。",
+      "icon": "icons/w/weather/weather.svg"
     },
     {
       "en": "sunny",
@@ -148,7 +149,8 @@
       "emoji": "🌀",
       "type": "word",
       "ex": "A typhoon is coming to Taiwan.",
-      "exZh": "有個颱風要來台灣了。"
+      "exZh": "有個颱風要來台灣了。",
+      "icon": "icons/w/weather/typhoon.svg"
     },
     {
       "en": "umbrella",
@@ -166,7 +168,8 @@
       "emoji": "🌊",
       "type": "word",
       "ex": "The heavy rain caused a flood.",
-      "exZh": "大雨造成了水災。"
+      "exZh": "大雨造成了水災。",
+      "icon": "icons/w/weather/flood.svg"
     },
     {
       "en": "puddle",
@@ -175,7 +178,8 @@
       "emoji": "💧",
       "type": "word",
       "ex": "The boy jumped in the puddle.",
-      "exZh": "那個男孩跳進水坑裡。"
+      "exZh": "那個男孩跳進水坑裡。",
+      "icon": "icons/w/weather/puddle.svg"
     },
     {
       "en": "temperature",
@@ -220,7 +224,8 @@
       "emoji": "😊",
       "type": "word",
       "ex": "The spring air is warm.",
-      "exZh": "春天的空氣很溫暖。"
+      "exZh": "春天的空氣很溫暖。",
+      "icon": "icons/w/weather/warm.svg"
     },
     {
       "en": "cool",
@@ -229,7 +234,8 @@
       "emoji": "🍃",
       "type": "word",
       "ex": "The evening is cool and nice.",
-      "exZh": "傍晚涼爽又舒服。"
+      "exZh": "傍晚涼爽又舒服。",
+      "icon": "icons/w/weather/cool.svg"
     },
     {
       "en": "humid",
@@ -238,7 +244,8 @@
       "emoji": "💦",
       "type": "word",
       "ex": "Summer in Taiwan is hot and humid.",
-      "exZh": "台灣的夏天又熱又潮濕。"
+      "exZh": "台灣的夏天又熱又潮濕。",
+      "icon": "icons/w/weather/humid.svg"
     },
     {
       "en": "season",
@@ -247,7 +254,8 @@
       "emoji": "🗓️",
       "type": "word",
       "ex": "Which season do you like best?",
-      "exZh": "你最喜歡哪個季節？"
+      "exZh": "你最喜歡哪個季節？",
+      "icon": "icons/w/weather/season.svg"
     },
     {
       "en": "spring",
@@ -256,7 +264,8 @@
       "emoji": "🌱",
       "type": "word",
       "ex": "Flowers bloom in spring.",
-      "exZh": "花在春天盛開。"
+      "exZh": "花在春天盛開。",
+      "icon": "icons/w/weather/spring.svg"
     },
     {
       "en": "summer",
@@ -283,7 +292,8 @@
       "emoji": "🧣",
       "type": "word",
       "ex": "I wear a scarf in winter.",
-      "exZh": "我冬天會戴圍巾。"
+      "exZh": "我冬天會戴圍巾。",
+      "icon": "icons/w/weather/winter.svg"
     },
     {
       "en": "raincoat",
@@ -292,7 +302,8 @@
       "emoji": "🧥",
       "type": "word",
       "ex": "She wore a yellow raincoat.",
-      "exZh": "她穿著一件黃色雨衣。"
+      "exZh": "她穿著一件黃色雨衣。",
+      "icon": "icons/w/weather/raincoat.svg"
     },
     {
       "en": "degree",
@@ -301,7 +312,8 @@
       "emoji": "🌡️",
       "type": "word",
       "ex": "It's thirty degrees outside.",
-      "exZh": "外面是三十度。"
+      "exZh": "外面是三十度。",
+      "icon": "icons/w/weather/degree.svg"
     },
     {
       "en": "weather forecast",
@@ -310,7 +322,8 @@
       "emoji": "📺",
       "type": "phrase",
       "ex": "The weather forecast says it will rain.",
-      "exZh": "天氣預報說會下雨。"
+      "exZh": "天氣預報說會下雨。",
+      "icon": "icons/w/weather/weather-forecast.svg"
     },
     {
       "en": "pouring rain",
@@ -319,7 +332,8 @@
       "emoji": "🌧️",
       "type": "phrase",
       "ex": "We were caught in pouring rain.",
-      "exZh": "我們遇上了傾盆大雨。"
+      "exZh": "我們遇上了傾盆大雨。",
+      "icon": "icons/w/weather/pouring-rain.svg"
     },
     {
       "en": "heat wave",
@@ -328,7 +342,8 @@
       "emoji": "🔥",
       "type": "phrase",
       "ex": "A heat wave is coming this week.",
-      "exZh": "這週有熱浪來襲。"
+      "exZh": "這週有熱浪來襲。",
+      "icon": "icons/w/weather/heat-wave.svg"
     },
     {
       "en": "cold front",
@@ -337,7 +352,8 @@
       "emoji": "🧊",
       "type": "phrase",
       "ex": "A cold front is moving in tonight.",
-      "exZh": "今晚有冷鋒接近。"
+      "exZh": "今晚有冷鋒接近。",
+      "icon": "icons/w/weather/cold-front.svg"
     },
     {
       "en": "clear sky",
@@ -346,7 +362,8 @@
       "emoji": "🌌",
       "type": "phrase",
       "ex": "There is a clear sky tonight.",
-      "exZh": "今晚天空晴朗。"
+      "exZh": "今晚天空晴朗。",
+      "icon": "icons/w/weather/clear-sky.svg"
     },
     {
       "en": "catch a cold",

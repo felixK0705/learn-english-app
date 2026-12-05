@@ -13,7 +13,8 @@
       "emoji": "📥",
       "type": "word",
       "ex": "The cat is in the box.",
-      "exZh": "貓咪在盒子裡。"
+      "exZh": "貓咪在盒子裡。",
+      "icon": "icons/w/positions/in.svg"
     },
     {
       "en": "on",
@@ -22,7 +23,8 @@
       "emoji": "🔛",
       "type": "word",
       "ex": "The book is on the table.",
-      "exZh": "書在桌子上。"
+      "exZh": "書在桌子上。",
+      "icon": "icons/w/positions/on.svg"
     },
     {
       "en": "under",
@@ -31,7 +33,8 @@
       "emoji": "🔽",
       "type": "word",
       "ex": "The ball is under the chair.",
-      "exZh": "球在椅子下面。"
+      "exZh": "球在椅子下面。",
+      "icon": "icons/w/positions/under.svg"
     },
     {
       "en": "above",
@@ -40,7 +43,8 @@
       "emoji": "⬆️",
       "type": "word",
       "ex": "There is a lamp above the table.",
-      "exZh": "桌子上方有一盞燈。"
+      "exZh": "桌子上方有一盞燈。",
+      "icon": "icons/w/positions/above.svg"
     },
     {
       "en": "below",
@@ -49,7 +53,8 @@
       "emoji": "⬇️",
       "type": "word",
       "ex": "Write your name below the line.",
-      "exZh": "把名字寫在線的下方。"
+      "exZh": "把名字寫在線的下方。",
+      "icon": "icons/w/positions/below.svg"
     },
     {
       "en": "over",
@@ -58,7 +63,8 @@
       "emoji": "🌉",
       "type": "word",
       "ex": "The bird flew over the house.",
-      "exZh": "小鳥飛過房子上空。"
+      "exZh": "小鳥飛過房子上空。",
+      "icon": "icons/w/positions/over.svg"
     },
     {
       "en": "beside",
@@ -67,7 +73,8 @@
       "emoji": "🧑‍🤝‍🧑",
       "type": "word",
       "ex": "She sat beside her mother.",
-      "exZh": "她坐在媽媽旁邊。"
+      "exZh": "她坐在媽媽旁邊。",
+      "icon": "icons/w/positions/beside.svg"
     },
     {
       "en": "near",
@@ -76,7 +83,8 @@
       "emoji": "📌",
       "type": "word",
       "ex": "The bank is near the station.",
-      "exZh": "銀行在車站附近。"
+      "exZh": "銀行在車站附近。",
+      "icon": "icons/w/positions/near.svg"
     },
     {
       "en": "behind",
@@ -85,7 +93,8 @@
       "emoji": "🙈",
       "type": "word",
       "ex": "The dog hid behind the tree.",
-      "exZh": "小狗躲在樹後面。"
+      "exZh": "小狗躲在樹後面。",
+      "icon": "icons/w/positions/behind.svg"
     },
     {
       "en": "inside",
@@ -94,7 +103,8 @@
       "emoji": "🔲",
       "type": "word",
       "ex": "It's warm inside the house.",
-      "exZh": "屋子裡面很溫暖。"
+      "exZh": "屋子裡面很溫暖。",
+      "icon": "icons/w/positions/inside.svg"
     },
     {
       "en": "outside",
@@ -103,7 +113,8 @@
       "emoji": "🌳",
       "type": "word",
       "ex": "The kids are playing outside.",
-      "exZh": "孩子們在外面玩。"
+      "exZh": "孩子們在外面玩。",
+      "icon": "icons/w/positions/outside.svg"
     },
     {
       "en": "between",
@@ -112,7 +123,8 @@
       "emoji": "↔️",
       "type": "word",
       "ex": "The school is between the park and the library.",
-      "exZh": "學校在公園和圖書館之間。"
+      "exZh": "學校在公園和圖書館之間。",
+      "icon": "icons/w/positions/between.svg"
     },
     {
       "en": "among",
@@ -121,7 +133,8 @@
       "emoji": "👥",
       "type": "word",
       "ex": "He stood among the students.",
-      "exZh": "他站在學生們當中。"
+      "exZh": "他站在學生們當中。",
+      "icon": "icons/w/positions/among.svg"
     },
     {
       "en": "around",
@@ -130,7 +143,8 @@
       "emoji": "🔄",
       "type": "word",
       "ex": "We sat around the table.",
-      "exZh": "我們圍坐在桌子旁。"
+      "exZh": "我們圍坐在桌子旁。",
+      "icon": "icons/w/positions/around.svg"
     },
     {
       "en": "through",
@@ -139,7 +153,8 @@
       "emoji": "🚇",
       "type": "word",
       "ex": "The train goes through the tunnel.",
-      "exZh": "火車穿過隧道。"
+      "exZh": "火車穿過隧道。",
+      "icon": "icons/w/positions/through.svg"
     },
     {
       "en": "across",
@@ -148,7 +163,8 @@
       "emoji": "🚸",
       "type": "word",
       "ex": "Walk across the street carefully.",
-      "exZh": "小心地走過馬路。"
+      "exZh": "小心地走過馬路。",
+      "icon": "icons/w/positions/across.svg"
     },
     {
       "en": "along",
@@ -157,7 +173,8 @@
       "emoji": "🚶",
       "type": "word",
       "ex": "We walked along the river.",
-      "exZh": "我們沿著河邊走。"
+      "exZh": "我們沿著河邊走。",
+      "icon": "icons/w/positions/along.svg"
     },
     {
       "en": "into",
@@ -166,7 +183,8 @@
       "emoji": "🚪",
       "type": "word",
       "ex": "He jumped into the pool.",
-      "exZh": "他跳進了游泳池。"
+      "exZh": "他跳進了游泳池。",
+      "icon": "icons/w/positions/into.svg"
     },
     {
       "en": "up",
@@ -175,7 +193,8 @@
       "emoji": "🔼",
       "type": "word",
       "ex": "Climb up the stairs.",
-      "exZh": "爬上樓梯。"
+      "exZh": "爬上樓梯。",
+      "icon": "icons/w/positions/up.svg"
     },
     {
       "en": "down",
@@ -184,7 +203,8 @@
       "emoji": "🔻",
       "type": "word",
       "ex": "The ball rolled down the hill.",
-      "exZh": "球滾下山坡。"
+      "exZh": "球滾下山坡。",
+      "icon": "icons/w/positions/down.svg"
     },
     {
       "en": "left",
@@ -211,7 +231,8 @@
       "emoji": "🔝",
       "type": "word",
       "ex": "The cat is at the top of the tree.",
-      "exZh": "貓咪在樹的頂端。"
+      "exZh": "貓咪在樹的頂端。",
+      "icon": "icons/w/positions/top.svg"
     },
     {
       "en": "bottom",
@@ -220,7 +241,8 @@
       "emoji": "⏬",
       "type": "word",
       "ex": "The key is at the bottom of my bag.",
-      "exZh": "鑰匙在我包包的底部。"
+      "exZh": "鑰匙在我包包的底部。",
+      "icon": "icons/w/positions/bottom.svg"
     },
     {
       "en": "middle",
@@ -229,7 +251,8 @@
       "emoji": "🎯",
       "type": "word",
       "ex": "He stood in the middle of the room.",
-      "exZh": "他站在房間的中間。"
+      "exZh": "他站在房間的中間。",
+      "icon": "icons/w/positions/middle.svg"
     },
     {
       "en": "corner",
@@ -238,7 +261,8 @@
       "emoji": "📐",
       "type": "word",
       "ex": "The store is on the corner.",
-      "exZh": "那家店在轉角處。"
+      "exZh": "那家店在轉角處。",
+      "icon": "icons/w/positions/corner.svg"
     },
     {
       "en": "front",
@@ -247,7 +271,8 @@
       "emoji": "⏩",
       "type": "word",
       "ex": "Please sit in the front.",
-      "exZh": "請坐在前面。"
+      "exZh": "請坐在前面。",
+      "icon": "icons/w/positions/front.svg"
     },
     {
       "en": "back",
@@ -256,7 +281,8 @@
       "emoji": "⏪",
       "type": "word",
       "ex": "My bike is in the back of the car.",
-      "exZh": "我的腳踏車在車子後面。"
+      "exZh": "我的腳踏車在車子後面。",
+      "icon": "icons/w/positions/back.svg"
     },
     {
       "en": "next to",
@@ -265,7 +291,8 @@
       "emoji": "🤝",
       "type": "phrase",
       "ex": "The bank is next to the post office.",
-      "exZh": "銀行在郵局旁邊。"
+      "exZh": "銀行在郵局旁邊。",
+      "icon": "icons/w/positions/next-to.svg"
     },
     {
       "en": "in front of",
@@ -274,7 +301,8 @@
       "emoji": "🧍",
       "type": "phrase",
       "ex": "A car stopped in front of the house.",
-      "exZh": "一輛車停在房子前面。"
+      "exZh": "一輛車停在房子前面。",
+      "icon": "icons/w/positions/in-front-of.svg"
     },
     {
       "en": "on top of",
@@ -283,7 +311,8 @@
       "emoji": "🏔️",
       "type": "phrase",
       "ex": "Put the hat on top of the box.",
-      "exZh": "把帽子放在盒子上面。"
+      "exZh": "把帽子放在盒子上面。",
+      "icon": "icons/w/positions/on-top-of.svg"
     },
     {
       "en": "far from",
@@ -292,7 +321,8 @@
       "emoji": "🛣️",
       "type": "phrase",
       "ex": "My school is far from my home.",
-      "exZh": "我的學校離家很遠。"
+      "exZh": "我的學校離家很遠。",
+      "icon": "icons/w/positions/far-from.svg"
     },
     {
       "en": "across from",
@@ -301,7 +331,8 @@
       "emoji": "🏪",
       "type": "phrase",
       "ex": "The cafe is across from the library.",
-      "exZh": "咖啡店在圖書館對面。"
+      "exZh": "咖啡店在圖書館對面。",
+      "icon": "icons/w/positions/across-from.svg"
     },
     {
       "en": "in the middle of",
@@ -310,7 +341,8 @@
       "emoji": "⭕",
       "type": "phrase",
       "ex": "There is a table in the middle of the room.",
-      "exZh": "房間正中間有一張桌子。"
+      "exZh": "房間正中間有一張桌子。",
+      "icon": "icons/w/positions/in-the-middle-of.svg"
     },
     {
       "en": "on the left",
@@ -319,7 +351,8 @@
       "emoji": "⬅️",
       "type": "phrase",
       "ex": "The toilet is on the left.",
-      "exZh": "洗手間在左邊。"
+      "exZh": "洗手間在左邊。",
+      "icon": "icons/w/positions/on-the-left.svg"
     },
     {
       "en": "on the right",
@@ -328,7 +361,8 @@
       "emoji": "➡️",
       "type": "phrase",
       "ex": "The bank is on the right.",
-      "exZh": "銀行在右邊。"
+      "exZh": "銀行在右邊。",
+      "icon": "icons/w/positions/on-the-right.svg"
     },
     {
       "en": "out of",
@@ -337,7 +371,8 @@
       "emoji": "🚶",
       "type": "phrase",
       "ex": "He ran out of the room.",
-      "exZh": "他跑出了房間。"
+      "exZh": "他跑出了房間。",
+      "icon": "icons/w/positions/out-of.svg"
     }
   ],
   "sentences": [

@@ -13,7 +13,8 @@
       "emoji": "📋",
       "type": "word",
       "ex": "Washing the car is one of my chores.",
-      "exZh": "洗車是我負責的家事之一。"
+      "exZh": "洗車是我負責的家事之一。",
+      "icon": "icons/w/chores/chore.svg"
     },
     {
       "en": "sweep",
@@ -22,7 +23,8 @@
       "emoji": "🧹",
       "type": "word",
       "ex": "I sweep the floor every day.",
-      "exZh": "我每天掃地。"
+      "exZh": "我每天掃地。",
+      "icon": "icons/w/chores/sweep.svg"
     },
     {
       "en": "mop",
@@ -31,7 +33,8 @@
       "emoji": "🪣",
       "type": "word",
       "ex": "Please mop the kitchen floor.",
-      "exZh": "請把廚房的地板拖乾淨。"
+      "exZh": "請把廚房的地板拖乾淨。",
+      "icon": "icons/w/chores/mop.svg"
     },
     {
       "en": "vacuum",
@@ -40,7 +43,8 @@
       "emoji": "🌀",
       "type": "word",
       "ex": "He vacuums the living room on Saturdays.",
-      "exZh": "他每週六用吸塵器清客廳。"
+      "exZh": "他每週六用吸塵器清客廳。",
+      "icon": "icons/w/chores/vacuum.svg"
     },
     {
       "en": "dust",
@@ -49,7 +53,8 @@
       "emoji": "🌫️",
       "type": "word",
       "ex": "Dust the shelves before the guests arrive.",
-      "exZh": "客人來之前把架子擦乾淨。"
+      "exZh": "客人來之前把架子擦乾淨。",
+      "icon": "icons/w/chores/dust.svg"
     },
     {
       "en": "scrub",
@@ -58,7 +63,8 @@
       "emoji": "🪥",
       "type": "word",
       "ex": "Scrub the pan with a brush.",
-      "exZh": "用刷子把鍋子刷乾淨。"
+      "exZh": "用刷子把鍋子刷乾淨。",
+      "icon": "icons/w/chores/scrub.svg"
     },
     {
       "en": "wipe",
@@ -67,7 +73,8 @@
       "emoji": "🧻",
       "type": "word",
       "ex": "Wipe the table with a wet cloth.",
-      "exZh": "用濕布擦桌子。"
+      "exZh": "用濕布擦桌子。",
+      "icon": "icons/w/chores/wipe.svg"
     },
     {
       "en": "polish",
@@ -76,7 +83,8 @@
       "emoji": "✨",
       "type": "word",
       "ex": "Dad polishes his shoes on Sunday.",
-      "exZh": "爸爸週日會擦他的皮鞋。"
+      "exZh": "爸爸週日會擦他的皮鞋。",
+      "icon": "icons/w/chores/polish.svg"
     },
     {
       "en": "iron",
@@ -85,7 +93,8 @@
       "emoji": "👔",
       "type": "word",
       "ex": "Mom irons my school shirt.",
-      "exZh": "媽媽幫我熨學校的襯衫。"
+      "exZh": "媽媽幫我熨學校的襯衫。",
+      "icon": "icons/w/chores/iron.svg"
     },
     {
       "en": "fold",
@@ -94,7 +103,8 @@
       "emoji": "🧺",
       "type": "word",
       "ex": "Can you fold the towels?",
-      "exZh": "你可以摺毛巾嗎？"
+      "exZh": "你可以摺毛巾嗎？",
+      "icon": "icons/w/chores/fold.svg"
     },
     {
       "en": "laundry",
@@ -103,7 +113,8 @@
       "emoji": "👚",
       "type": "word",
       "ex": "The laundry is in the basket.",
-      "exZh": "要洗的衣服在籃子裡。"
+      "exZh": "要洗的衣服在籃子裡。",
+      "icon": "icons/w/chores/laundry.svg"
     },
     {
       "en": "detergent",
@@ -112,7 +123,8 @@
       "emoji": "🧴",
       "type": "word",
       "ex": "We need more detergent.",
-      "exZh": "我們需要更多洗衣精。"
+      "exZh": "我們需要更多洗衣精。",
+      "icon": "icons/w/chores/detergent.svg"
     },
     {
       "en": "ladder",
@@ -130,7 +142,8 @@
       "emoji": "🪶",
       "type": "word",
       "ex": "She cleaned the lamp with a duster.",
-      "exZh": "她用撢子清理檯燈。"
+      "exZh": "她用撢子清理檯燈。",
+      "icon": "icons/w/chores/duster.svg"
     },
     {
       "en": "rag",
@@ -139,7 +152,8 @@
       "emoji": "🧽",
       "type": "word",
       "ex": "Use an old rag to clean the window.",
-      "exZh": "用舊抹布擦窗戶。"
+      "exZh": "用舊抹布擦窗戶。",
+      "icon": "icons/w/chores/rag.svg"
     },
     {
       "en": "trash",
@@ -148,7 +162,8 @@
       "emoji": "🚮",
       "type": "word",
       "ex": "The trash smells bad.",
-      "exZh": "垃圾聞起來很臭。"
+      "exZh": "垃圾聞起來很臭。",
+      "icon": "icons/w/chores/trash.svg"
     },
     {
       "en": "recycle",
@@ -166,7 +181,8 @@
       "emoji": "🚿",
       "type": "word",
       "ex": "Use the hose to wash the car.",
-      "exZh": "用水管來洗車。"
+      "exZh": "用水管來洗車。",
+      "icon": "icons/w/chores/hose.svg"
     },
     {
       "en": "rake",
@@ -175,7 +191,8 @@
       "emoji": "🍂",
       "type": "word",
       "ex": "He used a rake to collect the leaves.",
-      "exZh": "他用耙子把落葉聚集起來。"
+      "exZh": "他用耙子把落葉聚集起來。",
+      "icon": "icons/w/chores/rake.svg"
     },
     {
       "en": "shovel",
@@ -184,7 +201,8 @@
       "emoji": "⛏️",
       "type": "word",
       "ex": "Dad dug a hole with a shovel.",
-      "exZh": "爸爸用鏟子挖了一個洞。"
+      "exZh": "爸爸用鏟子挖了一個洞。",
+      "icon": "icons/w/chores/shovel.svg"
     },
     {
       "en": "garbage bag",
@@ -193,7 +211,8 @@
       "emoji": "🛍️",
       "type": "word",
       "ex": "Put the trash in a garbage bag.",
-      "exZh": "把垃圾放進垃圾袋。"
+      "exZh": "把垃圾放進垃圾袋。",
+      "icon": "icons/w/chores/garbage-bag.svg"
     },
     {
       "en": "gloves",
@@ -211,7 +230,8 @@
       "emoji": "🔫",
       "type": "word",
       "ex": "Fill the spray bottle with water.",
-      "exZh": "把噴霧瓶裝滿水。"
+      "exZh": "把噴霧瓶裝滿水。",
+      "icon": "icons/w/chores/spray-bottle.svg"
     },
     {
       "en": "clothespin",
@@ -220,7 +240,8 @@
       "emoji": "📎",
       "type": "word",
       "ex": "Use clothespins to hang the socks.",
-      "exZh": "用曬衣夾把襪子夾起來。"
+      "exZh": "用曬衣夾把襪子夾起來。",
+      "icon": "icons/w/chores/clothespin.svg"
     },
     {
       "en": "clothesline",
@@ -229,7 +250,8 @@
       "emoji": "🧵",
       "type": "word",
       "ex": "The shirts are on the clothesline.",
-      "exZh": "襯衫晾在曬衣繩上。"
+      "exZh": "襯衫晾在曬衣繩上。",
+      "icon": "icons/w/chores/clothesline.svg"
     },
     {
       "en": "mess",
@@ -238,7 +260,8 @@
       "emoji": "🌪️",
       "type": "word",
       "ex": "What a mess! Let's clean it up.",
-      "exZh": "好亂啊！我們來整理吧。"
+      "exZh": "好亂啊！我們來整理吧。",
+      "icon": "icons/w/chores/mess.svg"
     },
     {
       "en": "tidy",
@@ -247,7 +270,8 @@
       "emoji": "✅",
       "type": "word",
       "ex": "Keep your room tidy.",
-      "exZh": "請保持你的房間整齊。"
+      "exZh": "請保持你的房間整齊。",
+      "icon": "icons/w/chores/tidy.svg"
     },
     {
       "en": "dirty",
@@ -256,7 +280,8 @@
       "emoji": "🟤",
       "type": "word",
       "ex": "These socks are very dirty.",
-      "exZh": "這些襪子很髒。"
+      "exZh": "這些襪子很髒。",
+      "icon": "icons/w/chores/dirty.svg"
     },
     {
       "en": "clean",
@@ -265,7 +290,8 @@
       "emoji": "🫧",
       "type": "word",
       "ex": "The floor is clean now.",
-      "exZh": "地板現在很乾淨了。"
+      "exZh": "地板現在很乾淨了。",
+      "icon": "icons/w/chores/clean.svg"
     },
     {
       "en": "broom",
@@ -283,7 +309,8 @@
       "emoji": "🍽️",
       "type": "phrase",
       "ex": "I do the dishes after dinner.",
-      "exZh": "我晚餐後洗碗。"
+      "exZh": "我晚餐後洗碗。",
+      "icon": "icons/w/chores/do-the-dishes.svg"
     },
     {
       "en": "take out the trash",
@@ -301,7 +328,8 @@
       "emoji": "🧼",
       "type": "phrase",
       "ex": "Let's clean up the kitchen.",
-      "exZh": "我們來把廚房收拾乾淨吧。"
+      "exZh": "我們來把廚房收拾乾淨吧。",
+      "icon": "icons/w/chores/clean-up.svg"
     },
     {
       "en": "do the laundry",
@@ -310,7 +338,8 @@
       "emoji": "🧺",
       "type": "phrase",
       "ex": "I do the laundry on Sundays.",
-      "exZh": "我週日洗衣服。"
+      "exZh": "我週日洗衣服。",
+      "icon": "icons/w/chores/do-the-laundry.svg"
     },
     {
       "en": "water the plants",
@@ -319,7 +348,8 @@
       "emoji": "🌿",
       "type": "phrase",
       "ex": "Can you water the plants for me?",
-      "exZh": "你可以幫我澆花嗎？"
+      "exZh": "你可以幫我澆花嗎？",
+      "icon": "icons/w/chores/water-the-plants.svg"
     },
     {
       "en": "walk the dog",
@@ -328,7 +358,8 @@
       "emoji": "🐕",
       "type": "phrase",
       "ex": "I walk the dog every morning.",
-      "exZh": "我每天早上遛狗。"
+      "exZh": "我每天早上遛狗。",
+      "icon": "icons/w/chores/walk-the-dog.svg"
     },
     {
       "en": "put away",
@@ -337,7 +368,8 @@
       "emoji": "📥",
       "type": "phrase",
       "ex": "Put away your toys, please.",
-      "exZh": "請把你的玩具收好。"
+      "exZh": "請把你的玩具收好。",
+      "icon": "icons/w/chores/put-away.svg"
     },
     {
       "en": "hang up",
@@ -346,7 +378,8 @@
       "emoji": "🪝",
       "type": "phrase",
       "ex": "Hang up your wet towel.",
-      "exZh": "把你的濕毛巾掛起來。"
+      "exZh": "把你的濕毛巾掛起來。",
+      "icon": "icons/w/chores/hang-up.svg"
     }
   ],
   "sentences": [

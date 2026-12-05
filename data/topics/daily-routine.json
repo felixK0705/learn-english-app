@@ -22,7 +22,8 @@
       "emoji": "🌞",
       "type": "word",
       "ex": "We have lunch at noon.",
-      "exZh": "我們中午吃午餐。"
+      "exZh": "我們中午吃午餐。",
+      "icon": "icons/w/daily-routine/noon.svg"
     },
     {
       "en": "afternoon",
@@ -49,7 +50,8 @@
       "emoji": "🌃",
       "type": "word",
       "ex": "He went to sleep at midnight.",
-      "exZh": "他午夜十二點才去睡。"
+      "exZh": "他午夜十二點才去睡。",
+      "icon": "icons/w/daily-routine/midnight.svg"
     },
     {
       "en": "breakfast",
@@ -103,7 +105,8 @@
       "emoji": "🏫",
       "type": "word",
       "ex": "My first class starts at eight.",
-      "exZh": "我的第一堂課八點開始。"
+      "exZh": "我的第一堂課八點開始。",
+      "icon": "icons/w/daily-routine/class.svg"
     },
     {
       "en": "recess",
@@ -112,7 +115,8 @@
       "emoji": "🤸",
       "type": "word",
       "ex": "We play ball at recess.",
-      "exZh": "我們下課時間玩球。"
+      "exZh": "我們下課時間玩球。",
+      "icon": "icons/w/daily-routine/recess.svg"
     },
     {
       "en": "bus",
@@ -148,7 +152,8 @@
       "emoji": "🗓️",
       "type": "word",
       "ex": "My schedule is full this week.",
-      "exZh": "我這週的行程很滿。"
+      "exZh": "我這週的行程很滿。",
+      "icon": "icons/w/daily-routine/schedule.svg"
     },
     {
       "en": "routine",
@@ -157,7 +162,8 @@
       "emoji": "🔁",
       "type": "word",
       "ex": "Exercise is part of my daily routine.",
-      "exZh": "運動是我日常作息的一部分。"
+      "exZh": "運動是我日常作息的一部分。",
+      "icon": "icons/w/daily-routine/routine.svg"
     },
     {
       "en": "bedtime",
@@ -166,7 +172,8 @@
       "emoji": "🌛",
       "type": "word",
       "ex": "Nine o'clock is my bedtime.",
-      "exZh": "九點是我的就寢時間。"
+      "exZh": "九點是我的就寢時間。",
+      "icon": "icons/w/daily-routine/bedtime.svg"
     },
     {
       "en": "weekday",
@@ -175,7 +182,8 @@
       "emoji": "📅",
       "type": "word",
       "ex": "I get up early on weekdays.",
-      "exZh": "我平日很早起床。"
+      "exZh": "我平日很早起床。",
+      "icon": "icons/w/daily-routine/weekday.svg"
     },
     {
       "en": "weekend",
@@ -184,7 +192,8 @@
       "emoji": "🏖️",
       "type": "word",
       "ex": "We visit Grandma on weekends.",
-      "exZh": "我們週末會去看奶奶。"
+      "exZh": "我們週末會去看奶奶。",
+      "icon": "icons/w/daily-routine/weekend.svg"
     },
     {
       "en": "commute",
@@ -193,7 +202,8 @@
       "emoji": "🚇",
       "type": "word",
       "ex": "My commute takes forty minutes.",
-      "exZh": "我的通勤要花四十分鐘。"
+      "exZh": "我的通勤要花四十分鐘。",
+      "icon": "icons/w/daily-routine/commute.svg"
     },
     {
       "en": "exercise",
@@ -220,7 +230,8 @@
       "emoji": "💯",
       "type": "word",
       "ex": "She always goes to school by bike.",
-      "exZh": "她總是騎腳踏車上學。"
+      "exZh": "她總是騎腳踏車上學。",
+      "icon": "icons/w/daily-routine/always.svg"
     },
     {
       "en": "usually",
@@ -229,7 +240,8 @@
       "emoji": "👍",
       "type": "word",
       "ex": "I usually get up at six.",
-      "exZh": "我通常六點起床。"
+      "exZh": "我通常六點起床。",
+      "icon": "icons/w/daily-routine/usually.svg"
     },
     {
       "en": "often",
@@ -238,7 +250,8 @@
       "emoji": "🔂",
       "type": "word",
       "ex": "We often eat out on Fridays.",
-      "exZh": "我們星期五常外出用餐。"
+      "exZh": "我們星期五常外出用餐。",
+      "icon": "icons/w/daily-routine/often.svg"
     },
     {
       "en": "sometimes",
@@ -247,7 +260,8 @@
       "emoji": "🤷",
       "type": "word",
       "ex": "Sometimes I walk to school.",
-      "exZh": "有時候我走路上學。"
+      "exZh": "有時候我走路上學。",
+      "icon": "icons/w/daily-routine/sometimes.svg"
     },
     {
       "en": "never",
@@ -256,7 +270,8 @@
       "emoji": "🚫",
       "type": "word",
       "ex": "I never skip breakfast.",
-      "exZh": "我從不跳過早餐。"
+      "exZh": "我從不跳過早餐。",
+      "icon": "icons/w/daily-routine/never.svg"
     },
     {
       "en": "early",
@@ -274,7 +289,8 @@
       "emoji": "👀",
       "type": "phrase",
       "ex": "I wake up at six thirty.",
-      "exZh": "我六點半醒來。"
+      "exZh": "我六點半醒來。",
+      "icon": "icons/w/daily-routine/wake-up.svg"
     },
     {
       "en": "get up",
@@ -283,7 +299,8 @@
       "emoji": "🛌",
       "type": "phrase",
       "ex": "Get up! It's time for school.",
-      "exZh": "起床了！該上學了。"
+      "exZh": "起床了！該上學了。",
+      "icon": "icons/w/daily-routine/get-up.svg"
     },
     {
       "en": "brush teeth",
@@ -292,7 +309,8 @@
       "emoji": "🪥",
       "type": "phrase",
       "ex": "I brush my teeth twice a day.",
-      "exZh": "我一天刷兩次牙。"
+      "exZh": "我一天刷兩次牙。",
+      "icon": "icons/w/daily-routine/brush-teeth.svg"
     },
     {
       "en": "get dressed",
@@ -301,7 +319,8 @@
       "emoji": "👕",
       "type": "phrase",
       "ex": "He gets dressed in two minutes.",
-      "exZh": "他兩分鐘就穿好衣服。"
+      "exZh": "他兩分鐘就穿好衣服。",
+      "icon": "icons/w/daily-routine/get-dressed.svg"
     },
     {
       "en": "go to school",
@@ -310,7 +329,8 @@
       "emoji": "🏫",
       "type": "phrase",
       "ex": "I go to school with my brother.",
-      "exZh": "我和哥哥一起去上學。"
+      "exZh": "我和哥哥一起去上學。",
+      "icon": "icons/w/daily-routine/go-to-school.svg"
     },
     {
       "en": "take the bus",
@@ -319,7 +339,8 @@
       "emoji": "🚏",
       "type": "phrase",
       "ex": "She takes the bus to work.",
-      "exZh": "她搭公車上班。"
+      "exZh": "她搭公車上班。",
+      "icon": "icons/w/daily-routine/take-the-bus.svg"
     },
     {
       "en": "do homework",
@@ -328,7 +349,8 @@
       "emoji": "✏️",
       "type": "phrase",
       "ex": "I do homework after dinner.",
-      "exZh": "我晚餐後寫功課。"
+      "exZh": "我晚餐後寫功課。",
+      "icon": "icons/w/daily-routine/do-homework.svg"
     },
     {
       "en": "come home",
@@ -337,7 +359,8 @@
       "emoji": "🏡",
       "type": "phrase",
       "ex": "Dad comes home at seven.",
-      "exZh": "爸爸七點回到家。"
+      "exZh": "爸爸七點回到家。",
+      "icon": "icons/w/daily-routine/come-home.svg"
     },
     {
       "en": "read a book",

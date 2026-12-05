@@ -201,7 +201,8 @@
       "emoji": "🌉",
       "type": "word",
       "ex": "We walked across the bridge at sunset.",
-      "exZh": "我們在日落時走過那座橋。"
+      "exZh": "我們在日落時走過那座橋。",
+      "icon": "icons/w/town/bridge.svg"
     },
     {
       "en": "traffic light",

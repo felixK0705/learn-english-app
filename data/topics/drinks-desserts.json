@@ -10,7 +10,7 @@
       "en": "drink",
       "kk": "drɪŋk",
       "zh": "飲料；喝",
-      "emoji": "🫗",
+      "emoji": "🥤",
       "type": "word",
       "ex": "What kind of drink do you want?",
       "exZh": "你想喝哪一種飲料？"
@@ -67,7 +67,8 @@
       "emoji": "🏪",
       "type": "word",
       "ex": "There is a tea shop on almost every corner in Taiwan.",
-      "exZh": "在台灣幾乎每個街角都有手搖飲料店。"
+      "exZh": "在台灣幾乎每個街角都有手搖飲料店。",
+      "icon": "icons/w/drinks-desserts/tea-shop.svg"
     },
     {
       "en": "bubble tea",
@@ -85,7 +86,8 @@
       "emoji": "⚫",
       "type": "word",
       "ex": "Tapioca pearls are soft and chewy.",
-      "exZh": "珍珠軟軟又有嚼勁。"
+      "exZh": "珍珠軟軟又有嚼勁。",
+      "icon": "icons/w/drinks-desserts/tapioca-pearls.svg"
     },
     {
       "en": "red beans",
@@ -103,7 +105,8 @@
       "emoji": "🥤",
       "type": "word",
       "ex": "Soda has a lot of sugar.",
-      "exZh": "汽水含有很多糖。"
+      "exZh": "汽水含有很多糖。",
+      "icon": "icons/w/drinks-desserts/soda.svg"
     },
     {
       "en": "lemonade",
@@ -112,7 +115,8 @@
       "emoji": "🍋",
       "type": "word",
       "ex": "Cold lemonade tastes great in summer.",
-      "exZh": "冰檸檬水在夏天超好喝。"
+      "exZh": "冰檸檬水在夏天超好喝。",
+      "icon": "icons/w/drinks-desserts/lemonade.svg"
     },
     {
       "en": "coconut water",
@@ -121,7 +125,8 @@
       "emoji": "🥥",
       "type": "word",
       "ex": "Cold coconut water is perfect on a hot day.",
-      "exZh": "大熱天喝冰椰子水最棒了。"
+      "exZh": "大熱天喝冰椰子水最棒了。",
+      "icon": "icons/w/drinks-desserts/coconut-water.svg"
     },
     {
       "en": "beer",
@@ -166,7 +171,8 @@
       "emoji": "🍬",
       "type": "word",
       "ex": "Do you take sugar in your tea?",
-      "exZh": "你的茶要加糖嗎？"
+      "exZh": "你的茶要加糖嗎？",
+      "icon": "icons/w/drinks-desserts/sugar.svg"
     },
     {
       "en": "dessert",
@@ -175,7 +181,8 @@
       "emoji": "🍨",
       "type": "word",
       "ex": "What's for dessert tonight?",
-      "exZh": "今晚的甜點是什麼？"
+      "exZh": "今晚的甜點是什麼？",
+      "icon": "icons/w/drinks-desserts/dessert.svg"
     },
     {
       "en": "ice cream",
@@ -193,7 +200,8 @@
       "emoji": "🍧",
       "type": "word",
       "ex": "Mango shaved ice is famous in Taiwan.",
-      "exZh": "芒果冰在台灣很有名。"
+      "exZh": "芒果冰在台灣很有名。",
+      "icon": "icons/w/drinks-desserts/shaved-ice.svg"
     },
     {
       "en": "cake",
@@ -274,7 +282,8 @@
       "emoji": "🥛",
       "type": "word",
       "ex": "Milk tea with less sugar, please.",
-      "exZh": "請給我少糖奶茶。"
+      "exZh": "請給我少糖奶茶。",
+      "icon": "icons/w/drinks-desserts/milk-tea.svg"
     },
     {
       "en": "cup",
@@ -283,7 +292,8 @@
       "emoji": "🥤",
       "type": "word",
       "ex": "The cup is too hot to hold.",
-      "exZh": "這個杯子燙得拿不住。"
+      "exZh": "這個杯子燙得拿不住。",
+      "icon": "icons/w/drinks-desserts/cup.svg"
     },
     {
       "en": "candy",
@@ -301,7 +311,8 @@
       "emoji": "🍬",
       "type": "phrase",
       "ex": "I'd like less sugar, please.",
-      "exZh": "我想要少糖。"
+      "exZh": "我想要少糖。",
+      "icon": "icons/w/drinks-desserts/less-sugar.svg"
     },
     {
       "en": "no ice",
@@ -310,7 +321,8 @@
       "emoji": "🧊",
       "type": "phrase",
       "ex": "Bubble tea with no ice, please.",
-      "exZh": "珍珠奶茶，去冰，謝謝。"
+      "exZh": "珍珠奶茶，去冰，謝謝。",
+      "icon": "icons/w/drinks-desserts/no-ice.svg"
     },
     {
       "en": "a cup of coffee",
@@ -319,7 +331,8 @@
       "emoji": "☕",
       "type": "phrase",
       "ex": "Would you like a cup of coffee?",
-      "exZh": "你想喝一杯咖啡嗎？"
+      "exZh": "你想喝一杯咖啡嗎？",
+      "icon": "icons/w/drinks-desserts/a-cup-of-coffee.svg"
     },
     {
       "en": "have a sweet tooth",
@@ -328,7 +341,8 @@
       "emoji": "😋",
       "type": "phrase",
       "ex": "My sister has a sweet tooth.",
-      "exZh": "我妹妹很愛吃甜食。"
+      "exZh": "我妹妹很愛吃甜食。",
+      "icon": "icons/w/drinks-desserts/have-a-sweet-tooth.svg"
     },
     {
       "en": "take a sip",
@@ -337,7 +351,8 @@
       "emoji": "👄",
       "type": "phrase",
       "ex": "Take a sip and tell me what you think.",
-      "exZh": "喝一口告訴我你覺得如何。"
+      "exZh": "喝一口告訴我你覺得如何。",
+      "icon": "icons/w/drinks-desserts/take-a-sip.svg"
     },
     {
       "en": "extra pearls",
@@ -346,7 +361,8 @@
       "emoji": "⚫",
       "type": "phrase",
       "ex": "Can I get extra pearls in my tea?",
-      "exZh": "我的茶可以加珍珠嗎？"
+      "exZh": "我的茶可以加珍珠嗎？",
+      "icon": "icons/w/drinks-desserts/extra-pearls.svg"
     }
   ],
   "sentences": [
