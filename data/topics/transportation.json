@@ -139,7 +139,8 @@
       "emoji": "💵",
       "type": "word",
       "ex": "The bus fare is fifteen dollars.",
-      "exZh": "公車車資是十五元。"
+      "exZh": "公車車資是十五元。",
+      "icon": "icons/w/transportation/fare.svg"
     },
     {
       "en": "EasyCard",
@@ -148,7 +149,8 @@
       "emoji": "💳",
       "type": "word",
       "ex": "Tap your EasyCard on the reader.",
-      "exZh": "把悠遊卡靠在感應器上。"
+      "exZh": "把悠遊卡靠在感應器上。",
+      "icon": "icons/w/transportation/easycard.svg"
     },
     {
       "en": "passenger",
@@ -157,7 +159,8 @@
       "emoji": "🙋",
       "type": "word",
       "ex": "The bus was full of passengers.",
-      "exZh": "公車上擠滿了乘客。"
+      "exZh": "公車上擠滿了乘客。",
+      "icon": "icons/w/transportation/passenger.svg"
     },
     {
       "en": "driver",
@@ -166,7 +169,8 @@
       "emoji": "🚘",
       "type": "word",
       "ex": "The driver stopped at the corner.",
-      "exZh": "司機在轉角停了車。"
+      "exZh": "司機在轉角停了車。",
+      "icon": "icons/w/transportation/driver.svg"
     },
     {
       "en": "seat",
@@ -193,7 +197,8 @@
       "emoji": "⛑️",
       "type": "word",
       "ex": "You must wear a helmet on a scooter.",
-      "exZh": "騎機車一定要戴安全帽。"
+      "exZh": "騎機車一定要戴安全帽。",
+      "icon": "icons/w/transportation/helmet.svg"
     },
     {
       "en": "traffic jam",
@@ -202,7 +207,8 @@
       "emoji": "🚧",
       "type": "word",
       "ex": "We were stuck in a traffic jam.",
-      "exZh": "我們被困在車陣裡。"
+      "exZh": "我們被困在車陣裡。",
+      "icon": "icons/w/transportation/traffic-jam.svg"
     },
     {
       "en": "highway",
@@ -220,7 +226,8 @@
       "emoji": "📍",
       "type": "word",
       "ex": "Which route does this bus take?",
-      "exZh": "這班公車走哪條路線？"
+      "exZh": "這班公車走哪條路線？",
+      "icon": "icons/w/transportation/route.svg"
     },
     {
       "en": "schedule",
@@ -229,7 +236,8 @@
       "emoji": "🕒",
       "type": "word",
       "ex": "Check the train schedule online.",
-      "exZh": "上網查一下火車時刻表。"
+      "exZh": "上網查一下火車時刻表。",
+      "icon": "icons/w/transportation/schedule.svg"
     },
     {
       "en": "tire",
@@ -247,7 +255,8 @@
       "emoji": "⚙️",
       "type": "word",
       "ex": "The engine makes a strange noise.",
-      "exZh": "引擎發出奇怪的聲音。"
+      "exZh": "引擎發出奇怪的聲音。",
+      "icon": "icons/w/transportation/engine.svg"
     },
     {
       "en": "crowded",
@@ -256,7 +265,8 @@
       "emoji": "👥",
       "type": "word",
       "ex": "The MRT is crowded at rush hour.",
-      "exZh": "尖峰時刻的捷運很擁擠。"
+      "exZh": "尖峰時刻的捷運很擁擠。",
+      "icon": "icons/w/transportation/crowded.svg"
     },
     {
       "en": "get on",
@@ -265,7 +275,8 @@
       "emoji": "🔛",
       "type": "phrase",
       "ex": "Get on the bus at the front door.",
-      "exZh": "請從前門上公車。"
+      "exZh": "請從前門上公車。",
+      "icon": "icons/w/transportation/get-on.svg"
     },
     {
       "en": "get off",
@@ -274,7 +285,8 @@
       "emoji": "🔚",
       "type": "phrase",
       "ex": "I’ll get off at the next stop.",
-      "exZh": "我會在下一站下車。"
+      "exZh": "我會在下一站下車。",
+      "icon": "icons/w/transportation/get-off.svg"
     },
     {
       "en": "change trains",
@@ -283,7 +295,8 @@
       "emoji": "🔀",
       "type": "phrase",
       "ex": "You need to change trains at Taipei Main Station.",
-      "exZh": "你得在台北車站換車。"
+      "exZh": "你得在台北車站換車。",
+      "icon": "icons/w/transportation/change-trains.svg"
     },
     {
       "en": "miss the bus",
@@ -292,7 +305,8 @@
       "emoji": "😩",
       "type": "phrase",
       "ex": "I missed the bus this morning.",
-      "exZh": "我今天早上錯過了公車。"
+      "exZh": "我今天早上錯過了公車。",
+      "icon": "icons/w/transportation/miss-the-bus.svg"
     },
     {
       "en": "give someone a ride",
@@ -301,7 +315,8 @@
       "emoji": "🤝",
       "type": "phrase",
       "ex": "Can you give me a ride to the station?",
-      "exZh": "你可以載我去車站嗎？"
+      "exZh": "你可以載我去車站嗎？",
+      "icon": "icons/w/transportation/give-someone-a-ride.svg"
     },
     {
       "en": "pull over",
@@ -310,7 +325,8 @@
       "emoji": "🛑",
       "type": "phrase",
       "ex": "Please pull over here.",
-      "exZh": "請在這裡靠邊停車。"
+      "exZh": "請在這裡靠邊停車。",
+      "icon": "icons/w/transportation/pull-over.svg"
     },
     {
       "en": "rush hour",
@@ -319,7 +335,8 @@
       "emoji": "⏱️",
       "type": "phrase",
       "ex": "Avoid the MRT during rush hour.",
-      "exZh": "尖峰時間盡量別搭捷運。"
+      "exZh": "尖峰時間盡量別搭捷運。",
+      "icon": "icons/w/transportation/rush-hour.svg"
     },
     {
       "en": "catch a train",
@@ -328,7 +345,8 @@
       "emoji": "🏃",
       "type": "phrase",
       "ex": "We ran to catch the last train.",
-      "exZh": "我們跑著去趕最後一班火車。"
+      "exZh": "我們跑著去趕最後一班火車。",
+      "icon": "icons/w/transportation/catch-a-train.svg"
     }
   ],
   "sentences": [
