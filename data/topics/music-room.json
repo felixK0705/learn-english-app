@@ -58,7 +58,8 @@
       "emoji": "🪈",
       "type": "word",
       "ex": "We learn the recorder in third grade.",
-      "exZh": "我們三年級學習直笛。"
+      "exZh": "我們三年級學習直笛。",
+      "icon": "icons/w/music-room/recorder.svg"
     },
     {
       "en": "drum",
@@ -139,7 +140,8 @@
       "emoji": "🔔",
       "type": "word",
       "ex": "Each student rings one handbell.",
-      "exZh": "每位學生負責搖一個手搖鈴。"
+      "exZh": "每位學生負責搖一個手搖鈴。",
+      "icon": "icons/w/music-room/handbell.svg"
     },
     {
       "en": "music teacher",
@@ -148,7 +150,8 @@
       "emoji": "🧑‍🏫",
       "type": "word",
       "ex": "Our music teacher plays the piano for us.",
-      "exZh": "我們的音樂老師為我們彈鋼琴。"
+      "exZh": "我們的音樂老師為我們彈鋼琴。",
+      "icon": "icons/w/music-room/music-teacher.svg"
     },
     {
       "en": "banjo",
@@ -193,7 +196,8 @@
       "emoji": "🧑‍🎤",
       "type": "word",
       "ex": "Our school band is practicing.",
-      "exZh": "我們學校的樂隊正在練習。"
+      "exZh": "我們學校的樂隊正在練習。",
+      "icon": "icons/w/music-room/band.svg"
     },
     {
       "en": "concert",
@@ -202,7 +206,8 @@
       "emoji": "🎟️",
       "type": "word",
       "ex": "We went to a concert last night.",
-      "exZh": "我們昨晚去聽了音樂會。"
+      "exZh": "我們昨晚去聽了音樂會。",
+      "icon": "icons/w/music-room/concert.svg"
     },
     {
       "en": "stage",
@@ -211,7 +216,8 @@
       "emoji": "🎭",
       "type": "word",
       "ex": "The band walked onto the stage.",
-      "exZh": "樂團走上舞台。"
+      "exZh": "樂團走上舞台。",
+      "icon": "icons/w/music-room/stage.svg"
     },
     {
       "en": "note",
@@ -229,7 +235,8 @@
       "emoji": "📜",
       "type": "word",
       "ex": "Put the sheet music on the stand.",
-      "exZh": "把樂譜放在譜架上。"
+      "exZh": "把樂譜放在譜架上。",
+      "icon": "icons/w/music-room/sheet-music.svg"
     },
     {
       "en": "speaker",
@@ -247,7 +254,8 @@
       "emoji": "🪙",
       "type": "word",
       "ex": "The cymbals made a loud crash.",
-      "exZh": "銅鈸發出巨大的鏗鏘聲。"
+      "exZh": "銅鈸發出巨大的鏗鏘聲。",
+      "icon": "icons/w/music-room/cymbals.svg"
     },
     {
       "en": "tambourine",
@@ -256,7 +264,8 @@
       "emoji": "🪘",
       "type": "word",
       "ex": "Shake the tambourine to the beat.",
-      "exZh": "跟著節拍搖鈴鼓。"
+      "exZh": "跟著節拍搖鈴鼓。",
+      "icon": "icons/w/music-room/tambourine.svg"
     },
     {
       "en": "castanets",
@@ -265,7 +274,8 @@
       "emoji": "🌰",
       "type": "word",
       "ex": "Castanets are popular in Spanish dance.",
-      "exZh": "響板在西班牙舞蹈中很常見。"
+      "exZh": "響板在西班牙舞蹈中很常見。",
+      "icon": "icons/w/music-room/castanets.svg"
     },
     {
       "en": "harmonica",
@@ -274,7 +284,8 @@
       "emoji": "🎵",
       "type": "word",
       "ex": "My grandpa can play the harmonica.",
-      "exZh": "我爺爺會吹口琴。"
+      "exZh": "我爺爺會吹口琴。",
+      "icon": "icons/w/music-room/harmonica.svg"
     },
     {
       "en": "xylophone",
@@ -283,7 +294,8 @@
       "emoji": "🎹",
       "type": "word",
       "ex": "Hit the xylophone with two mallets.",
-      "exZh": "用兩支琴槌敲木琴。"
+      "exZh": "用兩支琴槌敲木琴。",
+      "icon": "icons/w/music-room/xylophone.svg"
     },
     {
       "en": "flute",
@@ -292,7 +304,8 @@
       "emoji": "🪈",
       "type": "word",
       "ex": "The flute has a soft, sweet sound.",
-      "exZh": "長笛的聲音柔和甜美。"
+      "exZh": "長笛的聲音柔和甜美。",
+      "icon": "icons/w/music-room/flute.svg"
     },
     {
       "en": "trombone",
@@ -301,7 +314,8 @@
       "emoji": "📯",
       "type": "word",
       "ex": "The trombone has a long slide.",
-      "exZh": "長號有一根長長的滑管。"
+      "exZh": "長號有一根長長的滑管。",
+      "icon": "icons/w/music-room/trombone.svg"
     },
     {
       "en": "clarinet",
@@ -310,7 +324,8 @@
       "emoji": "🎷",
       "type": "word",
       "ex": "She plays the clarinet in the school band.",
-      "exZh": "她在學校樂隊吹單簧管。"
+      "exZh": "她在學校樂隊吹單簧管。",
+      "icon": "icons/w/music-room/clarinet.svg"
     },
     {
       "en": "conductor",
@@ -319,7 +334,8 @@
       "emoji": "🪄",
       "type": "word",
       "ex": "The conductor raised his hands.",
-      "exZh": "指揮舉起了雙手。"
+      "exZh": "指揮舉起了雙手。",
+      "icon": "icons/w/music-room/conductor.svg"
     },
     {
       "en": "choir",
@@ -328,7 +344,8 @@
       "emoji": "🧑‍🤝‍🧑",
       "type": "word",
       "ex": "She sings in the school choir.",
-      "exZh": "她在學校合唱團唱歌。"
+      "exZh": "她在學校合唱團唱歌。",
+      "icon": "icons/w/music-room/choir.svg"
     },
     {
       "en": "orchestra",
@@ -337,7 +354,8 @@
       "emoji": "🎻",
       "type": "word",
       "ex": "The orchestra has about sixty players.",
-      "exZh": "管弦樂團大約有六十位演奏者。"
+      "exZh": "管弦樂團大約有六十位演奏者。",
+      "icon": "icons/w/music-room/orchestra.svg"
     },
     {
       "en": "play by ear",
@@ -346,7 +364,8 @@
       "emoji": "👂",
       "type": "phrase",
       "ex": "He can play any song by ear.",
-      "exZh": "他能憑聽覺彈奏任何歌曲。"
+      "exZh": "他能憑聽覺彈奏任何歌曲。",
+      "icon": "icons/w/music-room/play-by-ear.svg"
     },
     {
       "en": "read music",
@@ -355,7 +374,8 @@
       "emoji": "👓",
       "type": "phrase",
       "ex": "Can you read music?",
-      "exZh": "你會看樂譜嗎？"
+      "exZh": "你會看樂譜嗎？",
+      "icon": "icons/w/music-room/read-music.svg"
     },
     {
       "en": "keep the beat",
@@ -364,7 +384,8 @@
       "emoji": "⏱️",
       "type": "phrase",
       "ex": "Try to keep the beat with your foot.",
-      "exZh": "試著用腳打拍子。"
+      "exZh": "試著用腳打拍子。",
+      "icon": "icons/w/music-room/keep-the-beat.svg"
     },
     {
       "en": "sing along",
@@ -373,7 +394,8 @@
       "emoji": "🗣️",
       "type": "phrase",
       "ex": "Let's sing along with the video.",
-      "exZh": "我們跟著影片一起唱吧。"
+      "exZh": "我們跟著影片一起唱吧。",
+      "icon": "icons/w/music-room/sing-along.svg"
     },
     {
       "en": "tune an instrument",
@@ -382,7 +404,8 @@
       "emoji": "🔧",
       "type": "phrase",
       "ex": "Please tune your instrument before class.",
-      "exZh": "上課前請先把你的樂器調好音。"
+      "exZh": "上課前請先把你的樂器調好音。",
+      "icon": "icons/w/music-room/tune-an-instrument.svg"
     },
     {
       "en": "take a bow",
@@ -400,7 +423,8 @@
       "emoji": "📈",
       "type": "phrase",
       "ex": "She can hit the high notes easily.",
-      "exZh": "她能輕鬆唱出高音。"
+      "exZh": "她能輕鬆唱出高音。",
+      "icon": "icons/w/music-room/hit-the-high-notes.svg"
     }
   ],
   "sentences": [

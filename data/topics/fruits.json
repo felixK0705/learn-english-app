@@ -58,7 +58,8 @@
       "emoji": "🍉",
       "type": "word",
       "ex": "We shared a watermelon on a hot day.",
-      "exZh": "大熱天我們分著吃一顆西瓜。"
+      "exZh": "大熱天我們分著吃一顆西瓜。",
+      "icon": "icons/w/fruits/watermelon.svg"
     },
     {
       "en": "pineapple",
@@ -67,7 +68,8 @@
       "emoji": "🍍",
       "type": "word",
       "ex": "Pineapple cake is a famous Taiwanese gift.",
-      "exZh": "鳳梨酥是台灣有名的伴手禮。"
+      "exZh": "鳳梨酥是台灣有名的伴手禮。",
+      "icon": "icons/w/fruits/pineapple.svg"
     },
     {
       "en": "mango",
@@ -130,7 +132,8 @@
       "emoji": "🍏",
       "type": "word",
       "ex": "Taiwanese guava is crunchy and sweet.",
-      "exZh": "台灣的芭樂又脆又甜。"
+      "exZh": "台灣的芭樂又脆又甜。",
+      "icon": "icons/w/fruits/guava.svg"
     },
     {
       "en": "cherry tomato",
@@ -139,7 +142,8 @@
       "emoji": "🍅",
       "type": "word",
       "ex": "In Taiwan, cherry tomatoes are often eaten as a fruit.",
-      "exZh": "在台灣，小番茄常被當成水果吃。"
+      "exZh": "在台灣，小番茄常被當成水果吃。",
+      "icon": "icons/w/fruits/cherry-tomato.svg"
     },
     {
       "en": "olive",
@@ -157,7 +161,8 @@
       "emoji": "🐉",
       "type": "word",
       "ex": "Dragon fruit has tiny black seeds.",
-      "exZh": "火龍果有小小的黑籽。"
+      "exZh": "火龍果有小小的黑籽。",
+      "icon": "icons/w/fruits/dragon-fruit.svg"
     },
     {
       "en": "coconut",
@@ -211,7 +216,8 @@
       "emoji": "🧺",
       "type": "word",
       "ex": "We gave Grandma a fruit basket.",
-      "exZh": "我們送奶奶一個水果籃。"
+      "exZh": "我們送奶奶一個水果籃。",
+      "icon": "icons/w/fruits/fruit-basket.svg"
     },
     {
       "en": "seed",
@@ -220,7 +226,8 @@
       "emoji": "🌱",
       "type": "word",
       "ex": "Spit out the seeds. Don't swallow them.",
-      "exZh": "把籽吐出來，不要吞下去。"
+      "exZh": "把籽吐出來，不要吞下去。",
+      "icon": "icons/w/fruits/seed.svg"
     },
     {
       "en": "juicy",
@@ -229,7 +236,8 @@
       "emoji": "💦",
       "type": "word",
       "ex": "What a juicy orange!",
-      "exZh": "好多汁的柳橙啊！"
+      "exZh": "好多汁的柳橙啊！",
+      "icon": "icons/w/fruits/juicy.svg"
     },
     {
       "en": "peel",
@@ -238,7 +246,8 @@
       "emoji": "🔪",
       "type": "word",
       "ex": "Please peel the apple for me.",
-      "exZh": "請幫我削蘋果皮。"
+      "exZh": "請幫我削蘋果皮。",
+      "icon": "icons/w/fruits/peel.svg"
     },
     {
       "en": "lychee",
@@ -247,7 +256,8 @@
       "emoji": "🔴",
       "type": "word",
       "ex": "Lychee season starts in early summer.",
-      "exZh": "荔枝季從初夏開始。"
+      "exZh": "荔枝季從初夏開始。",
+      "icon": "icons/w/fruits/lychee.svg"
     },
     {
       "en": "wax apple",
@@ -256,7 +266,8 @@
       "emoji": "🔔",
       "type": "word",
       "ex": "A wax apple is light and watery.",
-      "exZh": "蓮霧口感清爽多汁。"
+      "exZh": "蓮霧口感清爽多汁。",
+      "icon": "icons/w/fruits/wax-apple.svg"
     },
     {
       "en": "persimmon",
@@ -265,7 +276,8 @@
       "emoji": "🟠",
       "type": "word",
       "ex": "Persimmons turn orange in autumn.",
-      "exZh": "柿子在秋天會變成橘紅色。"
+      "exZh": "柿子在秋天會變成橘紅色。",
+      "icon": "icons/w/fruits/persimmon.svg"
     },
     {
       "en": "pomelo",
@@ -274,7 +286,8 @@
       "emoji": "🟢",
       "type": "word",
       "ex": "We eat pomelo during the Moon Festival.",
-      "exZh": "我們中秋節吃柚子。"
+      "exZh": "我們中秋節吃柚子。",
+      "icon": "icons/w/fruits/pomelo.svg"
     },
     {
       "en": "fruit salad",
@@ -283,7 +296,8 @@
       "emoji": "🥗",
       "type": "phrase",
       "ex": "We made a big fruit salad for the party.",
-      "exZh": "我們為派對做了一大盤水果沙拉。"
+      "exZh": "我們為派對做了一大盤水果沙拉。",
+      "icon": "icons/w/fruits/fruit-salad.svg"
     },
     {
       "en": "a bunch of grapes",
@@ -301,7 +315,8 @@
       "emoji": "📅",
       "type": "phrase",
       "ex": "Mangoes are in season in summer.",
-      "exZh": "芒果在夏天是當季水果。"
+      "exZh": "芒果在夏天是當季水果。",
+      "icon": "icons/w/fruits/in-season.svg"
     },
     {
       "en": "squeeze a lemon",
@@ -310,7 +325,8 @@
       "emoji": "🍋",
       "type": "phrase",
       "ex": "Squeeze a lemon into the water.",
-      "exZh": "把檸檬擠進水裡。"
+      "exZh": "把檸檬擠進水裡。",
+      "icon": "icons/w/fruits/squeeze-a-lemon.svg"
     },
     {
       "en": "a slice of watermelon",
@@ -328,7 +344,8 @@
       "emoji": "🤢",
       "type": "phrase",
       "ex": "The strawberries will go bad soon.",
-      "exZh": "這些草莓快要壞掉了。"
+      "exZh": "這些草莓快要壞掉了。",
+      "icon": "icons/w/fruits/go-bad.svg"
     }
   ],
   "sentences": [

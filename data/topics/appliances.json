@@ -13,7 +13,8 @@
       "emoji": "📺",
       "type": "word",
       "ex": "The TV is too loud.",
-      "exZh": "電視太大聲了。"
+      "exZh": "電視太大聲了。",
+      "icon": "icons/w/appliances/tv.svg"
     },
     {
       "en": "washing machine",
@@ -22,7 +23,8 @@
       "emoji": "🫧",
       "type": "word",
       "ex": "The washing machine is making a noise.",
-      "exZh": "洗衣機正在發出噪音。"
+      "exZh": "洗衣機正在發出噪音。",
+      "icon": "icons/w/appliances/washing-machine.svg"
     },
     {
       "en": "dryer",
@@ -31,7 +33,8 @@
       "emoji": "🌬️",
       "type": "word",
       "ex": "Put the wet towels in the dryer.",
-      "exZh": "把濕毛巾放進烘乾機。"
+      "exZh": "把濕毛巾放進烘乾機。",
+      "icon": "icons/w/appliances/dryer.svg"
     },
     {
       "en": "microwave",
@@ -40,7 +43,8 @@
       "emoji": "📟",
       "type": "word",
       "ex": "Heat the soup in the microwave.",
-      "exZh": "把湯放進微波爐加熱。"
+      "exZh": "把湯放進微波爐加熱。",
+      "icon": "icons/w/appliances/microwave.svg"
     },
     {
       "en": "toaster",
@@ -49,7 +53,8 @@
       "emoji": "🍞",
       "type": "word",
       "ex": "The toaster is on the counter.",
-      "exZh": "烤麵包機在流理台上。"
+      "exZh": "烤麵包機在流理台上。",
+      "icon": "icons/w/appliances/toaster.svg"
     },
     {
       "en": "blender",
@@ -58,7 +63,8 @@
       "emoji": "🥤",
       "type": "word",
       "ex": "I made a smoothie with the blender.",
-      "exZh": "我用果汁機做了一杯冰沙。"
+      "exZh": "我用果汁機做了一杯冰沙。",
+      "icon": "icons/w/appliances/blender.svg"
     },
     {
       "en": "rice cooker",
@@ -67,7 +73,8 @@
       "emoji": "🍚",
       "type": "word",
       "ex": "The rice cooker keeps the rice warm.",
-      "exZh": "電子鍋會讓飯保持溫熱。"
+      "exZh": "電子鍋會讓飯保持溫熱。",
+      "icon": "icons/w/appliances/rice-cooker.svg"
     },
     {
       "en": "air conditioner",
@@ -76,7 +83,8 @@
       "emoji": "❄️",
       "type": "word",
       "ex": "Please turn on the air conditioner.",
-      "exZh": "請開冷氣。"
+      "exZh": "請開冷氣。",
+      "icon": "icons/w/appliances/air-conditioner.svg"
     },
     {
       "en": "fan",
@@ -85,7 +93,8 @@
       "emoji": "🪭",
       "type": "word",
       "ex": "A fan is enough on a mild day.",
-      "exZh": "天氣不太熱時有電風扇就夠了。"
+      "exZh": "天氣不太熱時有電風扇就夠了。",
+      "icon": "icons/w/appliances/fan.svg"
     },
     {
       "en": "heater",
@@ -94,7 +103,8 @@
       "emoji": "♨️",
       "type": "word",
       "ex": "The heater warms up the room fast.",
-      "exZh": "暖氣機讓房間很快就暖起來。"
+      "exZh": "暖氣機讓房間很快就暖起來。",
+      "icon": "icons/w/appliances/heater.svg"
     },
     {
       "en": "hair dryer",
@@ -103,7 +113,8 @@
       "emoji": "💨",
       "type": "word",
       "ex": "She dries her hair with a hair dryer.",
-      "exZh": "她用吹風機吹頭髮。"
+      "exZh": "她用吹風機吹頭髮。",
+      "icon": "icons/w/appliances/hair-dryer.svg"
     },
     {
       "en": "vacuum cleaner",
@@ -112,7 +123,8 @@
       "emoji": "🧹",
       "type": "word",
       "ex": "The vacuum cleaner is very loud.",
-      "exZh": "吸塵器的聲音很大。"
+      "exZh": "吸塵器的聲音很大。",
+      "icon": "icons/w/appliances/vacuum-cleaner.svg"
     },
     {
       "en": "dishwasher",
@@ -121,7 +133,8 @@
       "emoji": "🍽️",
       "type": "word",
       "ex": "Load the dishes into the dishwasher.",
-      "exZh": "把碗盤放進洗碗機。"
+      "exZh": "把碗盤放進洗碗機。",
+      "icon": "icons/w/appliances/dishwasher.svg"
     },
     {
       "en": "water heater",
@@ -130,7 +143,8 @@
       "emoji": "🚿",
       "type": "word",
       "ex": "The water heater is broken.",
-      "exZh": "熱水器壞了。"
+      "exZh": "熱水器壞了。",
+      "icon": "icons/w/appliances/water-heater.svg"
     },
     {
       "en": "freezer",
@@ -139,7 +153,8 @@
       "emoji": "🥶",
       "type": "word",
       "ex": "The ice cream is in the freezer.",
-      "exZh": "冰淇淋在冷凍庫裡。"
+      "exZh": "冰淇淋在冷凍庫裡。",
+      "icon": "icons/w/appliances/freezer.svg"
     },
     {
       "en": "coffee maker",
@@ -148,7 +163,8 @@
       "emoji": "☕",
       "type": "word",
       "ex": "Dad starts the coffee maker at seven.",
-      "exZh": "爸爸七點啟動咖啡機。"
+      "exZh": "爸爸七點啟動咖啡機。",
+      "icon": "icons/w/appliances/coffee-maker.svg"
     },
     {
       "en": "computer",
@@ -166,7 +182,8 @@
       "emoji": "💻",
       "type": "word",
       "ex": "She works on a laptop.",
-      "exZh": "她用筆記型電腦工作。"
+      "exZh": "她用筆記型電腦工作。",
+      "icon": "icons/w/appliances/laptop.svg"
     },
     {
       "en": "printer",
@@ -184,7 +201,8 @@
       "emoji": "🔊",
       "type": "word",
       "ex": "The speaker sounds really good.",
-      "exZh": "這個喇叭的音質真好。"
+      "exZh": "這個喇叭的音質真好。",
+      "icon": "icons/w/appliances/speaker.svg"
     },
     {
       "en": "camera",
@@ -202,13 +220,14 @@
       "emoji": "🔋",
       "type": "word",
       "ex": "Can I borrow your phone charger?",
-      "exZh": "我可以借你的手機充電器嗎？"
+      "exZh": "我可以借你的手機充電器嗎？",
+      "icon": "icons/w/appliances/charger.svg"
     },
     {
       "en": "battery",
       "kk": "ˋbætərɪ",
       "zh": "電池",
-      "emoji": "🪫",
+      "emoji": "🔋",
       "type": "word",
       "ex": "The battery is almost dead.",
       "exZh": "電池快沒電了。"
@@ -229,7 +248,8 @@
       "emoji": "🪢",
       "type": "word",
       "ex": "Don't step on the cord.",
-      "exZh": "不要踩到電線。"
+      "exZh": "不要踩到電線。",
+      "icon": "icons/w/appliances/cord.svg"
     },
     {
       "en": "light bulb",
@@ -256,7 +276,8 @@
       "emoji": "🌫️",
       "type": "word",
       "ex": "The air purifier is running all day.",
-      "exZh": "空氣清淨機整天都開著。"
+      "exZh": "空氣清淨機整天都開著。",
+      "icon": "icons/w/appliances/air-purifier.svg"
     },
     {
       "en": "radio",
@@ -283,7 +304,8 @@
       "emoji": "🟢",
       "type": "phrase",
       "ex": "Turn on the TV, please.",
-      "exZh": "請打開電視。"
+      "exZh": "請打開電視。",
+      "icon": "icons/w/appliances/turn-on.svg"
     },
     {
       "en": "turn off",
@@ -292,7 +314,8 @@
       "emoji": "🔴",
       "type": "phrase",
       "ex": "Turn off the fan before you leave.",
-      "exZh": "離開前請關掉電風扇。"
+      "exZh": "離開前請關掉電風扇。",
+      "icon": "icons/w/appliances/turn-off.svg"
     },
     {
       "en": "plug in",
@@ -301,7 +324,8 @@
       "emoji": "🔌",
       "type": "phrase",
       "ex": "Plug in the charger over there.",
-      "exZh": "把充電器插在那邊。"
+      "exZh": "把充電器插在那邊。",
+      "icon": "icons/w/appliances/plug-in.svg"
     },
     {
       "en": "unplug",
@@ -310,7 +334,8 @@
       "emoji": "🪫",
       "type": "phrase",
       "ex": "Unplug the iron after you use it.",
-      "exZh": "用完熨斗要拔掉插頭。"
+      "exZh": "用完熨斗要拔掉插頭。",
+      "icon": "icons/w/appliances/unplug.svg"
     },
     {
       "en": "set the timer",
@@ -319,7 +344,8 @@
       "emoji": "⏲️",
       "type": "phrase",
       "ex": "Set the timer for ten minutes.",
-      "exZh": "把計時器設定十分鐘。"
+      "exZh": "把計時器設定十分鐘。",
+      "icon": "icons/w/appliances/set-the-timer.svg"
     },
     {
       "en": "run out of battery",
@@ -337,7 +363,8 @@
       "emoji": "🔉",
       "type": "phrase",
       "ex": "Can you turn up the volume?",
-      "exZh": "你可以把音量調大嗎？"
+      "exZh": "你可以把音量調大嗎？",
+      "icon": "icons/w/appliances/turn-up-the-volume.svg"
     }
   ],
   "sentences": [

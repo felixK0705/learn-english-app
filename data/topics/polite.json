@@ -22,7 +22,8 @@
       "emoji": "💐",
       "type": "phrase",
       "ex": "Thank you for your help.",
-      "exZh": "謝謝你的幫忙。"
+      "exZh": "謝謝你的幫忙。",
+      "icon": "icons/w/polite/thank-you.svg"
     },
     {
       "en": "thanks",
@@ -31,7 +32,8 @@
       "emoji": "👍",
       "type": "word",
       "ex": "Thanks for the ride.",
-      "exZh": "謝謝你載我。"
+      "exZh": "謝謝你載我。",
+      "icon": "icons/w/polite/thanks.svg"
     },
     {
       "en": "you're welcome",
@@ -40,7 +42,8 @@
       "emoji": "😊",
       "type": "phrase",
       "ex": "You're welcome. Anytime.",
-      "exZh": "不客氣，隨時都可以。"
+      "exZh": "不客氣，隨時都可以。",
+      "icon": "icons/w/polite/you-re-welcome.svg"
     },
     {
       "en": "sorry",
@@ -67,7 +70,8 @@
       "emoji": "👂",
       "type": "word",
       "ex": "Pardon? I didn't hear you.",
-      "exZh": "請再說一次？我沒聽到。"
+      "exZh": "請再說一次？我沒聽到。",
+      "icon": "icons/w/polite/pardon.svg"
     },
     {
       "en": "no problem",
@@ -127,7 +131,7 @@
       "en": "kindly",
       "kk": "ˋkaɪndlɪ",
       "zh": "親切地；請",
-      "emoji": "🌼",
+      "emoji": "💁",
       "type": "word",
       "ex": "Kindly wait here.",
       "exZh": "請在這裡稍候。"
@@ -139,7 +143,8 @@
       "emoji": "🤔",
       "type": "word",
       "ex": "Do you mind if I open the window?",
-      "exZh": "你介意我開窗嗎？"
+      "exZh": "你介意我開窗嗎？",
+      "icon": "icons/w/polite/mind.svg"
     },
     {
       "en": "apologize",
@@ -157,7 +162,8 @@
       "emoji": "🕊️",
       "type": "word",
       "ex": "Please forgive me.",
-      "exZh": "請原諒我。"
+      "exZh": "請原諒我。",
+      "icon": "icons/w/polite/forgive.svg"
     },
     {
       "en": "mistake",
@@ -175,7 +181,8 @@
       "emoji": "🤝",
       "type": "word",
       "ex": "Can you do me a favor?",
-      "exZh": "你可以幫我一個忙嗎？"
+      "exZh": "你可以幫我一個忙嗎？",
+      "icon": "icons/w/polite/favor.svg"
     },
     {
       "en": "appreciate",
@@ -184,7 +191,8 @@
       "emoji": "💖",
       "type": "word",
       "ex": "I appreciate your kindness.",
-      "exZh": "我感激你的好意。"
+      "exZh": "我感激你的好意。",
+      "icon": "icons/w/polite/appreciate.svg"
     },
     {
       "en": "congratulations",
@@ -229,7 +237,8 @@
       "emoji": "🫶",
       "type": "phrase",
       "ex": "Take care and stay warm.",
-      "exZh": "保重，要注意保暖。"
+      "exZh": "保重，要注意保暖。",
+      "icon": "icons/w/polite/take-care.svg"
     },
     {
       "en": "after you",
@@ -238,7 +247,8 @@
       "emoji": "🚪",
       "type": "phrase",
       "ex": "After you, please.",
-      "exZh": "您先請。"
+      "exZh": "您先請。",
+      "icon": "icons/w/polite/after-you.svg"
     },
     {
       "en": "go ahead",
@@ -247,7 +257,8 @@
       "emoji": "➡️",
       "type": "phrase",
       "ex": "Go ahead. I'm not in a hurry.",
-      "exZh": "請便，我不急。"
+      "exZh": "請便，我不急。",
+      "icon": "icons/w/polite/go-ahead.svg"
     },
     {
       "en": "make yourself at home",
@@ -256,7 +267,8 @@
       "emoji": "🛋️",
       "type": "phrase",
       "ex": "Come in and make yourself at home.",
-      "exZh": "請進，把這裡當自己家。"
+      "exZh": "請進，把這裡當自己家。",
+      "icon": "icons/w/polite/make-yourself-at-home.svg"
     },
     {
       "en": "not at all",
@@ -283,7 +295,8 @@
       "emoji": "😌",
       "type": "phrase",
       "ex": "That's all right. It happens.",
-      "exZh": "沒關係，難免會發生。"
+      "exZh": "沒關係，難免會發生。",
+      "icon": "icons/w/polite/that-s-all-right.svg"
     },
     {
       "en": "it's my pleasure",
@@ -292,7 +305,8 @@
       "emoji": "🌹",
       "type": "phrase",
       "ex": "It's my pleasure to help.",
-      "exZh": "能幫上忙是我的榮幸。"
+      "exZh": "能幫上忙是我的榮幸。",
+      "icon": "icons/w/polite/it-s-my-pleasure.svg"
     },
     {
       "en": "many thanks",
@@ -301,7 +315,8 @@
       "emoji": "🙌",
       "type": "phrase",
       "ex": "Many thanks for the gift.",
-      "exZh": "多謝你的禮物。"
+      "exZh": "多謝你的禮物。",
+      "icon": "icons/w/polite/many-thanks.svg"
     },
     {
       "en": "well done",
@@ -319,7 +334,8 @@
       "emoji": "🆗",
       "type": "phrase",
       "ex": "Dinner at six? Sounds good.",
-      "exZh": "六點吃晚餐？聽起來不錯。"
+      "exZh": "六點吃晚餐？聽起來不錯。",
+      "icon": "icons/w/polite/sounds-good.svg"
     }
   ],
   "sentences": [

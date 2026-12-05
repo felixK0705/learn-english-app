@@ -13,7 +13,8 @@
       "emoji": "🖥️",
       "type": "word",
       "ex": "I use the computer to do homework.",
-      "exZh": "我用電腦寫作業。"
+      "exZh": "我用電腦寫作業。",
+      "icon": "icons/w/computer/computer.svg"
     },
     {
       "en": "laptop",
@@ -76,7 +77,8 @@
       "emoji": "📹",
       "type": "word",
       "ex": "Turn on your webcam for the meeting.",
-      "exZh": "開會請打開你的網路攝影機。"
+      "exZh": "開會請打開你的網路攝影機。",
+      "icon": "icons/w/computer/webcam.svg"
     },
     {
       "en": "chat",
@@ -85,7 +87,8 @@
       "emoji": "💬",
       "type": "word",
       "ex": "I chat with my cousin online every night.",
-      "exZh": "我每天晚上都和表哥在網路上聊天。"
+      "exZh": "我每天晚上都和表哥在網路上聊天。",
+      "icon": "icons/w/computer/chat.svg"
     },
     {
       "en": "charger",
@@ -94,7 +97,8 @@
       "emoji": "🔌",
       "type": "word",
       "ex": "Where is my phone charger?",
-      "exZh": "我的手機充電器在哪裡？"
+      "exZh": "我的手機充電器在哪裡？",
+      "icon": "icons/w/computer/charger.svg"
     },
     {
       "en": "battery",
@@ -112,7 +116,8 @@
       "emoji": "💾",
       "type": "word",
       "ex": "I saved the file on a USB drive.",
-      "exZh": "我把檔案存在隨身碟裡。"
+      "exZh": "我把檔案存在隨身碟裡。",
+      "icon": "icons/w/computer/usb-drive.svg"
     },
     {
       "en": "file",
@@ -139,7 +144,8 @@
       "emoji": "🔣",
       "type": "word",
       "ex": "Click the icon to start the program.",
-      "exZh": "點一下圖示來啟動程式。"
+      "exZh": "點一下圖示來啟動程式。",
+      "icon": "icons/w/computer/icon.svg"
     },
     {
       "en": "screen",
@@ -157,7 +163,8 @@
       "emoji": "🔘",
       "type": "word",
       "ex": "Press the red button to stop.",
-      "exZh": "按紅色按鈕來停止。"
+      "exZh": "按紅色按鈕來停止。",
+      "icon": "icons/w/computer/button.svg"
     },
     {
       "en": "app",
@@ -166,7 +173,8 @@
       "emoji": "📲",
       "type": "word",
       "ex": "I downloaded a new app.",
-      "exZh": "我下載了一個新的應用程式。"
+      "exZh": "我下載了一個新的應用程式。",
+      "icon": "icons/w/computer/app.svg"
     },
     {
       "en": "software",
@@ -175,7 +183,8 @@
       "emoji": "🧰",
       "type": "word",
       "ex": "This software is free to use.",
-      "exZh": "這個軟體可以免費使用。"
+      "exZh": "這個軟體可以免費使用。",
+      "icon": "icons/w/computer/software.svg"
     },
     {
       "en": "browser",
@@ -184,7 +193,8 @@
       "emoji": "🌐",
       "type": "word",
       "ex": "Open your browser and search.",
-      "exZh": "打開瀏覽器去搜尋。"
+      "exZh": "打開瀏覽器去搜尋。",
+      "icon": "icons/w/computer/browser.svg"
     },
     {
       "en": "website",
@@ -193,7 +203,8 @@
       "emoji": "🕸",
       "type": "word",
       "ex": "This website has many English games.",
-      "exZh": "這個網站有很多英文遊戲。"
+      "exZh": "這個網站有很多英文遊戲。",
+      "icon": "icons/w/computer/website.svg"
     },
     {
       "en": "link",
@@ -211,7 +222,8 @@
       "emoji": "📡",
       "type": "word",
       "ex": "The internet is slow today.",
-      "exZh": "今天網路很慢。"
+      "exZh": "今天網路很慢。",
+      "icon": "icons/w/computer/internet.svg"
     },
     {
       "en": "Wi-Fi",
@@ -220,7 +232,8 @@
       "emoji": "📶",
       "type": "word",
       "ex": "Is there Wi-Fi in this cafe?",
-      "exZh": "這家咖啡廳有無線網路嗎？"
+      "exZh": "這家咖啡廳有無線網路嗎？",
+      "icon": "icons/w/computer/wi-fi.svg"
     },
     {
       "en": "email",
@@ -238,7 +251,8 @@
       "emoji": "🔑",
       "type": "word",
       "ex": "Don't tell anyone your password.",
-      "exZh": "不要告訴任何人你的密碼。"
+      "exZh": "不要告訴任何人你的密碼。",
+      "icon": "icons/w/computer/password.svg"
     },
     {
       "en": "username",
@@ -247,7 +261,8 @@
       "emoji": "🪪",
       "type": "word",
       "ex": "Please type your username here.",
-      "exZh": "請在這裡輸入你的使用者名稱。"
+      "exZh": "請在這裡輸入你的使用者名稱。",
+      "icon": "icons/w/computer/username.svg"
     },
     {
       "en": "tablet",
@@ -256,7 +271,8 @@
       "emoji": "📱",
       "type": "word",
       "ex": "She reads books on a tablet.",
-      "exZh": "她用平板電腦看書。"
+      "exZh": "她用平板電腦看書。",
+      "icon": "icons/w/computer/tablet.svg"
     },
     {
       "en": "monitor",
@@ -274,7 +290,8 @@
       "emoji": "🟢",
       "type": "phrase",
       "ex": "Turn on the computer first.",
-      "exZh": "先把電腦打開。"
+      "exZh": "先把電腦打開。",
+      "icon": "icons/w/computer/turn-on.svg"
     },
     {
       "en": "shut down",
@@ -283,7 +300,8 @@
       "emoji": "🔴",
       "type": "phrase",
       "ex": "Please shut down the computer when you finish.",
-      "exZh": "用完請把電腦關機。"
+      "exZh": "用完請把電腦關機。",
+      "icon": "icons/w/computer/shut-down.svg"
     },
     {
       "en": "log in",
@@ -292,7 +310,8 @@
       "emoji": "🔐",
       "type": "phrase",
       "ex": "You must log in with your password.",
-      "exZh": "你必須用密碼登入。"
+      "exZh": "你必須用密碼登入。",
+      "icon": "icons/w/computer/log-in.svg"
     },
     {
       "en": "log out",
@@ -301,7 +320,8 @@
       "emoji": "🚪",
       "type": "phrase",
       "ex": "Don't forget to log out.",
-      "exZh": "別忘了登出。"
+      "exZh": "別忘了登出。",
+      "icon": "icons/w/computer/log-out.svg"
     },
     {
       "en": "click on",
@@ -310,7 +330,8 @@
       "emoji": "👆",
       "type": "phrase",
       "ex": "Click on the picture to enlarge it.",
-      "exZh": "點擊圖片可以放大。"
+      "exZh": "點擊圖片可以放大。",
+      "icon": "icons/w/computer/click-on.svg"
     },
     {
       "en": "scroll down",
@@ -319,7 +340,8 @@
       "emoji": "⬇️",
       "type": "phrase",
       "ex": "Scroll down to read more.",
-      "exZh": "往下捲動來看更多。"
+      "exZh": "往下捲動來看更多。",
+      "icon": "icons/w/computer/scroll-down.svg"
     },
     {
       "en": "sign up",
@@ -328,7 +350,8 @@
       "emoji": "📝",
       "type": "phrase",
       "ex": "You can sign up for free.",
-      "exZh": "你可以免費註冊。"
+      "exZh": "你可以免費註冊。",
+      "icon": "icons/w/computer/sign-up.svg"
     },
     {
       "en": "search for",
@@ -346,7 +369,8 @@
       "emoji": "📋",
       "type": "phrase",
       "ex": "Copy and paste the text here.",
-      "exZh": "把文字複製並貼到這裡。"
+      "exZh": "把文字複製並貼到這裡。",
+      "icon": "icons/w/computer/copy-and-paste.svg"
     },
     {
       "en": "connect to Wi-Fi",
@@ -355,7 +379,8 @@
       "emoji": "🛜",
       "type": "phrase",
       "ex": "How do I connect to Wi-Fi?",
-      "exZh": "我要怎麼連上無線網路？"
+      "exZh": "我要怎麼連上無線網路？",
+      "icon": "icons/w/computer/connect-to-wi-fi.svg"
     }
   ],
   "sentences": [

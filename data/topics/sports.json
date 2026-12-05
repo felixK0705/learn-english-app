@@ -148,7 +148,8 @@
       "emoji": "🏏",
       "type": "word",
       "ex": "He swung the bat and hit the ball.",
-      "exZh": "他揮動球棒擊中了球。"
+      "exZh": "他揮動球棒擊中了球。",
+      "icon": "icons/w/sports/bat.svg"
     },
     {
       "en": "stadium",
@@ -184,7 +185,8 @@
       "emoji": "🧑‍⚖️",
       "type": "word",
       "ex": "The referee blew the whistle.",
-      "exZh": "裁判吹了哨子。"
+      "exZh": "裁判吹了哨子。",
+      "icon": "icons/w/sports/referee.svg"
     },
     {
       "en": "coach",
@@ -193,7 +195,8 @@
       "emoji": "🧑‍🏫",
       "type": "word",
       "ex": "Our coach is very strict.",
-      "exZh": "我們的教練非常嚴格。"
+      "exZh": "我們的教練非常嚴格。",
+      "icon": "icons/w/sports/coach.svg"
     },
     {
       "en": "team",
@@ -202,7 +205,8 @@
       "emoji": "👥",
       "type": "word",
       "ex": "Our team won the game.",
-      "exZh": "我們的隊伍贏了比賽。"
+      "exZh": "我們的隊伍贏了比賽。",
+      "icon": "icons/w/sports/team.svg"
     },
     {
       "en": "player",
@@ -211,7 +215,8 @@
       "emoji": "🏃",
       "type": "word",
       "ex": "He is the best player on the team.",
-      "exZh": "他是隊上最棒的球員。"
+      "exZh": "他是隊上最棒的球員。",
+      "icon": "icons/w/sports/player.svg"
     },
     {
       "en": "champion",
@@ -220,7 +225,8 @@
       "emoji": "👑",
       "type": "word",
       "ex": "She is the school champion.",
-      "exZh": "她是學校的冠軍。"
+      "exZh": "她是學校的冠軍。",
+      "icon": "icons/w/sports/champion.svg"
     },
     {
       "en": "medal",
@@ -256,7 +262,8 @@
       "emoji": "📊",
       "type": "word",
       "ex": "Look at the scoreboard. It's a tie.",
-      "exZh": "看計分板，現在是平手。"
+      "exZh": "看計分板，現在是平手。",
+      "icon": "icons/w/sports/scoreboard.svg"
     },
     {
       "en": "race",
@@ -265,7 +272,8 @@
       "emoji": "🏁",
       "type": "word",
       "ex": "I came in second in the race.",
-      "exZh": "我在賽跑中得了第二名。"
+      "exZh": "我在賽跑中得了第二名。",
+      "icon": "icons/w/sports/race.svg"
     },
     {
       "en": "cycling",
@@ -283,7 +291,8 @@
       "emoji": "👕",
       "type": "word",
       "ex": "He wears a blue jersey.",
-      "exZh": "他穿著藍色的球衣。"
+      "exZh": "他穿著藍色的球衣。",
+      "icon": "icons/w/sports/jersey.svg"
     },
     {
       "en": "sneakers",
@@ -301,7 +310,8 @@
       "emoji": "🏸",
       "type": "word",
       "ex": "Hold the racket with both hands.",
-      "exZh": "用雙手握住球拍。"
+      "exZh": "用雙手握住球拍。",
+      "icon": "icons/w/sports/racket.svg"
     },
     {
       "en": "helmet",
@@ -310,7 +320,8 @@
       "emoji": "🪖",
       "type": "word",
       "ex": "Always wear a helmet.",
-      "exZh": "一定要戴安全帽。"
+      "exZh": "一定要戴安全帽。",
+      "icon": "icons/w/sports/helmet.svg"
     },
     {
       "en": "warm up",
@@ -319,7 +330,8 @@
       "emoji": "🔥",
       "type": "phrase",
       "ex": "We warm up before every game.",
-      "exZh": "每場比賽前我們都會暖身。"
+      "exZh": "每場比賽前我們都會暖身。",
+      "icon": "icons/w/sports/warm-up.svg"
     },
     {
       "en": "work out",
@@ -337,7 +349,8 @@
       "emoji": "🤾",
       "type": "phrase",
       "ex": "Let's play catch in the yard.",
-      "exZh": "我們到院子玩接球吧。"
+      "exZh": "我們到院子玩接球吧。",
+      "icon": "icons/w/sports/play-catch.svg"
     },
     {
       "en": "score a goal",
@@ -346,7 +359,8 @@
       "emoji": "🎯",
       "type": "phrase",
       "ex": "She scored a goal in the last minute.",
-      "exZh": "她在最後一分鐘進了一球。"
+      "exZh": "她在最後一分鐘進了一球。",
+      "icon": "icons/w/sports/score-a-goal.svg"
     },
     {
       "en": "cheer for",
@@ -355,7 +369,8 @@
       "emoji": "📣",
       "type": "phrase",
       "ex": "We cheer for our school team.",
-      "exZh": "我們為學校球隊加油。"
+      "exZh": "我們為學校球隊加油。",
+      "icon": "icons/w/sports/cheer-for.svg"
     },
     {
       "en": "win the game",

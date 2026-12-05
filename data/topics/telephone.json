@@ -58,7 +58,8 @@
       "emoji": "🧩",
       "type": "word",
       "ex": "I use an app to learn English.",
-      "exZh": "我用應用程式學英文。"
+      "exZh": "我用應用程式學英文。",
+      "icon": "icons/w/telephone/app.svg"
     },
     {
       "en": "screen",
@@ -67,7 +68,8 @@
       "emoji": "🖥️",
       "type": "word",
       "ex": "The screen is cracked.",
-      "exZh": "螢幕裂了。"
+      "exZh": "螢幕裂了。",
+      "icon": "icons/w/telephone/screen.svg"
     },
     {
       "en": "battery",
@@ -112,7 +114,8 @@
       "emoji": "✉️",
       "type": "word",
       "ex": "I'll text you later.",
-      "exZh": "我晚點傳簡訊給你。"
+      "exZh": "我晚點傳簡訊給你。",
+      "icon": "icons/w/telephone/text.svg"
     },
     {
       "en": "emoji",
@@ -130,7 +133,8 @@
       "emoji": "🖼️",
       "type": "word",
       "ex": "He sent a photo message.",
-      "exZh": "他傳了一則照片訊息。"
+      "exZh": "他傳了一則照片訊息。",
+      "icon": "icons/w/telephone/photo-message.svg"
     },
     {
       "en": "video call",
@@ -139,7 +143,8 @@
       "emoji": "🎥",
       "type": "word",
       "ex": "We had a video call last night.",
-      "exZh": "我們昨晚視訊通話。"
+      "exZh": "我們昨晚視訊通話。",
+      "icon": "icons/w/telephone/video-call.svg"
     },
     {
       "en": "contact",
@@ -148,7 +153,8 @@
       "emoji": "👤",
       "type": "word",
       "ex": "Add her to your contacts.",
-      "exZh": "把她加到你的聯絡人。"
+      "exZh": "把她加到你的聯絡人。",
+      "icon": "icons/w/telephone/contact.svg"
     },
     {
       "en": "voice mail",
@@ -157,7 +163,8 @@
       "emoji": "🎙️",
       "type": "word",
       "ex": "Please leave a voice mail.",
-      "exZh": "請留下語音留言。"
+      "exZh": "請留下語音留言。",
+      "icon": "icons/w/telephone/voice-mail.svg"
     },
     {
       "en": "earphones",
@@ -202,7 +209,8 @@
       "emoji": "💻",
       "type": "word",
       "ex": "We chat online every night.",
-      "exZh": "我們每晚在線上聊天。"
+      "exZh": "我們每晚在線上聊天。",
+      "icon": "icons/w/telephone/online.svg"
     },
     {
       "en": "download",
@@ -211,7 +219,8 @@
       "emoji": "⬇️",
       "type": "word",
       "ex": "Please download this app.",
-      "exZh": "請下載這個應用程式。"
+      "exZh": "請下載這個應用程式。",
+      "icon": "icons/w/telephone/download.svg"
     },
     {
       "en": "call",
@@ -238,7 +247,8 @@
       "emoji": "📵",
       "type": "phrase",
       "ex": "Don't hang up yet.",
-      "exZh": "先不要掛電話。"
+      "exZh": "先不要掛電話。",
+      "icon": "icons/w/telephone/hang-up.svg"
     },
     {
       "en": "pick up",
@@ -247,7 +257,8 @@
       "emoji": "🤳",
       "type": "phrase",
       "ex": "Please pick up the phone.",
-      "exZh": "請接電話。"
+      "exZh": "請接電話。",
+      "icon": "icons/w/telephone/pick-up.svg"
     },
     {
       "en": "call back",
@@ -256,7 +267,8 @@
       "emoji": "↩️",
       "type": "phrase",
       "ex": "I'll call you back soon.",
-      "exZh": "我很快會回電給你。"
+      "exZh": "我很快會回電給你。",
+      "icon": "icons/w/telephone/call-back.svg"
     },
     {
       "en": "hold on",
@@ -265,7 +277,8 @@
       "emoji": "✋",
       "type": "phrase",
       "ex": "Hold on a second, please.",
-      "exZh": "請稍等一下。"
+      "exZh": "請稍等一下。",
+      "icon": "icons/w/telephone/hold-on.svg"
     },
     {
       "en": "leave a message",
@@ -274,7 +287,8 @@
       "emoji": "📝",
       "type": "phrase",
       "ex": "Can I leave a message for him?",
-      "exZh": "我可以幫他留言嗎？"
+      "exZh": "我可以幫他留言嗎？",
+      "icon": "icons/w/telephone/leave-a-message.svg"
     },
     {
       "en": "turn off",
@@ -292,7 +306,8 @@
       "emoji": "⚡",
       "type": "phrase",
       "ex": "I need to charge up my phone.",
-      "exZh": "我需要幫手機充電。"
+      "exZh": "我需要幫手機充電。",
+      "icon": "icons/w/telephone/charge-up.svg"
     },
     {
       "en": "send a text",
@@ -301,7 +316,8 @@
       "emoji": "📤",
       "type": "phrase",
       "ex": "I'll send a text to Mom.",
-      "exZh": "我要傳簡訊給媽媽。"
+      "exZh": "我要傳簡訊給媽媽。",
+      "icon": "icons/w/telephone/send-a-text.svg"
     },
     {
       "en": "get through",
@@ -310,7 +326,8 @@
       "emoji": "🔗",
       "type": "phrase",
       "ex": "I can't get through to him.",
-      "exZh": "我打不通他的電話。"
+      "exZh": "我打不通他的電話。",
+      "icon": "icons/w/telephone/get-through.svg"
     },
     {
       "en": "wrong number",
@@ -319,7 +336,8 @@
       "emoji": "🙅",
       "type": "phrase",
       "ex": "Sorry, I have the wrong number.",
-      "exZh": "抱歉，我打錯電話了。"
+      "exZh": "抱歉，我打錯電話了。",
+      "icon": "icons/w/telephone/wrong-number.svg"
     }
   ],
   "sentences": [

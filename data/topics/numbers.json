@@ -112,7 +112,8 @@
       "emoji": "🕛",
       "type": "word",
       "ex": "A year has twelve months.",
-      "exZh": "一年有十二個月。"
+      "exZh": "一年有十二個月。",
+      "icon": "icons/w/numbers/twelve.svg"
     },
     {
       "en": "thirteen",
@@ -121,7 +122,8 @@
       "emoji": "1️⃣3️⃣",
       "type": "word",
       "ex": "My brother is thirteen years old.",
-      "exZh": "我弟弟十三歲。"
+      "exZh": "我弟弟十三歲。",
+      "icon": "icons/w/numbers/thirteen.svg"
     },
     {
       "en": "twenty",
@@ -130,7 +132,8 @@
       "emoji": "2️⃣0️⃣",
       "type": "word",
       "ex": "The ticket costs twenty dollars.",
-      "exZh": "這張票要二十元。"
+      "exZh": "這張票要二十元。",
+      "icon": "icons/w/numbers/twenty.svg"
     },
     {
       "en": "fifty",
@@ -139,7 +142,8 @@
       "emoji": "5️⃣0️⃣",
       "type": "word",
       "ex": "He walked fifty steps.",
-      "exZh": "他走了五十步。"
+      "exZh": "他走了五十步。",
+      "icon": "icons/w/numbers/fifty.svg"
     },
     {
       "en": "hundred",
@@ -157,7 +161,8 @@
       "emoji": "🔢",
       "type": "word",
       "ex": "The bike costs three thousand dollars.",
-      "exZh": "這輛腳踏車要三千元。"
+      "exZh": "這輛腳踏車要三千元。",
+      "icon": "icons/w/numbers/thousand.svg"
     },
     {
       "en": "million",
@@ -166,7 +171,8 @@
       "emoji": "💰",
       "type": "word",
       "ex": "The city has two million people.",
-      "exZh": "這座城市有兩百萬人。"
+      "exZh": "這座城市有兩百萬人。",
+      "icon": "icons/w/numbers/million.svg"
     },
     {
       "en": "first",
@@ -202,7 +208,8 @@
       "emoji": "🏅",
       "type": "word",
       "ex": "Today is the fifth of May.",
-      "exZh": "今天是五月五日。"
+      "exZh": "今天是五月五日。",
+      "icon": "icons/w/numbers/fifth.svg"
     },
     {
       "en": "twenty-first",
@@ -211,7 +218,8 @@
       "emoji": "2️⃣1️⃣",
       "type": "word",
       "ex": "We live in the twenty-first century.",
-      "exZh": "我們生活在二十一世紀。"
+      "exZh": "我們生活在二十一世紀。",
+      "icon": "icons/w/numbers/twenty-first.svg"
     },
     {
       "en": "hundredth",
@@ -220,7 +228,8 @@
       "emoji": "🏆",
       "type": "word",
       "ex": "It's our hundredth anniversary.",
-      "exZh": "這是我們的一百週年紀念。"
+      "exZh": "這是我們的一百週年紀念。",
+      "icon": "icons/w/numbers/hundredth.svg"
     },
     {
       "en": "once",
@@ -229,7 +238,8 @@
       "emoji": "☝️",
       "type": "word",
       "ex": "I go to the dentist once a year.",
-      "exZh": "我一年看一次牙醫。"
+      "exZh": "我一年看一次牙醫。",
+      "icon": "icons/w/numbers/once.svg"
     },
     {
       "en": "twice",
@@ -238,7 +248,8 @@
       "emoji": "✌️",
       "type": "word",
       "ex": "I brush my teeth twice a day.",
-      "exZh": "我一天刷兩次牙。"
+      "exZh": "我一天刷兩次牙。",
+      "icon": "icons/w/numbers/twice.svg"
     },
     {
       "en": "dozen",
@@ -247,7 +258,8 @@
       "emoji": "🥚",
       "type": "word",
       "ex": "I bought a dozen eggs.",
-      "exZh": "我買了一打雞蛋。"
+      "exZh": "我買了一打雞蛋。",
+      "icon": "icons/w/numbers/dozen.svg"
     },
     {
       "en": "pair",
@@ -265,7 +277,8 @@
       "emoji": "✖️",
       "type": "word",
       "ex": "A double bed is very big.",
-      "exZh": "雙人床非常大。"
+      "exZh": "雙人床非常大。",
+      "icon": "icons/w/numbers/double.svg"
     },
     {
       "en": "number",
@@ -274,7 +287,8 @@
       "emoji": "#️⃣",
       "type": "word",
       "ex": "What is your phone number?",
-      "exZh": "你的電話號碼是多少？"
+      "exZh": "你的電話號碼是多少？",
+      "icon": "icons/w/numbers/number.svg"
     },
     {
       "en": "count",
@@ -283,7 +297,8 @@
       "emoji": "🧮",
       "type": "word",
       "ex": "Can you count from one to twenty?",
-      "exZh": "你會從一數到二十嗎？"
+      "exZh": "你會從一數到二十嗎？",
+      "icon": "icons/w/numbers/count.svg"
     },
     {
       "en": "plus",
@@ -319,7 +334,8 @@
       "emoji": "🌗",
       "type": "phrase",
       "ex": "I ate a half of the pizza.",
-      "exZh": "我吃了半個披薩。"
+      "exZh": "我吃了半個披薩。",
+      "icon": "icons/w/numbers/a-half.svg"
     },
     {
       "en": "a quarter",
@@ -328,7 +344,8 @@
       "emoji": "🍕",
       "type": "phrase",
       "ex": "A quarter of the students walk to school.",
-      "exZh": "四分之一的學生走路上學。"
+      "exZh": "四分之一的學生走路上學。",
+      "icon": "icons/w/numbers/a-quarter.svg"
     },
     {
       "en": "one third",
@@ -337,7 +354,8 @@
       "emoji": "🥧",
       "type": "phrase",
       "ex": "One third of the class is absent.",
-      "exZh": "全班有三分之一的人缺席。"
+      "exZh": "全班有三分之一的人缺席。",
+      "icon": "icons/w/numbers/one-third.svg"
     },
     {
       "en": "two thirds",
@@ -346,7 +364,8 @@
       "emoji": "🥧",
       "type": "phrase",
       "ex": "Two thirds of the bottle is empty.",
-      "exZh": "這瓶子有三分之二是空的。"
+      "exZh": "這瓶子有三分之二是空的。",
+      "icon": "icons/w/numbers/two-thirds.svg"
     },
     {
       "en": "three quarters",
@@ -355,7 +374,8 @@
       "emoji": "🍰",
       "type": "phrase",
       "ex": "Three quarters of the pie is gone.",
-      "exZh": "派已經被吃掉四分之三。"
+      "exZh": "派已經被吃掉四分之三。",
+      "icon": "icons/w/numbers/three-quarters.svg"
     },
     {
       "en": "three times",
@@ -364,7 +384,8 @@
       "emoji": "3️⃣",
       "type": "phrase",
       "ex": "I called him three times.",
-      "exZh": "我打了三次電話給他。"
+      "exZh": "我打了三次電話給他。",
+      "icon": "icons/w/numbers/three-times.svg"
     },
     {
       "en": "odd number",
@@ -373,7 +394,8 @@
       "emoji": "🔢",
       "type": "phrase",
       "ex": "Seven is an odd number.",
-      "exZh": "七是奇數。"
+      "exZh": "七是奇數。",
+      "icon": "icons/w/numbers/odd-number.svg"
     },
     {
       "en": "even number",
@@ -382,7 +404,8 @@
       "emoji": "🔢",
       "type": "phrase",
       "ex": "Eight is an even number.",
-      "exZh": "八是偶數。"
+      "exZh": "八是偶數。",
+      "icon": "icons/w/numbers/even-number.svg"
     },
     {
       "en": "one hundred and one",
@@ -391,7 +414,8 @@
       "emoji": "💯",
       "type": "phrase",
       "ex": "There are one hundred and one dogs.",
-      "exZh": "有一百零一隻狗。"
+      "exZh": "有一百零一隻狗。",
+      "icon": "icons/w/numbers/one-hundred-and-one.svg"
     }
   ],
   "sentences": [

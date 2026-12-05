@@ -13,7 +13,8 @@
       "emoji": "📏",
       "type": "word",
       "ex": "My brother is very tall.",
-      "exZh": "我哥哥很高。"
+      "exZh": "我哥哥很高。",
+      "icon": "icons/w/appearance/tall.svg"
     },
     {
       "en": "short",
@@ -22,7 +23,8 @@
       "emoji": "🧒",
       "type": "word",
       "ex": "She has short hair.",
-      "exZh": "她留著短髮。"
+      "exZh": "她留著短髮。",
+      "icon": "icons/w/appearance/short.svg"
     },
     {
       "en": "thin",
@@ -31,7 +33,8 @@
       "emoji": "🪶",
       "type": "word",
       "ex": "The boy is tall and thin.",
-      "exZh": "那個男孩又高又瘦。"
+      "exZh": "那個男孩又高又瘦。",
+      "icon": "icons/w/appearance/thin.svg"
     },
     {
       "en": "heavy",
@@ -40,7 +43,8 @@
       "emoji": "🏋️",
       "type": "word",
       "ex": "The heavy box is hard to carry.",
-      "exZh": "那個重箱子很難搬。"
+      "exZh": "那個重箱子很難搬。",
+      "icon": "icons/w/appearance/heavy.svg"
     },
     {
       "en": "strong",
@@ -58,7 +62,8 @@
       "emoji": "🧑",
       "type": "word",
       "ex": "My teacher is young.",
-      "exZh": "我的老師很年輕。"
+      "exZh": "我的老師很年輕。",
+      "icon": "icons/w/appearance/young.svg"
     },
     {
       "en": "old",
@@ -76,7 +81,8 @@
       "emoji": "🤵",
       "type": "word",
       "ex": "He is a handsome actor.",
-      "exZh": "他是個英俊的演員。"
+      "exZh": "他是個英俊的演員。",
+      "icon": "icons/w/appearance/handsome.svg"
     },
     {
       "en": "pretty",
@@ -85,7 +91,8 @@
       "emoji": "🌸",
       "type": "word",
       "ex": "What a pretty dress!",
-      "exZh": "好漂亮的洋裝！"
+      "exZh": "好漂亮的洋裝！",
+      "icon": "icons/w/appearance/pretty.svg"
     },
     {
       "en": "cute",
@@ -94,7 +101,8 @@
       "emoji": "🧸",
       "type": "word",
       "ex": "The puppy is so cute.",
-      "exZh": "那隻小狗好可愛。"
+      "exZh": "那隻小狗好可愛。",
+      "icon": "icons/w/appearance/cute.svg"
     },
     {
       "en": "beautiful",
@@ -103,7 +111,8 @@
       "emoji": "👸",
       "type": "word",
       "ex": "She sings a beautiful song.",
-      "exZh": "她唱了一首優美的歌。"
+      "exZh": "她唱了一首優美的歌。",
+      "icon": "icons/w/appearance/beautiful.svg"
     },
     {
       "en": "curly",
@@ -112,7 +121,8 @@
       "emoji": "🌀",
       "type": "word",
       "ex": "He has curly hair.",
-      "exZh": "他有一頭捲髮。"
+      "exZh": "他有一頭捲髮。",
+      "icon": "icons/w/appearance/curly.svg"
     },
     {
       "en": "straight",
@@ -121,7 +131,8 @@
       "emoji": "📐",
       "type": "word",
       "ex": "My sister has straight hair.",
-      "exZh": "我姊姊有一頭直髮。"
+      "exZh": "我姊姊有一頭直髮。",
+      "icon": "icons/w/appearance/straight.svg"
     },
     {
       "en": "blond",
@@ -166,7 +177,8 @@
       "emoji": "🥰",
       "type": "word",
       "ex": "Our neighbor is kind to everyone.",
-      "exZh": "我們的鄰居對每個人都很和善。"
+      "exZh": "我們的鄰居對每個人都很和善。",
+      "icon": "icons/w/appearance/kind.svg"
     },
     {
       "en": "friendly",
@@ -175,7 +187,8 @@
       "emoji": "😃",
       "type": "word",
       "ex": "The clerk is very friendly.",
-      "exZh": "那位店員非常友善。"
+      "exZh": "那位店員非常友善。",
+      "icon": "icons/w/appearance/friendly.svg"
     },
     {
       "en": "funny",
@@ -193,7 +206,8 @@
       "emoji": "💡",
       "type": "word",
       "ex": "She is a smart student.",
-      "exZh": "她是個聰明的學生。"
+      "exZh": "她是個聰明的學生。",
+      "icon": "icons/w/appearance/smart.svg"
     },
     {
       "en": "lazy",
@@ -211,13 +225,14 @@
       "emoji": "🐝",
       "type": "word",
       "ex": "My mother is hard-working.",
-      "exZh": "我媽媽很勤奮。"
+      "exZh": "我媽媽很勤奮。",
+      "icon": "icons/w/appearance/hard-working.svg"
     },
     {
       "en": "polite",
       "kk": "pəˋlaɪt",
       "zh": "有禮貌的",
-      "emoji": "🎩",
+      "emoji": "🙇",
       "type": "word",
       "ex": "He is polite to adults.",
       "exZh": "他對大人很有禮貌。"
@@ -229,7 +244,8 @@
       "emoji": "⚖️",
       "type": "word",
       "ex": "Please be honest with me.",
-      "exZh": "請對我誠實。"
+      "exZh": "請對我誠實。",
+      "icon": "icons/w/appearance/honest.svg"
     },
     {
       "en": "brave",
@@ -238,7 +254,8 @@
       "emoji": "🦁",
       "type": "word",
       "ex": "The brave boy saved the dog.",
-      "exZh": "那個勇敢的男孩救了小狗。"
+      "exZh": "那個勇敢的男孩救了小狗。",
+      "icon": "icons/w/appearance/brave.svg"
     },
     {
       "en": "quiet",
@@ -256,7 +273,8 @@
       "emoji": "🎉",
       "type": "word",
       "ex": "My cousin is outgoing.",
-      "exZh": "我表哥個性外向。"
+      "exZh": "我表哥個性外向。",
+      "icon": "icons/w/appearance/outgoing.svg"
     },
     {
       "en": "generous",
@@ -265,7 +283,8 @@
       "emoji": "🎁",
       "type": "word",
       "ex": "He is generous and always shares his snacks.",
-      "exZh": "他很大方，總是和別人分享零食。"
+      "exZh": "他很大方，總是和別人分享零食。",
+      "icon": "icons/w/appearance/generous.svg"
     },
     {
       "en": "look alike",
@@ -274,7 +293,8 @@
       "emoji": "🪞",
       "type": "phrase",
       "ex": "The two sisters look alike.",
-      "exZh": "這兩姊妹長得很像。"
+      "exZh": "這兩姊妹長得很像。",
+      "icon": "icons/w/appearance/look-alike.svg"
     },
     {
       "en": "in his twenties",
@@ -283,7 +303,8 @@
       "emoji": "🔢",
       "type": "phrase",
       "ex": "The actor is in his twenties.",
-      "exZh": "那位演員二十多歲。"
+      "exZh": "那位演員二十多歲。",
+      "icon": "icons/w/appearance/in-his-twenties.svg"
     },
     {
       "en": "of medium height",
@@ -292,7 +313,8 @@
       "emoji": "↕️",
       "type": "phrase",
       "ex": "He is of medium height.",
-      "exZh": "他身高中等。"
+      "exZh": "他身高中等。",
+      "icon": "icons/w/appearance/of-medium-height.svg"
     },
     {
       "en": "take after",
@@ -301,7 +323,8 @@
       "emoji": "🧬",
       "type": "phrase",
       "ex": "She takes after her grandmother.",
-      "exZh": "她像她的外婆。"
+      "exZh": "她像她的外婆。",
+      "icon": "icons/w/appearance/take-after.svg"
     },
     {
       "en": "good-looking",

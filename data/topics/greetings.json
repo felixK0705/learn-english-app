@@ -31,7 +31,8 @@
       "emoji": "🚶",
       "type": "word",
       "ex": "She said goodbye at the door.",
-      "exZh": "她在門口說再見。"
+      "exZh": "她在門口說再見。",
+      "icon": "icons/w/greetings/goodbye.svg"
     },
     {
       "en": "name",
@@ -40,7 +41,8 @@
       "emoji": "📛",
       "type": "word",
       "ex": "What's your name?",
-      "exZh": "你叫什麼名字？"
+      "exZh": "你叫什麼名字？",
+      "icon": "icons/w/greetings/name.svg"
     },
     {
       "en": "nice",
@@ -58,7 +60,8 @@
       "emoji": "🤝",
       "type": "word",
       "ex": "I want to meet your parents.",
-      "exZh": "我想見見你的父母。"
+      "exZh": "我想見見你的父母。",
+      "icon": "icons/w/greetings/meet.svg"
     },
     {
       "en": "friend",
@@ -76,7 +79,8 @@
       "emoji": "🏘️",
       "type": "word",
       "ex": "Our neighbor is very friendly.",
-      "exZh": "我們的鄰居非常友善。"
+      "exZh": "我們的鄰居非常友善。",
+      "icon": "icons/w/greetings/neighbor.svg"
     },
     {
       "en": "classmate",
@@ -85,7 +89,8 @@
       "emoji": "🎒",
       "type": "word",
       "ex": "My classmate sits next to me.",
-      "exZh": "我的同學坐在我旁邊。"
+      "exZh": "我的同學坐在我旁邊。",
+      "icon": "icons/w/greetings/classmate.svg"
     },
     {
       "en": "student",
@@ -130,7 +135,8 @@
       "emoji": "📅",
       "type": "word",
       "ex": "See you tomorrow at school.",
-      "exZh": "明天學校見。"
+      "exZh": "明天學校見。",
+      "icon": "icons/w/greetings/tomorrow.svg"
     },
     {
       "en": "again",
@@ -145,7 +151,7 @@
       "en": "welcome",
       "kk": "ˋwɛlkəm",
       "zh": "歡迎",
-      "emoji": "🎉",
+      "emoji": "🤗",
       "type": "word",
       "ex": "Welcome to our class.",
       "exZh": "歡迎來到我們班。"
@@ -157,7 +163,8 @@
       "emoji": "🗣️",
       "type": "word",
       "ex": "Let me introduce my sister.",
-      "exZh": "讓我介紹我的姊姊。"
+      "exZh": "讓我介紹我的姊姊。",
+      "icon": "icons/w/greetings/introduce.svg"
     },
     {
       "en": "pleasure",
@@ -199,7 +206,7 @@
       "en": "speak",
       "kk": "spik",
       "zh": "說（某種語言）",
-      "emoji": "🗨️",
+      "emoji": "🗣️",
       "type": "word",
       "ex": "Do you speak English?",
       "exZh": "你會說英文嗎？"
@@ -229,7 +236,8 @@
       "emoji": "⏰",
       "type": "word",
       "ex": "Let's talk about it later.",
-      "exZh": "我們晚點再談這件事吧。"
+      "exZh": "我們晚點再談這件事吧。",
+      "icon": "icons/w/greetings/later.svg"
     },
     {
       "en": "guest",
@@ -238,7 +246,8 @@
       "emoji": "🧳",
       "type": "word",
       "ex": "Our guest arrived at noon.",
-      "exZh": "我們的客人中午到了。"
+      "exZh": "我們的客人中午到了。",
+      "icon": "icons/w/greetings/guest.svg"
     },
     {
       "en": "how are you",
@@ -247,7 +256,8 @@
       "emoji": "💬",
       "type": "phrase",
       "ex": "Hi, Ben! How are you?",
-      "exZh": "嗨，班！你好嗎？"
+      "exZh": "嗨，班！你好嗎？",
+      "icon": "icons/w/greetings/how-are-you.svg"
     },
     {
       "en": "nice to meet you",
@@ -256,7 +266,8 @@
       "emoji": "🤝",
       "type": "phrase",
       "ex": "Nice to meet you, Ms. Lee.",
-      "exZh": "李小姐，很高興認識你。"
+      "exZh": "李小姐，很高興認識你。",
+      "icon": "icons/w/greetings/nice-to-meet-you.svg"
     },
     {
       "en": "see you later",
@@ -265,7 +276,8 @@
       "emoji": "👋",
       "type": "phrase",
       "ex": "I have to go. See you later!",
-      "exZh": "我得走了，待會見！"
+      "exZh": "我得走了，待會見！",
+      "icon": "icons/w/greetings/see-you-later.svg"
     },
     {
       "en": "shake hands",
@@ -283,7 +295,8 @@
       "emoji": "🫶",
       "type": "phrase",
       "ex": "Long time no see, Kevin!",
-      "exZh": "好久不見，凱文！"
+      "exZh": "好久不見，凱文！",
+      "icon": "icons/w/greetings/long-time-no-see.svg"
     },
     {
       "en": "where are you from",
@@ -292,7 +305,8 @@
       "emoji": "📍",
       "type": "phrase",
       "ex": "Where are you from, Lisa?",
-      "exZh": "麗莎，你來自哪裡？"
+      "exZh": "麗莎，你來自哪裡？",
+      "icon": "icons/w/greetings/where-are-you-from.svg"
     },
     {
       "en": "keep in touch",
@@ -301,7 +315,8 @@
       "emoji": "📱",
       "type": "phrase",
       "ex": "Let's keep in touch after you move.",
-      "exZh": "你搬家以後我們保持聯絡吧。"
+      "exZh": "你搬家以後我們保持聯絡吧。",
+      "icon": "icons/w/greetings/keep-in-touch.svg"
     },
     {
       "en": "have a good day",

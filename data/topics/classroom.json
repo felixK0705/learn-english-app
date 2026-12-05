@@ -13,7 +13,8 @@
       "emoji": "👝",
       "type": "word",
       "ex": "I keep my pencils in my pencil case.",
-      "exZh": "我把鉛筆放在鉛筆盒裡。"
+      "exZh": "我把鉛筆放在鉛筆盒裡。",
+      "icon": "icons/w/classroom/pencil-case.svg"
     },
     {
       "en": "chair",
@@ -31,7 +32,8 @@
       "emoji": "⬛",
       "type": "word",
       "ex": "The teacher writes on the blackboard.",
-      "exZh": "老師在黑板上寫字。"
+      "exZh": "老師在黑板上寫字。",
+      "icon": "icons/w/classroom/blackboard.svg"
     },
     {
       "en": "thumbtack",
@@ -49,7 +51,8 @@
       "emoji": "🧽",
       "type": "word",
       "ex": "Can I borrow your eraser?",
-      "exZh": "我可以借你的橡皮擦嗎？"
+      "exZh": "我可以借你的橡皮擦嗎？",
+      "icon": "icons/w/classroom/eraser.svg"
     },
     {
       "en": "pencil",
@@ -121,7 +124,8 @@
       "emoji": "🧴",
       "type": "word",
       "ex": "We need glue for this project.",
-      "exZh": "這個作品需要膠水。"
+      "exZh": "這個作品需要膠水。",
+      "icon": "icons/w/classroom/glue.svg"
     },
     {
       "en": "paper clip",
@@ -184,7 +188,8 @@
       "emoji": "🌐",
       "type": "word",
       "ex": "Spin the globe and point to Japan.",
-      "exZh": "轉動地球儀並指出日本。"
+      "exZh": "轉動地球儀並指出日本。",
+      "icon": "icons/w/classroom/globe.svg"
     },
     {
       "en": "projector",
@@ -202,7 +207,8 @@
       "emoji": "🗄️",
       "type": "word",
       "ex": "I keep my shoes in my locker.",
-      "exZh": "我把鞋子放在置物櫃裡。"
+      "exZh": "我把鞋子放在置物櫃裡。",
+      "icon": "icons/w/classroom/locker.svg"
     },
     {
       "en": "teacher",
@@ -229,7 +235,8 @@
       "emoji": "🧑‍🤝‍🧑",
       "type": "word",
       "ex": "My classmate sits behind me.",
-      "exZh": "我的同學坐在我後面。"
+      "exZh": "我的同學坐在我後面。",
+      "icon": "icons/w/classroom/classmate.svg"
     },
     {
       "en": "folder",
@@ -256,7 +263,8 @@
       "emoji": "🪑",
       "type": "word",
       "ex": "My desk is next to the window.",
-      "exZh": "我的課桌在窗戶旁邊。"
+      "exZh": "我的課桌在窗戶旁邊。",
+      "icon": "icons/w/classroom/desk.svg"
     },
     {
       "en": "chalk",
@@ -265,7 +273,8 @@
       "emoji": "🖍️",
       "type": "word",
       "ex": "I need a piece of chalk.",
-      "exZh": "我需要一支粉筆。"
+      "exZh": "我需要一支粉筆。",
+      "icon": "icons/w/classroom/chalk.svg"
     },
     {
       "en": "marker",
@@ -274,7 +283,8 @@
       "emoji": "🖊️",
       "type": "word",
       "ex": "The teacher uses a red marker.",
-      "exZh": "老師使用紅色的白板筆。"
+      "exZh": "老師使用紅色的白板筆。",
+      "icon": "icons/w/classroom/marker.svg"
     },
     {
       "en": "calculator",
@@ -283,7 +293,8 @@
       "emoji": "🧮",
       "type": "word",
       "ex": "You can use a calculator in math class.",
-      "exZh": "數學課可以使用計算機。"
+      "exZh": "數學課可以使用計算機。",
+      "icon": "icons/w/classroom/calculator.svg"
     },
     {
       "en": "stapler",
@@ -292,7 +303,8 @@
       "emoji": "🗜️",
       "type": "word",
       "ex": "Can you pass me the stapler?",
-      "exZh": "你可以把釘書機遞給我嗎？"
+      "exZh": "你可以把釘書機遞給我嗎？",
+      "icon": "icons/w/classroom/stapler.svg"
     },
     {
       "en": "sharpener",
@@ -301,7 +313,8 @@
       "emoji": "✏️",
       "type": "word",
       "ex": "The pencil sharpener is on the shelf.",
-      "exZh": "削鉛筆機在架子上。"
+      "exZh": "削鉛筆機在架子上。",
+      "icon": "icons/w/classroom/sharpener.svg"
     },
     {
       "en": "raise your hand",
@@ -337,7 +350,8 @@
       "emoji": "📥",
       "type": "phrase",
       "ex": "Please hand in your homework on Friday.",
-      "exZh": "請在週五繳交作業。"
+      "exZh": "請在週五繳交作業。",
+      "icon": "icons/w/classroom/hand-in.svg"
     },
     {
       "en": "look up",
@@ -346,7 +360,8 @@
       "emoji": "🔍",
       "type": "phrase",
       "ex": "Look up the word in the dictionary.",
-      "exZh": "把這個字在字典裡查一查。"
+      "exZh": "把這個字在字典裡查一查。",
+      "icon": "icons/w/classroom/look-up.svg"
     },
     {
       "en": "line up",
@@ -355,7 +370,8 @@
       "emoji": "🚶",
       "type": "phrase",
       "ex": "Boys and girls, please line up at the door.",
-      "exZh": "同學們，請在門口排隊。"
+      "exZh": "同學們，請在門口排隊。",
+      "icon": "icons/w/classroom/line-up.svg"
     },
     {
       "en": "clean up",

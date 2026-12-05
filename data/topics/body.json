@@ -13,7 +13,8 @@
       "emoji": "🗣️",
       "type": "word",
       "ex": "I hit my head on the door.",
-      "exZh": "我的頭撞到門了。"
+      "exZh": "我的頭撞到門了。",
+      "icon": "icons/w/body/head.svg"
     },
     {
       "en": "hair",
@@ -22,7 +23,8 @@
       "emoji": "💇",
       "type": "word",
       "ex": "She has long black hair.",
-      "exZh": "她有一頭黑色長髮。"
+      "exZh": "她有一頭黑色長髮。",
+      "icon": "icons/w/body/hair.svg"
     },
     {
       "en": "face",
@@ -94,7 +96,8 @@
       "emoji": "🦒",
       "type": "word",
       "ex": "My neck is stiff.",
-      "exZh": "我的脖子很僵硬。"
+      "exZh": "我的脖子很僵硬。",
+      "icon": "icons/w/body/neck.svg"
     },
     {
       "en": "shoulder",
@@ -103,7 +106,8 @@
       "emoji": "🤷",
       "type": "word",
       "ex": "He carries a bag on his shoulder.",
-      "exZh": "他肩上揹著一個包包。"
+      "exZh": "他肩上揹著一個包包。",
+      "icon": "icons/w/body/shoulder.svg"
     },
     {
       "en": "arm",
@@ -175,7 +179,8 @@
       "emoji": "🤢",
       "type": "word",
       "ex": "My stomach hurts.",
-      "exZh": "我的肚子痛。"
+      "exZh": "我的肚子痛。",
+      "icon": "icons/w/body/stomach.svg"
     },
     {
       "en": "leg",
@@ -211,7 +216,8 @@
       "emoji": "👣",
       "type": "word",
       "ex": "He hit his toe on a chair.",
-      "exZh": "他的腳趾撞到了椅子。"
+      "exZh": "他的腳趾撞到了椅子。",
+      "icon": "icons/w/body/toe.svg"
     },
     {
       "en": "skin",
@@ -220,7 +226,8 @@
       "emoji": "🧴",
       "type": "word",
       "ex": "Sunscreen protects your skin.",
-      "exZh": "防曬乳能保護你的皮膚。"
+      "exZh": "防曬乳能保護你的皮膚。",
+      "icon": "icons/w/body/skin.svg"
     },
     {
       "en": "bone",
@@ -265,7 +272,8 @@
       "emoji": "🦵",
       "type": "word",
       "ex": "I fell and hurt my knee.",
-      "exZh": "我跌倒傷到膝蓋。"
+      "exZh": "我跌倒傷到膝蓋。",
+      "icon": "icons/w/body/knee.svg"
     },
     {
       "en": "back",
@@ -274,7 +282,8 @@
       "emoji": "🧍",
       "type": "word",
       "ex": "My back hurts after sitting all day.",
-      "exZh": "我坐了一整天後背很痛。"
+      "exZh": "我坐了一整天後背很痛。",
+      "icon": "icons/w/body/back.svg"
     },
     {
       "en": "elbow",
@@ -283,7 +292,8 @@
       "emoji": "💪",
       "type": "word",
       "ex": "Don't put your elbows on the table.",
-      "exZh": "不要把手肘放在桌上。"
+      "exZh": "不要把手肘放在桌上。",
+      "icon": "icons/w/body/elbow.svg"
     },
     {
       "en": "chest",
@@ -292,7 +302,8 @@
       "emoji": "👕",
       "type": "word",
       "ex": "My chest feels tight.",
-      "exZh": "我覺得胸口很悶。"
+      "exZh": "我覺得胸口很悶。",
+      "icon": "icons/w/body/chest.svg"
     },
     {
       "en": "wash your hands",
@@ -301,7 +312,8 @@
       "emoji": "🧼",
       "type": "phrase",
       "ex": "Wash your hands before lunch.",
-      "exZh": "午餐前要洗手。"
+      "exZh": "午餐前要洗手。",
+      "icon": "icons/w/body/wash-your-hands.svg"
     },
     {
       "en": "brush your teeth",
@@ -316,7 +328,7 @@
       "en": "stretch out",
       "kk": "",
       "zh": "伸展",
-      "emoji": "🤸",
+      "emoji": "🙆",
       "type": "phrase",
       "ex": "Stretch out your arms slowly.",
       "exZh": "慢慢把手臂伸展開來。"
@@ -337,7 +349,8 @@
       "emoji": "😖",
       "type": "phrase",
       "ex": "I have a headache today.",
-      "exZh": "我今天頭痛。"
+      "exZh": "我今天頭痛。",
+      "icon": "icons/w/body/have-a-headache.svg"
     },
     {
       "en": "turn your head",
@@ -346,7 +359,8 @@
       "emoji": "↩️",
       "type": "phrase",
       "ex": "Turn your head to the left.",
-      "exZh": "請把頭轉向左邊。"
+      "exZh": "請把頭轉向左邊。",
+      "icon": "icons/w/body/turn-your-head.svg"
     },
     {
       "en": "shake your body",

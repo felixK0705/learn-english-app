@@ -76,7 +76,8 @@
       "emoji": "😴",
       "type": "word",
       "ex": "I'm tired after school.",
-      "exZh": "放學後我覺得累。"
+      "exZh": "放學後我覺得累。",
+      "icon": "icons/w/feelings/tired.svg"
     },
     {
       "en": "sleepy",
@@ -103,7 +104,8 @@
       "emoji": "🥤",
       "type": "word",
       "ex": "He is thirsty after running.",
-      "exZh": "他跑完步後很渴。"
+      "exZh": "他跑完步後很渴。",
+      "icon": "icons/w/feelings/thirsty.svg"
     },
     {
       "en": "bored",
@@ -139,7 +141,8 @@
       "emoji": "🥺",
       "type": "word",
       "ex": "He feels lonely in a new city.",
-      "exZh": "他在新城市覺得孤單。"
+      "exZh": "他在新城市覺得孤單。",
+      "icon": "icons/w/feelings/lonely.svg"
     },
     {
       "en": "proud",
@@ -148,7 +151,8 @@
       "emoji": "🏆",
       "type": "word",
       "ex": "I am proud of my team.",
-      "exZh": "我以我的團隊為榮。"
+      "exZh": "我以我的團隊為榮。",
+      "icon": "icons/w/feelings/proud.svg"
     },
     {
       "en": "shy",
@@ -175,7 +179,8 @@
       "emoji": "😒",
       "type": "word",
       "ex": "He was jealous of his brother.",
-      "exZh": "他嫉妒他哥哥。"
+      "exZh": "他嫉妒他哥哥。",
+      "icon": "icons/w/feelings/jealous.svg"
     },
     {
       "en": "upset",
@@ -211,13 +216,14 @@
       "emoji": "💭",
       "type": "word",
       "ex": "How do you feel today?",
-      "exZh": "你今天感覺如何？"
+      "exZh": "你今天感覺如何？",
+      "icon": "icons/w/feelings/feel.svg"
     },
     {
       "en": "smile",
       "kk": "smaɪl",
       "zh": "微笑",
-      "emoji": "😄",
+      "emoji": "🙂",
       "type": "word",
       "ex": "She has a lovely smile.",
       "exZh": "她有可愛的笑容。"
@@ -253,7 +259,7 @@
       "en": "hug",
       "kk": "hʌɡ",
       "zh": "擁抱",
-      "emoji": "🤗",
+      "emoji": "🫂",
       "type": "word",
       "ex": "Give me a big hug.",
       "exZh": "給我一個大大的擁抱。"
@@ -265,7 +271,8 @@
       "emoji": "🎶",
       "type": "phrase",
       "ex": "Dad is in a good mood today.",
-      "exZh": "爸爸今天心情很好。"
+      "exZh": "爸爸今天心情很好。",
+      "icon": "icons/w/feelings/be-in-a-good-mood.svg"
     },
     {
       "en": "cheer up",
@@ -292,7 +299,8 @@
       "emoji": "💦",
       "type": "phrase",
       "ex": "She burst into tears at the news.",
-      "exZh": "她聽到消息後突然大哭。"
+      "exZh": "她聽到消息後突然大哭。",
+      "icon": "icons/w/feelings/burst-into-tears.svg"
     },
     {
       "en": "feel like",
@@ -301,7 +309,8 @@
       "emoji": "🤔",
       "type": "phrase",
       "ex": "I feel like eating ice cream.",
-      "exZh": "我想吃冰淇淋。"
+      "exZh": "我想吃冰淇淋。",
+      "icon": "icons/w/feelings/feel-like.svg"
     },
     {
       "en": "get on my nerves",
@@ -319,7 +328,8 @@
       "emoji": "🕷️",
       "type": "phrase",
       "ex": "I'm afraid of spiders.",
-      "exZh": "我怕蜘蛛。"
+      "exZh": "我怕蜘蛛。",
+      "icon": "icons/w/feelings/be-afraid-of.svg"
     },
     {
       "en": "butterflies in my stomach",
@@ -328,7 +338,8 @@
       "emoji": "🦋",
       "type": "phrase",
       "ex": "I have butterflies in my stomach.",
-      "exZh": "我緊張得七上八下。"
+      "exZh": "我緊張得七上八下。",
+      "icon": "icons/w/feelings/butterflies-in-my-stomach.svg"
     }
   ],
   "sentences": [

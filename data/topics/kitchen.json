@@ -13,7 +13,8 @@
       "emoji": "🔥",
       "type": "word",
       "ex": "Don't touch the hot stove.",
-      "exZh": "不要碰熱的爐子。"
+      "exZh": "不要碰熱的爐子。",
+      "icon": "icons/w/kitchen/stove.svg"
     },
     {
       "en": "oven",
@@ -22,7 +23,8 @@
       "emoji": "♨️",
       "type": "word",
       "ex": "The cake is in the oven.",
-      "exZh": "蛋糕在烤箱裡。"
+      "exZh": "蛋糕在烤箱裡。",
+      "icon": "icons/w/kitchen/oven.svg"
     },
     {
       "en": "refrigerator",
@@ -31,7 +33,8 @@
       "emoji": "🧊",
       "type": "word",
       "ex": "There is some milk in the refrigerator.",
-      "exZh": "冰箱裡有一些牛奶。"
+      "exZh": "冰箱裡有一些牛奶。",
+      "icon": "icons/w/kitchen/refrigerator.svg"
     },
     {
       "en": "sink",
@@ -40,7 +43,8 @@
       "emoji": "🚰",
       "type": "word",
       "ex": "The sink is full of dishes.",
-      "exZh": "水槽裡堆滿了碗盤。"
+      "exZh": "水槽裡堆滿了碗盤。",
+      "icon": "icons/w/kitchen/sink.svg"
     },
     {
       "en": "sponge",
@@ -58,7 +62,8 @@
       "emoji": "🔲",
       "type": "word",
       "ex": "She put the vegetables on the counter.",
-      "exZh": "她把蔬菜放在流理台上。"
+      "exZh": "她把蔬菜放在流理台上。",
+      "icon": "icons/w/kitchen/counter.svg"
     },
     {
       "en": "cupboard",
@@ -67,7 +72,8 @@
       "emoji": "🗄️",
       "type": "word",
       "ex": "The plates are in the cupboard.",
-      "exZh": "盤子在碗櫃裡。"
+      "exZh": "盤子在碗櫃裡。",
+      "icon": "icons/w/kitchen/cupboard.svg"
     },
     {
       "en": "drawer",
@@ -76,7 +82,8 @@
       "emoji": "🗃️",
       "type": "word",
       "ex": "The forks are in the top drawer.",
-      "exZh": "叉子在最上面的抽屜。"
+      "exZh": "叉子在最上面的抽屜。",
+      "icon": "icons/w/kitchen/drawer.svg"
     },
     {
       "en": "pot",
@@ -85,7 +92,8 @@
       "emoji": "🍲",
       "type": "word",
       "ex": "Put the pasta in the big pot.",
-      "exZh": "把義大利麵放進大鍋裡。"
+      "exZh": "把義大利麵放進大鍋裡。",
+      "icon": "icons/w/kitchen/pot.svg"
     },
     {
       "en": "pan",
@@ -94,7 +102,8 @@
       "emoji": "🍳",
       "type": "word",
       "ex": "Heat some oil in the pan.",
-      "exZh": "在平底鍋裡加熱一些油。"
+      "exZh": "在平底鍋裡加熱一些油。",
+      "icon": "icons/w/kitchen/pan.svg"
     },
     {
       "en": "kettle",
@@ -103,7 +112,8 @@
       "emoji": "🫖",
       "type": "word",
       "ex": "The kettle is boiling.",
-      "exZh": "水壺裡的水煮開了。"
+      "exZh": "水壺裡的水煮開了。",
+      "icon": "icons/w/kitchen/kettle.svg"
     },
     {
       "en": "knife",
@@ -175,7 +185,8 @@
       "emoji": "☕",
       "type": "word",
       "ex": "This is my favorite mug.",
-      "exZh": "這是我最愛的馬克杯。"
+      "exZh": "這是我最愛的馬克杯。",
+      "icon": "icons/w/kitchen/mug.svg"
     },
     {
       "en": "salt shaker",
@@ -193,7 +204,8 @@
       "emoji": "🪵",
       "type": "word",
       "ex": "Chop the onion on the cutting board.",
-      "exZh": "在砧板上切洋蔥。"
+      "exZh": "在砧板上切洋蔥。",
+      "icon": "icons/w/kitchen/cutting-board.svg"
     },
     {
       "en": "apron",
@@ -202,7 +214,8 @@
       "emoji": "👨‍🍳",
       "type": "word",
       "ex": "Mom put on her apron.",
-      "exZh": "媽媽穿上了圍裙。"
+      "exZh": "媽媽穿上了圍裙。",
+      "icon": "icons/w/kitchen/apron.svg"
     },
     {
       "en": "wok",
@@ -211,7 +224,8 @@
       "emoji": "🥘",
       "type": "word",
       "ex": "Dad stir-fries vegetables in a wok.",
-      "exZh": "爸爸用炒菜鍋炒青菜。"
+      "exZh": "爸爸用炒菜鍋炒青菜。",
+      "icon": "icons/w/kitchen/wok.svg"
     },
     {
       "en": "timer",
@@ -220,7 +234,8 @@
       "emoji": "⏲️",
       "type": "word",
       "ex": "Set the timer for ten minutes.",
-      "exZh": "把計時器設定十分鐘。"
+      "exZh": "把計時器設定十分鐘。",
+      "icon": "icons/w/kitchen/timer.svg"
     },
     {
       "en": "jar",
@@ -238,7 +253,8 @@
       "emoji": "🥕",
       "type": "word",
       "ex": "Use a peeler to remove the skin.",
-      "exZh": "用削皮器把皮去掉。"
+      "exZh": "用削皮器把皮去掉。",
+      "icon": "icons/w/kitchen/peeler.svg"
     },
     {
       "en": "grater",
@@ -247,7 +263,8 @@
       "emoji": "🧀",
       "type": "word",
       "ex": "I used a grater for the cheese.",
-      "exZh": "我用刨絲器刨起司。"
+      "exZh": "我用刨絲器刨起司。",
+      "icon": "icons/w/kitchen/grater.svg"
     },
     {
       "en": "whisk",
@@ -256,7 +273,8 @@
       "emoji": "🥚",
       "type": "word",
       "ex": "Use a whisk to beat the eggs.",
-      "exZh": "用打蛋器打蛋。"
+      "exZh": "用打蛋器打蛋。",
+      "icon": "icons/w/kitchen/whisk.svg"
     },
     {
       "en": "faucet",
@@ -265,7 +283,8 @@
       "emoji": "🚰",
       "type": "word",
       "ex": "Turn off the faucet, please.",
-      "exZh": "請把水龍頭關上。"
+      "exZh": "請把水龍頭關上。",
+      "icon": "icons/w/kitchen/faucet.svg"
     },
     {
       "en": "spatula",
@@ -274,7 +293,8 @@
       "emoji": "🥄",
       "type": "word",
       "ex": "Use a spatula to flip the pancake.",
-      "exZh": "用鍋鏟把鬆餅翻面。"
+      "exZh": "用鍋鏟把鬆餅翻面。",
+      "icon": "icons/w/kitchen/spatula.svg"
     },
     {
       "en": "set the table",
@@ -283,7 +303,8 @@
       "emoji": "🍽️",
       "type": "phrase",
       "ex": "Can you set the table for dinner?",
-      "exZh": "你可以幫忙擺好晚餐的餐具嗎？"
+      "exZh": "你可以幫忙擺好晚餐的餐具嗎？",
+      "icon": "icons/w/kitchen/set-the-table.svg"
     },
     {
       "en": "boil water",
@@ -292,7 +313,8 @@
       "emoji": "♨️",
       "type": "phrase",
       "ex": "First, boil some water.",
-      "exZh": "首先，把水燒開。"
+      "exZh": "首先，把水燒開。",
+      "icon": "icons/w/kitchen/boil-water.svg"
     },
     {
       "en": "fry an egg",
@@ -310,7 +332,8 @@
       "emoji": "🔪",
       "type": "phrase",
       "ex": "Chop up the garlic, please.",
-      "exZh": "請把大蒜切碎。"
+      "exZh": "請把大蒜切碎。",
+      "icon": "icons/w/kitchen/chop-up.svg"
     },
     {
       "en": "pour into",
@@ -328,7 +351,8 @@
       "emoji": "🔌",
       "type": "phrase",
       "ex": "Remember to turn off the stove.",
-      "exZh": "記得關掉爐火。"
+      "exZh": "記得關掉爐火。",
+      "icon": "icons/w/kitchen/turn-off-the-stove.svg"
     },
     {
       "en": "cook dinner",

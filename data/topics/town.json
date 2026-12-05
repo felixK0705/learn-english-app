@@ -49,7 +49,8 @@
       "emoji": "📚",
       "type": "word",
       "ex": "I study at the library after school.",
-      "exZh": "我放學後在圖書館念書。"
+      "exZh": "我放學後在圖書館念書。",
+      "icon": "icons/w/town/library.svg"
     },
     {
       "en": "museum",
@@ -94,7 +95,8 @@
       "emoji": "☕",
       "type": "word",
       "ex": "Let’s meet at the café.",
-      "exZh": "我們在咖啡廳碰面吧。"
+      "exZh": "我們在咖啡廳碰面吧。",
+      "icon": "icons/w/town/caf.svg"
     },
     {
       "en": "bakery",
@@ -103,7 +105,8 @@
       "emoji": "🥖",
       "type": "word",
       "ex": "The bakery smells wonderful in the morning.",
-      "exZh": "麵包店早上聞起來好香。"
+      "exZh": "麵包店早上聞起來好香。",
+      "icon": "icons/w/town/bakery.svg"
     },
     {
       "en": "bookstore",
@@ -112,7 +115,8 @@
       "emoji": "📖",
       "type": "word",
       "ex": "I bought this novel at the bookstore.",
-      "exZh": "我在書店買了這本小說。"
+      "exZh": "我在書店買了這本小說。",
+      "icon": "icons/w/town/bookstore.svg"
     },
     {
       "en": "pharmacy",
@@ -121,7 +125,8 @@
       "emoji": "💊",
       "type": "word",
       "ex": "The pharmacy is open until ten.",
-      "exZh": "藥局營業到十點。"
+      "exZh": "藥局營業到十點。",
+      "icon": "icons/w/town/pharmacy.svg"
     },
     {
       "en": "gas station",
@@ -148,7 +153,8 @@
       "emoji": "🚓",
       "type": "word",
       "ex": "He went to the police station to report it.",
-      "exZh": "他去警察局報案。"
+      "exZh": "他去警察局報案。",
+      "icon": "icons/w/town/police-station.svg"
     },
     {
       "en": "fire station",
@@ -157,7 +163,8 @@
       "emoji": "🚒",
       "type": "word",
       "ex": "The fire station is across from the school.",
-      "exZh": "消防隊在學校對面。"
+      "exZh": "消防隊在學校對面。",
+      "icon": "icons/w/town/fire-station.svg"
     },
     {
       "en": "cinema",
@@ -166,7 +173,8 @@
       "emoji": "🎬",
       "type": "word",
       "ex": "We watched a new movie at the cinema.",
-      "exZh": "我們在電影院看了一部新電影。"
+      "exZh": "我們在電影院看了一部新電影。",
+      "icon": "icons/w/town/cinema.svg"
     },
     {
       "en": "playground",
@@ -211,7 +219,8 @@
       "emoji": "🚶",
       "type": "word",
       "ex": "Please walk on the sidewalk.",
-      "exZh": "請走在人行道上。"
+      "exZh": "請走在人行道上。",
+      "icon": "icons/w/town/sidewalk.svg"
     },
     {
       "en": "night market",
@@ -220,7 +229,8 @@
       "emoji": "🏮",
       "type": "word",
       "ex": "The night market is full of tasty snacks.",
-      "exZh": "夜市裡有好多美味小吃。"
+      "exZh": "夜市裡有好多美味小吃。",
+      "icon": "icons/w/town/night-market.svg"
     },
     {
       "en": "mall",
@@ -229,7 +239,8 @@
       "emoji": "🛍️",
       "type": "word",
       "ex": "She goes to the mall on weekends.",
-      "exZh": "她週末會去購物中心。"
+      "exZh": "她週末會去購物中心。",
+      "icon": "icons/w/town/mall.svg"
     },
     {
       "en": "factory",
@@ -247,7 +258,8 @@
       "emoji": "🧑‍🤝‍🧑",
       "type": "word",
       "ex": "Our neighbor is very friendly.",
-      "exZh": "我們的鄰居非常友善。"
+      "exZh": "我們的鄰居非常友善。",
+      "icon": "icons/w/town/neighbor.svg"
     },
     {
       "en": "tower",
@@ -274,13 +286,14 @@
       "emoji": "🚪",
       "type": "phrase",
       "ex": "She lives next door to us.",
-      "exZh": "她住在我們隔壁。"
+      "exZh": "她住在我們隔壁。",
+      "icon": "icons/w/town/next-door.svg"
     },
     {
       "en": "hang out",
       "kk": "",
       "zh": "閒晃；跟朋友相聚",
-      "emoji": "🤙",
+      "emoji": "🧑‍🤝‍🧑",
       "type": "phrase",
       "ex": "We like to hang out at the mall.",
       "exZh": "我們喜歡在購物中心閒逛。"
@@ -292,7 +305,8 @@
       "emoji": "🌱",
       "type": "phrase",
       "ex": "I grew up in a small town.",
-      "exZh": "我在一個小鎮長大。"
+      "exZh": "我在一個小鎮長大。",
+      "icon": "icons/w/town/grow-up.svg"
     },
     {
       "en": "move to",
@@ -301,7 +315,8 @@
       "emoji": "📦",
       "type": "phrase",
       "ex": "They moved to a new city last year.",
-      "exZh": "他們去年搬到一座新城市。"
+      "exZh": "他們去年搬到一座新城市。",
+      "icon": "icons/w/town/move-to.svg"
     },
     {
       "en": "live in",
@@ -316,7 +331,7 @@
       "en": "go for a walk",
       "kk": "",
       "zh": "去散步",
-      "emoji": "🐕",
+      "emoji": "🚶",
       "type": "phrase",
       "ex": "Let’s go for a walk after dinner.",
       "exZh": "晚餐後我們去散步吧。"

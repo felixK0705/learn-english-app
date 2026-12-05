@@ -22,7 +22,8 @@
       "emoji": "👫",
       "type": "word",
       "ex": "My parents work at a bank.",
-      "exZh": "我的父母在銀行工作。"
+      "exZh": "我的父母在銀行工作。",
+      "icon": "icons/w/family/parent.svg"
     },
     {
       "en": "father",
@@ -31,7 +32,8 @@
       "emoji": "👨",
       "type": "word",
       "ex": "My father cooks on Sundays.",
-      "exZh": "我爸爸星期天會下廚。"
+      "exZh": "我爸爸星期天會下廚。",
+      "icon": "icons/w/family/father.svg"
     },
     {
       "en": "mother",
@@ -40,7 +42,8 @@
       "emoji": "👩",
       "type": "word",
       "ex": "My mother reads me a story.",
-      "exZh": "我媽媽念故事給我聽。"
+      "exZh": "我媽媽念故事給我聽。",
+      "icon": "icons/w/family/mother.svg"
     },
     {
       "en": "dad",
@@ -49,7 +52,8 @@
       "emoji": "🧔",
       "type": "word",
       "ex": "Dad drives me to school.",
-      "exZh": "爸爸開車載我上學。"
+      "exZh": "爸爸開車載我上學。",
+      "icon": "icons/w/family/dad.svg"
     },
     {
       "en": "mom",
@@ -58,7 +62,8 @@
       "emoji": "👩‍🍼",
       "type": "word",
       "ex": "Mom made breakfast for us.",
-      "exZh": "媽媽幫我們做了早餐。"
+      "exZh": "媽媽幫我們做了早餐。",
+      "icon": "icons/w/family/mom.svg"
     },
     {
       "en": "brother",
@@ -67,7 +72,8 @@
       "emoji": "👦",
       "type": "word",
       "ex": "My brother plays baseball.",
-      "exZh": "我哥哥打棒球。"
+      "exZh": "我哥哥打棒球。",
+      "icon": "icons/w/family/brother.svg"
     },
     {
       "en": "sister",
@@ -76,7 +82,8 @@
       "emoji": "👧",
       "type": "word",
       "ex": "My sister is ten years old.",
-      "exZh": "我妹妹十歲。"
+      "exZh": "我妹妹十歲。",
+      "icon": "icons/w/family/sister.svg"
     },
     {
       "en": "grandfather",
@@ -100,10 +107,11 @@
       "en": "uncle",
       "kk": "ˋʌŋkl̩",
       "zh": "叔叔；舅舅；伯父",
-      "emoji": "🧑‍🦱",
+      "emoji": "👨‍🦱",
       "type": "word",
       "ex": "My uncle lives in Kaohsiung.",
-      "exZh": "我叔叔住在高雄。"
+      "exZh": "我叔叔住在高雄。",
+      "icon": "icons/w/family/uncle.svg"
     },
     {
       "en": "aunt",
@@ -130,7 +138,8 @@
       "emoji": "👦",
       "type": "word",
       "ex": "Their son is two years old.",
-      "exZh": "他們的兒子兩歲。"
+      "exZh": "他們的兒子兩歲。",
+      "icon": "icons/w/family/son.svg"
     },
     {
       "en": "daughter",
@@ -139,7 +148,8 @@
       "emoji": "👧",
       "type": "word",
       "ex": "She has one daughter.",
-      "exZh": "她有一個女兒。"
+      "exZh": "她有一個女兒。",
+      "icon": "icons/w/family/daughter.svg"
     },
     {
       "en": "husband",
@@ -175,7 +185,8 @@
       "emoji": "👯",
       "type": "word",
       "ex": "My twin sister looks like me.",
-      "exZh": "我的雙胞胎妹妹長得像我。"
+      "exZh": "我的雙胞胎妹妹長得像我。",
+      "icon": "icons/w/family/twin.svg"
     },
     {
       "en": "relative",
@@ -184,7 +195,8 @@
       "emoji": "👥",
       "type": "word",
       "ex": "Many relatives visit us at New Year.",
-      "exZh": "許多親戚在新年來看我們。"
+      "exZh": "許多親戚在新年來看我們。",
+      "icon": "icons/w/family/relative.svg"
     },
     {
       "en": "only child",
@@ -193,7 +205,8 @@
       "emoji": "🧍",
       "type": "phrase",
       "ex": "I am an only child.",
-      "exZh": "我是獨生子（女）。"
+      "exZh": "我是獨生子（女）。",
+      "icon": "icons/w/family/only-child.svg"
     },
     {
       "en": "married",
@@ -211,7 +224,8 @@
       "emoji": "📷",
       "type": "word",
       "ex": "This photo is from our trip.",
-      "exZh": "這張照片是我們旅行時拍的。"
+      "exZh": "這張照片是我們旅行時拍的。",
+      "icon": "icons/w/family/photo.svg"
     },
     {
       "en": "home",
@@ -244,7 +258,7 @@
       "en": "take care of",
       "kk": "",
       "zh": "照顧",
-      "emoji": "🤲",
+      "emoji": "👩‍🍼",
       "type": "phrase",
       "ex": "I take care of my little brother.",
       "exZh": "我照顧我的弟弟。"
@@ -256,7 +270,8 @@
       "emoji": "🪞",
       "type": "phrase",
       "ex": "You look like your mother.",
-      "exZh": "你長得很像你媽媽。"
+      "exZh": "你長得很像你媽媽。",
+      "icon": "icons/w/family/look-like.svg"
     },
     {
       "en": "grow up",
@@ -265,7 +280,8 @@
       "emoji": "🌱",
       "type": "phrase",
       "ex": "I want to be a nurse when I grow up.",
-      "exZh": "我長大後想當護士。"
+      "exZh": "我長大後想當護士。",
+      "icon": "icons/w/family/grow-up.svg"
     },
     {
       "en": "get along with",
@@ -283,7 +299,8 @@
       "emoji": "🎂",
       "type": "phrase",
       "ex": "I was born in Taipei.",
-      "exZh": "我在台北出生。"
+      "exZh": "我在台北出生。",
+      "icon": "icons/w/family/be-born.svg"
     },
     {
       "en": "live with",
@@ -292,7 +309,8 @@
       "emoji": "🏘️",
       "type": "phrase",
       "ex": "I live with my grandparents.",
-      "exZh": "我和祖父母住在一起。"
+      "exZh": "我和祖父母住在一起。",
+      "icon": "icons/w/family/live-with.svg"
     },
     {
       "en": "family tree",
@@ -301,7 +319,8 @@
       "emoji": "🌳",
       "type": "phrase",
       "ex": "We drew a family tree in class.",
-      "exZh": "我們在課堂上畫了一張家族樹。"
+      "exZh": "我們在課堂上畫了一張家族樹。",
+      "icon": "icons/w/family/family-tree.svg"
     },
     {
       "en": "big sister",
@@ -310,7 +329,8 @@
       "emoji": "🙋‍♀️",
       "type": "phrase",
       "ex": "My big sister helps me with homework.",
-      "exZh": "我姊姊幫我寫功課。"
+      "exZh": "我姊姊幫我寫功課。",
+      "icon": "icons/w/family/big-sister.svg"
     }
   ],
   "sentences": [

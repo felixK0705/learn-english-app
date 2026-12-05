@@ -67,7 +67,8 @@
       "emoji": "🥬",
       "type": "word",
       "ex": "Cabbage is cheap in winter.",
-      "exZh": "高麗菜在冬天很便宜。"
+      "exZh": "高麗菜在冬天很便宜。",
+      "icon": "icons/w/vegetables/cabbage.svg"
     },
     {
       "en": "spinach",
@@ -76,7 +77,8 @@
       "emoji": "🌿",
       "type": "word",
       "ex": "Popeye eats spinach to get strong.",
-      "exZh": "大力水手吃菠菜變強壯。"
+      "exZh": "大力水手吃菠菜變強壯。",
+      "icon": "icons/w/vegetables/spinach.svg"
     },
     {
       "en": "broccoli",
@@ -130,7 +132,8 @@
       "emoji": "🍄",
       "type": "word",
       "ex": "We added mushrooms to the soup.",
-      "exZh": "我們在湯裡加了香菇。"
+      "exZh": "我們在湯裡加了香菇。",
+      "icon": "icons/w/vegetables/mushroom.svg"
     },
     {
       "en": "pumpkin",
@@ -139,7 +142,8 @@
       "emoji": "🎃",
       "type": "word",
       "ex": "Pumpkin soup is warm and sweet.",
-      "exZh": "南瓜湯溫暖又香甜。"
+      "exZh": "南瓜湯溫暖又香甜。",
+      "icon": "icons/w/vegetables/pumpkin.svg"
     },
     {
       "en": "sweet potato",
@@ -166,7 +170,8 @@
       "emoji": "🌱",
       "type": "word",
       "ex": "Bean sprouts are good in fried noodles.",
-      "exZh": "豆芽菜放在炒麵裡很好吃。"
+      "exZh": "豆芽菜放在炒麵裡很好吃。",
+      "icon": "icons/w/vegetables/bean-sprouts.svg"
     },
     {
       "en": "bamboo shoot",
@@ -175,7 +180,8 @@
       "emoji": "🎋",
       "type": "word",
       "ex": "Bamboo shoots are fresh in spring.",
-      "exZh": "竹筍在春天最新鮮。"
+      "exZh": "竹筍在春天最新鮮。",
+      "icon": "icons/w/vegetables/bamboo-shoot.svg"
     },
     {
       "en": "harvest",
@@ -193,7 +199,8 @@
       "emoji": "🍙",
       "type": "word",
       "ex": "Rice balls are wrapped in seaweed.",
-      "exZh": "飯糰是用海苔包起來的。"
+      "exZh": "飯糰是用海苔包起來的。",
+      "icon": "icons/w/vegetables/seaweed.svg"
     },
     {
       "en": "bean",
@@ -220,13 +227,14 @@
       "emoji": "🥗",
       "type": "word",
       "ex": "Eat more vegetables every day.",
-      "exZh": "每天多吃蔬菜。"
+      "exZh": "每天多吃蔬菜。",
+      "icon": "icons/w/vegetables/vegetable.svg"
     },
     {
       "en": "herb",
       "kk": "ɝb",
       "zh": "香草；香料植物",
-      "emoji": "🪴",
+      "emoji": "🌿",
       "type": "word",
       "ex": "Basil is a common herb in Taiwanese cooking.",
       "exZh": "九層塔是台灣料理中常見的香草。"
@@ -244,7 +252,7 @@
       "en": "lettuce",
       "kk": "ˋlɛtɪs",
       "zh": "萵苣；生菜",
-      "emoji": "🥗",
+      "emoji": "🥬",
       "type": "word",
       "ex": "Put some lettuce in the sandwich.",
       "exZh": "在三明治裡放一些生菜。"
@@ -256,7 +264,8 @@
       "emoji": "🌿",
       "type": "word",
       "ex": "Sprinkle green onion on the noodles.",
-      "exZh": "在麵上撒一些蔥花。"
+      "exZh": "在麵上撒一些蔥花。",
+      "icon": "icons/w/vegetables/green-onion.svg"
     },
     {
       "en": "radish",
@@ -265,7 +274,8 @@
       "emoji": "⚪",
       "type": "word",
       "ex": "Radish soup is good for the cold weather.",
-      "exZh": "蘿蔔湯很適合冷天喝。"
+      "exZh": "蘿蔔湯很適合冷天喝。",
+      "icon": "icons/w/vegetables/radish.svg"
     },
     {
       "en": "wash the vegetables",
@@ -274,7 +284,8 @@
       "emoji": "🚰",
       "type": "phrase",
       "ex": "Please wash the vegetables first.",
-      "exZh": "請先把菜洗乾淨。"
+      "exZh": "請先把菜洗乾淨。",
+      "icon": "icons/w/vegetables/wash-the-vegetables.svg"
     },
     {
       "en": "eat your greens",
@@ -283,7 +294,8 @@
       "emoji": "🥬",
       "type": "phrase",
       "ex": "Eat your greens if you want to grow tall.",
-      "exZh": "想長高就要多吃青菜。"
+      "exZh": "想長高就要多吃青菜。",
+      "icon": "icons/w/vegetables/eat-your-greens.svg"
     },
     {
       "en": "a head of cabbage",
@@ -292,7 +304,8 @@
       "emoji": "🥬",
       "type": "phrase",
       "ex": "Mom bought a head of cabbage.",
-      "exZh": "媽媽買了一顆高麗菜。"
+      "exZh": "媽媽買了一顆高麗菜。",
+      "icon": "icons/w/vegetables/a-head-of-cabbage.svg"
     },
     {
       "en": "a clove of garlic",
@@ -301,7 +314,8 @@
       "emoji": "🧄",
       "type": "phrase",
       "ex": "Add a clove of garlic to the pan.",
-      "exZh": "在鍋裡加一瓣蒜頭。"
+      "exZh": "在鍋裡加一瓣蒜頭。",
+      "icon": "icons/w/vegetables/a-clove-of-garlic.svg"
     },
     {
       "en": "pick out",

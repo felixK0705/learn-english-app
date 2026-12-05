@@ -13,7 +13,8 @@
       "emoji": "🎯",
       "type": "word",
       "ex": "My hobby is collecting coins.",
-      "exZh": "我的嗜好是收集硬幣。"
+      "exZh": "我的嗜好是收集硬幣。",
+      "icon": "icons/w/hobbies/hobby.svg"
     },
     {
       "en": "collection",
@@ -22,7 +23,8 @@
       "emoji": "🗃️",
       "type": "word",
       "ex": "He has a big stamp collection.",
-      "exZh": "他有很多郵票收藏。"
+      "exZh": "他有很多郵票收藏。",
+      "icon": "icons/w/hobbies/collection.svg"
     },
     {
       "en": "reading",
@@ -49,7 +51,8 @@
       "emoji": "🎲",
       "type": "word",
       "ex": "We play a board game on rainy days.",
-      "exZh": "下雨天我們玩桌遊。"
+      "exZh": "下雨天我們玩桌遊。",
+      "icon": "icons/w/hobbies/board-game.svg"
     },
     {
       "en": "camera",
@@ -94,7 +97,8 @@
       "emoji": "📒",
       "type": "word",
       "ex": "She always carries a sketchbook.",
-      "exZh": "她總是帶著素描本。"
+      "exZh": "她總是帶著素描本。",
+      "icon": "icons/w/hobbies/sketchbook.svg"
     },
     {
       "en": "knitting",
@@ -103,7 +107,8 @@
       "emoji": "🧶",
       "type": "word",
       "ex": "Grandma enjoys knitting scarves.",
-      "exZh": "奶奶喜歡織圍巾。"
+      "exZh": "奶奶喜歡織圍巾。",
+      "icon": "icons/w/hobbies/knitting.svg"
     },
     {
       "en": "sewing",
@@ -121,7 +126,8 @@
       "emoji": "🦢",
       "type": "word",
       "ex": "He made a crane with origami.",
-      "exZh": "他用摺紙做了一隻鶴。"
+      "exZh": "他用摺紙做了一隻鶴。",
+      "icon": "icons/w/hobbies/origami.svg"
     },
     {
       "en": "craft",
@@ -130,7 +136,8 @@
       "emoji": "✂",
       "type": "word",
       "ex": "We made crafts for the school fair.",
-      "exZh": "我們為園遊會做了手工藝品。"
+      "exZh": "我們為園遊會做了手工藝品。",
+      "icon": "icons/w/hobbies/craft.svg"
     },
     {
       "en": "cooking",
@@ -148,7 +155,8 @@
       "emoji": "🍪",
       "type": "word",
       "ex": "Baking cookies makes the house smell sweet.",
-      "exZh": "烤餅乾讓家裡充滿甜香。"
+      "exZh": "烤餅乾讓家裡充滿甜香。",
+      "icon": "icons/w/hobbies/baking.svg"
     },
     {
       "en": "gardening",
@@ -157,7 +165,8 @@
       "emoji": "🌱",
       "type": "word",
       "ex": "Gardening is relaxing.",
-      "exZh": "園藝讓人放鬆。"
+      "exZh": "園藝讓人放鬆。",
+      "icon": "icons/w/hobbies/gardening.svg"
     },
     {
       "en": "fishing",
@@ -184,7 +193,8 @@
       "emoji": "🥾",
       "type": "word",
       "ex": "We enjoy hiking in the mountains.",
-      "exZh": "我們喜歡在山裡健行。"
+      "exZh": "我們喜歡在山裡健行。",
+      "icon": "icons/w/hobbies/hiking.svg"
     },
     {
       "en": "dancing",
@@ -202,7 +212,8 @@
       "emoji": "🎤",
       "type": "word",
       "ex": "Singing helps me relax.",
-      "exZh": "唱歌能讓我放鬆。"
+      "exZh": "唱歌能讓我放鬆。",
+      "icon": "icons/w/hobbies/singing.svg"
     },
     {
       "en": "magic trick",
@@ -211,7 +222,8 @@
       "emoji": "🪄",
       "type": "word",
       "ex": "He showed us a magic trick.",
-      "exZh": "他表演了一個魔術給我們看。"
+      "exZh": "他表演了一個魔術給我們看。",
+      "icon": "icons/w/hobbies/magic-trick.svg"
     },
     {
       "en": "chess",
@@ -229,7 +241,8 @@
       "emoji": "💬",
       "type": "word",
       "ex": "I read a comic book every night.",
-      "exZh": "我每晚讀一本漫畫書。"
+      "exZh": "我每晚讀一本漫畫書。",
+      "icon": "icons/w/hobbies/comic-book.svg"
     },
     {
       "en": "novel",
@@ -265,7 +278,8 @@
       "emoji": "✏️",
       "type": "word",
       "ex": "Drawing is my favorite hobby.",
-      "exZh": "畫畫是我最喜歡的嗜好。"
+      "exZh": "畫畫是我最喜歡的嗜好。",
+      "icon": "icons/w/hobbies/drawing.svg"
     },
     {
       "en": "telescope",
@@ -283,7 +297,8 @@
       "emoji": "📔",
       "type": "word",
       "ex": "I write in my diary every day.",
-      "exZh": "我每天寫日記。"
+      "exZh": "我每天寫日記。",
+      "icon": "icons/w/hobbies/diary.svg"
     },
     {
       "en": "album",
@@ -292,7 +307,8 @@
       "emoji": "📔",
       "type": "word",
       "ex": "She keeps all her photos in an album.",
-      "exZh": "她把所有照片放在相簿裡。"
+      "exZh": "她把所有照片放在相簿裡。",
+      "icon": "icons/w/hobbies/album.svg"
     },
     {
       "en": "yarn",
@@ -310,7 +326,8 @@
       "emoji": "🤳",
       "type": "phrase",
       "ex": "I like to take photos of flowers.",
-      "exZh": "我喜歡拍花的照片。"
+      "exZh": "我喜歡拍花的照片。",
+      "icon": "icons/w/hobbies/take-photos.svg"
     },
     {
       "en": "go fishing",
@@ -319,7 +336,8 @@
       "emoji": "🐟",
       "type": "phrase",
       "ex": "We go fishing every summer.",
-      "exZh": "我們每年夏天都去釣魚。"
+      "exZh": "我們每年夏天都去釣魚。",
+      "icon": "icons/w/hobbies/go-fishing.svg"
     },
     {
       "en": "collect stamps",
@@ -328,7 +346,8 @@
       "emoji": "📬",
       "type": "phrase",
       "ex": "He loves to collect stamps.",
-      "exZh": "他熱愛收集郵票。"
+      "exZh": "他熱愛收集郵票。",
+      "icon": "icons/w/hobbies/collect-stamps.svg"
     },
     {
       "en": "be into",
@@ -346,7 +365,8 @@
       "emoji": "🕰️",
       "type": "phrase",
       "ex": "In my free time, I read novels.",
-      "exZh": "空閒時間我會讀小說。"
+      "exZh": "空閒時間我會讀小說。",
+      "icon": "icons/w/hobbies/in-my-free-time.svg"
     },
     {
       "en": "do a puzzle",
@@ -355,7 +375,8 @@
       "emoji": "🔲",
       "type": "phrase",
       "ex": "Let's do a puzzle together.",
-      "exZh": "我們一起拼拼圖吧。"
+      "exZh": "我們一起拼拼圖吧。",
+      "icon": "icons/w/hobbies/do-a-puzzle.svg"
     },
     {
       "en": "keep a diary",
@@ -364,7 +385,8 @@
       "emoji": "✒️",
       "type": "phrase",
       "ex": "I keep a diary in English.",
-      "exZh": "我用英文寫日記。"
+      "exZh": "我用英文寫日記。",
+      "icon": "icons/w/hobbies/keep-a-diary.svg"
     }
   ],
   "sentences": [

@@ -13,7 +13,8 @@
       "emoji": "📘",
       "type": "word",
       "ex": "My favorite subject is science.",
-      "exZh": "我最喜歡的科目是自然科學。"
+      "exZh": "我最喜歡的科目是自然科學。",
+      "icon": "icons/w/subjects/subject.svg"
     },
     {
       "en": "math",
@@ -22,7 +23,8 @@
       "emoji": "➗",
       "type": "word",
       "ex": "We have math at nine o'clock.",
-      "exZh": "我們九點上數學課。"
+      "exZh": "我們九點上數學課。",
+      "icon": "icons/w/subjects/math.svg"
     },
     {
       "en": "science",
@@ -94,7 +96,8 @@
       "emoji": "🧑‍🤝‍🧑",
       "type": "word",
       "ex": "Social studies teaches us about cultures.",
-      "exZh": "社會課教我們認識各種文化。"
+      "exZh": "社會課教我們認識各種文化。",
+      "icon": "icons/w/subjects/social-studies.svg"
     },
     {
       "en": "homework",
@@ -112,7 +115,8 @@
       "emoji": "📋",
       "type": "word",
       "ex": "We have a spelling test tomorrow.",
-      "exZh": "我們明天有拼字測驗。"
+      "exZh": "我們明天有拼字測驗。",
+      "icon": "icons/w/subjects/test.svg"
     },
     {
       "en": "exam",
@@ -121,7 +125,8 @@
       "emoji": "📃",
       "type": "word",
       "ex": "The final exam is next week.",
-      "exZh": "期末考在下週。"
+      "exZh": "期末考在下週。",
+      "icon": "icons/w/subjects/exam.svg"
     },
     {
       "en": "quiz",
@@ -130,7 +135,8 @@
       "emoji": "❓",
       "type": "word",
       "ex": "Today we had a short quiz.",
-      "exZh": "今天我們有一個小考。"
+      "exZh": "今天我們有一個小考。",
+      "icon": "icons/w/subjects/quiz.svg"
     },
     {
       "en": "grade",
@@ -148,7 +154,8 @@
       "emoji": "🗓️",
       "type": "word",
       "ex": "Check your class schedule.",
-      "exZh": "看一下你的課表。"
+      "exZh": "看一下你的課表。",
+      "icon": "icons/w/subjects/schedule.svg"
     },
     {
       "en": "lesson",
@@ -166,7 +173,8 @@
       "emoji": "⏸️",
       "type": "word",
       "ex": "We play outside at recess.",
-      "exZh": "下課時間我們在外面玩。"
+      "exZh": "下課時間我們在外面玩。",
+      "icon": "icons/w/subjects/recess.svg"
     },
     {
       "en": "cafeteria",
@@ -175,7 +183,8 @@
       "emoji": "🍱",
       "type": "word",
       "ex": "Lunch is served in the cafeteria.",
-      "exZh": "午餐在學生餐廳供應。"
+      "exZh": "午餐在學生餐廳供應。",
+      "icon": "icons/w/subjects/cafeteria.svg"
     },
     {
       "en": "library",
@@ -193,7 +202,8 @@
       "emoji": "🧓",
       "type": "word",
       "ex": "The principal gave a short speech.",
-      "exZh": "校長發表了簡短的演說。"
+      "exZh": "校長發表了簡短的演說。",
+      "icon": "icons/w/subjects/principal.svg"
     },
     {
       "en": "uniform",
@@ -211,7 +221,8 @@
       "emoji": "🏟️",
       "type": "word",
       "ex": "The gym is big and bright.",
-      "exZh": "體育館又大又明亮。"
+      "exZh": "體育館又大又明亮。",
+      "icon": "icons/w/subjects/gym.svg"
     },
     {
       "en": "bell",
@@ -229,7 +240,8 @@
       "emoji": "🚪",
       "type": "word",
       "ex": "Don't run in the hallway.",
-      "exZh": "不要在走廊上奔跑。"
+      "exZh": "不要在走廊上奔跑。",
+      "icon": "icons/w/subjects/hallway.svg"
     },
     {
       "en": "dictionary",
@@ -238,7 +250,8 @@
       "emoji": "📖",
       "type": "word",
       "ex": "I use a dictionary to check words.",
-      "exZh": "我用字典查單字。"
+      "exZh": "我用字典查單字。",
+      "icon": "icons/w/subjects/dictionary.svg"
     },
     {
       "en": "report card",
@@ -247,7 +260,8 @@
       "emoji": "🧾",
       "type": "word",
       "ex": "My report card came home today.",
-      "exZh": "我的成績單今天拿回家了。"
+      "exZh": "我的成績單今天拿回家了。",
+      "icon": "icons/w/subjects/report-card.svg"
     },
     {
       "en": "semester",
@@ -265,7 +279,8 @@
       "emoji": "♟️",
       "type": "word",
       "ex": "I joined the chess club.",
-      "exZh": "我參加了西洋棋社。"
+      "exZh": "我參加了西洋棋社。",
+      "icon": "icons/w/subjects/club.svg"
     },
     {
       "en": "assembly",
@@ -274,7 +289,8 @@
       "emoji": "🎤",
       "type": "word",
       "ex": "We have an assembly every Monday.",
-      "exZh": "我們每週一有朝會。"
+      "exZh": "我們每週一有朝會。",
+      "icon": "icons/w/subjects/assembly.svg"
     },
     {
       "en": "take a test",
@@ -283,7 +299,8 @@
       "emoji": "✍️",
       "type": "phrase",
       "ex": "We take a test after each unit.",
-      "exZh": "每個單元後我們都會考試。"
+      "exZh": "每個單元後我們都會考試。",
+      "icon": "icons/w/subjects/take-a-test.svg"
     },
     {
       "en": "do homework",
@@ -292,7 +309,8 @@
       "emoji": "✏️",
       "type": "phrase",
       "ex": "I do my homework at the kitchen table.",
-      "exZh": "我在廚房的桌子上寫作業。"
+      "exZh": "我在廚房的桌子上寫作業。",
+      "icon": "icons/w/subjects/do-homework.svg"
     },
     {
       "en": "pass the exam",
@@ -301,7 +319,8 @@
       "emoji": "✅",
       "type": "phrase",
       "ex": "She studied hard to pass the exam.",
-      "exZh": "她用功讀書才通過考試。"
+      "exZh": "她用功讀書才通過考試。",
+      "icon": "icons/w/subjects/pass-the-exam.svg"
     },
     {
       "en": "get good grades",
@@ -310,7 +329,8 @@
       "emoji": "🌟",
       "type": "phrase",
       "ex": "He gets good grades in every subject.",
-      "exZh": "他每一科都拿到好成績。"
+      "exZh": "他每一科都拿到好成績。",
+      "icon": "icons/w/subjects/get-good-grades.svg"
     },
     {
       "en": "be late for school",
@@ -319,7 +339,8 @@
       "emoji": "⏰",
       "type": "phrase",
       "ex": "I was late for school this morning.",
-      "exZh": "我今天早上上學遲到了。"
+      "exZh": "我今天早上上學遲到了。",
+      "icon": "icons/w/subjects/be-late-for-school.svg"
     },
     {
       "en": "go on a field trip",
@@ -328,7 +349,8 @@
       "emoji": "🚌",
       "type": "phrase",
       "ex": "Our class goes on a field trip next week.",
-      "exZh": "我們班下週要去校外教學。"
+      "exZh": "我們班下週要去校外教學。",
+      "icon": "icons/w/subjects/go-on-a-field-trip.svg"
     },
     {
       "en": "study for",
@@ -337,7 +359,8 @@
       "emoji": "🧠",
       "type": "phrase",
       "ex": "I need to study for the math test.",
-      "exZh": "我需要準備數學考試。"
+      "exZh": "我需要準備數學考試。",
+      "icon": "icons/w/subjects/study-for.svg"
     }
   ],
   "sentences": [

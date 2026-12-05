@@ -40,7 +40,8 @@
       "emoji": "📐",
       "type": "word",
       "ex": "The shop is on that corner.",
-      "exZh": "那間店就在那個轉角。"
+      "exZh": "那間店就在那個轉角。",
+      "icon": "icons/w/directions/corner.svg"
     },
     {
       "en": "intersection",
@@ -49,7 +50,8 @@
       "emoji": "🔀",
       "type": "word",
       "ex": "Turn left at the intersection.",
-      "exZh": "在十字路口左轉。"
+      "exZh": "在十字路口左轉。",
+      "icon": "icons/w/directions/intersection.svg"
     },
     {
       "en": "block",
@@ -58,7 +60,8 @@
       "emoji": "🏘️",
       "type": "word",
       "ex": "It’s three blocks from here.",
-      "exZh": "從這裡過去有三個街區。"
+      "exZh": "從這裡過去有三個街區。",
+      "icon": "icons/w/directions/block.svg"
     },
     {
       "en": "crosswalk",
@@ -67,7 +70,8 @@
       "emoji": "🚸",
       "type": "word",
       "ex": "Use the crosswalk to cross the road.",
-      "exZh": "請走斑馬線過馬路。"
+      "exZh": "請走斑馬線過馬路。",
+      "icon": "icons/w/directions/crosswalk.svg"
     },
     {
       "en": "street",
@@ -76,7 +80,8 @@
       "emoji": "🛣️",
       "type": "word",
       "ex": "Which street is the hotel on?",
-      "exZh": "飯店在哪一條街上？"
+      "exZh": "飯店在哪一條街上？",
+      "icon": "icons/w/directions/street.svg"
     },
     {
       "en": "stop sign",
@@ -112,7 +117,8 @@
       "emoji": "🪧",
       "type": "word",
       "ex": "Follow the signs to the exit.",
-      "exZh": "跟著標誌走到出口。"
+      "exZh": "跟著標誌走到出口。",
+      "icon": "icons/w/directions/sign.svg"
     },
     {
       "en": "landmark",
@@ -121,7 +127,8 @@
       "emoji": "🏰",
       "type": "word",
       "ex": "The old castle is a famous landmark.",
-      "exZh": "那座古堡是有名的地標。"
+      "exZh": "那座古堡是有名的地標。",
+      "icon": "icons/w/directions/landmark.svg"
     },
     {
       "en": "north",
@@ -130,7 +137,8 @@
       "emoji": "🔼",
       "type": "word",
       "ex": "The station is north of the park.",
-      "exZh": "車站在公園的北邊。"
+      "exZh": "車站在公園的北邊。",
+      "icon": "icons/w/directions/north.svg"
     },
     {
       "en": "south",
@@ -139,7 +147,8 @@
       "emoji": "🔽",
       "type": "word",
       "ex": "We drove south along the coast.",
-      "exZh": "我們沿著海岸往南開。"
+      "exZh": "我們沿著海岸往南開。",
+      "icon": "icons/w/directions/south.svg"
     },
     {
       "en": "east",
@@ -148,7 +157,8 @@
       "emoji": "▶️",
       "type": "word",
       "ex": "The sun rises in the east.",
-      "exZh": "太陽從東方升起。"
+      "exZh": "太陽從東方升起。",
+      "icon": "icons/w/directions/east.svg"
     },
     {
       "en": "west",
@@ -157,7 +167,8 @@
       "emoji": "◀️",
       "type": "word",
       "ex": "The beach is on the west side.",
-      "exZh": "海灘在西邊。"
+      "exZh": "海灘在西邊。",
+      "icon": "icons/w/directions/west.svg"
     },
     {
       "en": "distance",
@@ -166,7 +177,8 @@
       "emoji": "📏",
       "type": "word",
       "ex": "What is the distance to the airport?",
-      "exZh": "到機場的距離有多遠？"
+      "exZh": "到機場的距離有多遠？",
+      "icon": "icons/w/directions/distance.svg"
     },
     {
       "en": "far",
@@ -175,7 +187,8 @@
       "emoji": "🔭",
       "type": "word",
       "ex": "Is the museum far from here?",
-      "exZh": "博物館離這裡遠嗎？"
+      "exZh": "博物館離這裡遠嗎？",
+      "icon": "icons/w/directions/far.svg"
     },
     {
       "en": "near",
@@ -184,7 +197,8 @@
       "emoji": "🤏",
       "type": "word",
       "ex": "Is there a bus stop near here?",
-      "exZh": "這附近有公車站嗎？"
+      "exZh": "這附近有公車站嗎？",
+      "icon": "icons/w/directions/near.svg"
     },
     {
       "en": "opposite",
@@ -193,7 +207,8 @@
       "emoji": "🔄",
       "type": "word",
       "ex": "The café is opposite the library.",
-      "exZh": "咖啡廳在圖書館對面。"
+      "exZh": "咖啡廳在圖書館對面。",
+      "icon": "icons/w/directions/opposite.svg"
     },
     {
       "en": "across",
@@ -202,7 +217,8 @@
       "emoji": "↔️",
       "type": "word",
       "ex": "The park is across the street.",
-      "exZh": "公園就在街的對面。"
+      "exZh": "公園就在街的對面。",
+      "icon": "icons/w/directions/across.svg"
     },
     {
       "en": "behind",
@@ -211,7 +227,8 @@
       "emoji": "🔙",
       "type": "word",
       "ex": "The parking lot is behind the building.",
-      "exZh": "停車場在大樓後面。"
+      "exZh": "停車場在大樓後面。",
+      "icon": "icons/w/directions/behind.svg"
     },
     {
       "en": "between",
@@ -220,7 +237,8 @@
       "emoji": "🥪",
       "type": "word",
       "ex": "The bakery is between two banks.",
-      "exZh": "麵包店在兩間銀行之間。"
+      "exZh": "麵包店在兩間銀行之間。",
+      "icon": "icons/w/directions/between.svg"
     },
     {
       "en": "beside",
@@ -229,7 +247,8 @@
       "emoji": "🧍",
       "type": "word",
       "ex": "The bus stop is beside the school.",
-      "exZh": "公車站就在學校旁邊。"
+      "exZh": "公車站就在學校旁邊。",
+      "icon": "icons/w/directions/beside.svg"
     },
     {
       "en": "address",
@@ -238,7 +257,8 @@
       "emoji": "🏠",
       "type": "word",
       "ex": "Could you write down the address?",
-      "exZh": "你可以把地址寫下來嗎？"
+      "exZh": "你可以把地址寫下來嗎？",
+      "icon": "icons/w/directions/address.svg"
     },
     {
       "en": "GPS",
@@ -247,7 +267,8 @@
       "emoji": "📡",
       "type": "word",
       "ex": "I use GPS to find the way.",
-      "exZh": "我用衛星導航找路。"
+      "exZh": "我用衛星導航找路。",
+      "icon": "icons/w/directions/gps.svg"
     },
     {
       "en": "entrance",
@@ -256,7 +277,8 @@
       "emoji": "🚪",
       "type": "word",
       "ex": "Meet me at the main entrance.",
-      "exZh": "在大門入口跟我碰面。"
+      "exZh": "在大門入口跟我碰面。",
+      "icon": "icons/w/directions/entrance.svg"
     },
     {
       "en": "exit",
@@ -265,7 +287,8 @@
       "emoji": "🏃",
       "type": "word",
       "ex": "Take exit three to the street.",
-      "exZh": "從三號出口出去就是街上。"
+      "exZh": "從三號出口出去就是街上。",
+      "icon": "icons/w/directions/exit.svg"
     },
     {
       "en": "turn left",
@@ -274,7 +297,8 @@
       "emoji": "👈",
       "type": "phrase",
       "ex": "Turn left at the second light.",
-      "exZh": "在第二個紅綠燈左轉。"
+      "exZh": "在第二個紅綠燈左轉。",
+      "icon": "icons/w/directions/turn-left.svg"
     },
     {
       "en": "turn right",
@@ -283,7 +307,8 @@
       "emoji": "👉",
       "type": "phrase",
       "ex": "Turn right after the bank.",
-      "exZh": "過了銀行後右轉。"
+      "exZh": "過了銀行後右轉。",
+      "icon": "icons/w/directions/turn-right.svg"
     },
     {
       "en": "go straight",
@@ -292,7 +317,8 @@
       "emoji": "⏫",
       "type": "phrase",
       "ex": "Go straight and you’ll see it.",
-      "exZh": "直走就會看到了。"
+      "exZh": "直走就會看到了。",
+      "icon": "icons/w/directions/go-straight.svg"
     },
     {
       "en": "next to",
@@ -301,7 +327,8 @@
       "emoji": "🔗",
       "type": "phrase",
       "ex": "The post office is next to the bank.",
-      "exZh": "郵局緊鄰著銀行。"
+      "exZh": "郵局緊鄰著銀行。",
+      "icon": "icons/w/directions/next-to.svg"
     },
     {
       "en": "in front of",
@@ -310,7 +337,8 @@
       "emoji": "👆",
       "type": "phrase",
       "ex": "Wait in front of the station.",
-      "exZh": "在車站前面等我。"
+      "exZh": "在車站前面等我。",
+      "icon": "icons/w/directions/in-front-of.svg"
     },
     {
       "en": "cross the street",
@@ -319,7 +347,8 @@
       "emoji": "🚶‍♀️",
       "type": "phrase",
       "ex": "Look both ways before you cross the street.",
-      "exZh": "過馬路前要先看兩邊。"
+      "exZh": "過馬路前要先看兩邊。",
+      "icon": "icons/w/directions/cross-the-street.svg"
     },
     {
       "en": "get lost",
@@ -328,7 +357,8 @@
       "emoji": "❓",
       "type": "phrase",
       "ex": "I think we got lost.",
-      "exZh": "我想我們迷路了。"
+      "exZh": "我想我們迷路了。",
+      "icon": "icons/w/directions/get-lost.svg"
     },
     {
       "en": "around the corner",
@@ -337,7 +367,8 @@
       "emoji": "🔃",
       "type": "phrase",
       "ex": "The pharmacy is just around the corner.",
-      "exZh": "藥局就在轉角那裡。"
+      "exZh": "藥局就在轉角那裡。",
+      "icon": "icons/w/directions/around-the-corner.svg"
     }
   ],
   "sentences": [
