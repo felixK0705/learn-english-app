@@ -58,7 +58,8 @@
       "emoji": "💌",
       "type": "word",
       "ex": "Everyone signed the birthday card.",
-      "exZh": "每個人都在生日卡片上簽名。"
+      "exZh": "每個人都在生日卡片上簽名。",
+      "icon": "icons/w/party/card.svg"
     },
     {
       "en": "invitation",
@@ -67,7 +68,8 @@
       "emoji": "✉️",
       "type": "word",
       "ex": "I got an invitation to her party.",
-      "exZh": "我收到她派對的邀請函。"
+      "exZh": "我收到她派對的邀請函。",
+      "icon": "icons/w/party/invitation.svg"
     },
     {
       "en": "party hat",
@@ -76,7 +78,8 @@
       "emoji": "🥳",
       "type": "word",
       "ex": "Everyone wore a funny party hat.",
-      "exZh": "每個人都戴著好笑的派對帽。"
+      "exZh": "每個人都戴著好笑的派對帽。",
+      "icon": "icons/w/party/party-hat.svg"
     },
     {
       "en": "confetti",
@@ -103,7 +106,8 @@
       "emoji": "🚩",
       "type": "word",
       "ex": "The banner says Happy Birthday.",
-      "exZh": "橫幅上寫著生日快樂。"
+      "exZh": "橫幅上寫著生日快樂。",
+      "icon": "icons/w/party/banner.svg"
     },
     {
       "en": "snack",
@@ -166,7 +170,8 @@
       "emoji": "🧑‍🤝‍🧑",
       "type": "word",
       "ex": "Twelve guests came to the party.",
-      "exZh": "有十二位客人來參加派對。"
+      "exZh": "有十二位客人來參加派對。",
+      "icon": "icons/w/party/guest.svg"
     },
     {
       "en": "host",
@@ -175,7 +180,8 @@
       "emoji": "🤵",
       "type": "word",
       "ex": "The host greeted everyone at the door.",
-      "exZh": "主人在門口迎接大家。"
+      "exZh": "主人在門口迎接大家。",
+      "icon": "icons/w/party/host.svg"
     },
     {
       "en": "surprise",
@@ -238,7 +244,8 @@
       "emoji": "🍽️",
       "type": "word",
       "ex": "Please put the cake on a paper plate.",
-      "exZh": "請把蛋糕放在紙盤上。"
+      "exZh": "請把蛋糕放在紙盤上。",
+      "icon": "icons/w/party/paper-plate.svg"
     },
     {
       "en": "straw",
@@ -247,7 +254,8 @@
       "emoji": "🥤",
       "type": "word",
       "ex": "Can I have a straw?",
-      "exZh": "我可以拿一根吸管嗎？"
+      "exZh": "我可以拿一根吸管嗎？",
+      "icon": "icons/w/party/straw.svg"
     },
     {
       "en": "pizza",
@@ -265,7 +273,8 @@
       "emoji": "🛍️",
       "type": "word",
       "ex": "Each guest got a party favor.",
-      "exZh": "每位客人都拿到一份派對小禮物。"
+      "exZh": "每位客人都拿到一份派對小禮物。",
+      "icon": "icons/w/party/party-favor.svg"
     },
     {
       "en": "photo booth",
@@ -274,7 +283,8 @@
       "emoji": "📸",
       "type": "word",
       "ex": "We took silly pictures in the photo booth.",
-      "exZh": "我們在拍照區拍了搞笑的照片。"
+      "exZh": "我們在拍照區拍了搞笑的照片。",
+      "icon": "icons/w/party/photo-booth.svg"
     },
     {
       "en": "fireworks",
@@ -292,7 +302,8 @@
       "emoji": "😮‍💨",
       "type": "phrase",
       "ex": "Take a deep breath and blow out the candles.",
-      "exZh": "深呼吸，把蠟燭吹熄。"
+      "exZh": "深呼吸，把蠟燭吹熄。",
+      "icon": "icons/w/party/blow-out-the-candles.svg"
     },
     {
       "en": "make a wish",
@@ -301,7 +312,8 @@
       "emoji": "🙏",
       "type": "phrase",
       "ex": "Make a wish before you blow.",
-      "exZh": "吹之前先許個願。"
+      "exZh": "吹之前先許個願。",
+      "icon": "icons/w/party/make-a-wish.svg"
     },
     {
       "en": "sing Happy Birthday",
@@ -310,7 +322,8 @@
       "emoji": "🎶",
       "type": "phrase",
       "ex": "Everyone sang Happy Birthday to her.",
-      "exZh": "大家一起為她唱生日快樂歌。"
+      "exZh": "大家一起為她唱生日快樂歌。",
+      "icon": "icons/w/party/sing-happy-birthday.svg"
     },
     {
       "en": "throw a party",
@@ -319,7 +332,8 @@
       "emoji": "🏠",
       "type": "phrase",
       "ex": "My parents will throw a party for me.",
-      "exZh": "我爸媽要為我辦一場派對。"
+      "exZh": "我爸媽要為我辦一場派對。",
+      "icon": "icons/w/party/throw-a-party.svg"
     },
     {
       "en": "open a present",
@@ -328,7 +342,8 @@
       "emoji": "📦",
       "type": "phrase",
       "ex": "May I open this present now?",
-      "exZh": "我現在可以拆這個禮物嗎？"
+      "exZh": "我現在可以拆這個禮物嗎？",
+      "icon": "icons/w/party/open-a-present.svg"
     },
     {
       "en": "cut the cake",
@@ -337,7 +352,8 @@
       "emoji": "🔪",
       "type": "phrase",
       "ex": "Dad will cut the cake for us.",
-      "exZh": "爸爸會幫我們切蛋糕。"
+      "exZh": "爸爸會幫我們切蛋糕。",
+      "icon": "icons/w/party/cut-the-cake.svg"
     },
     {
       "en": "have a blast",

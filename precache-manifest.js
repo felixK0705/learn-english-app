@@ -1,5 +1,5 @@
 // 自動產生，請勿手動編輯（node tools/build-index.mjs）
-self.CACHE_VERSION = "bc029eaef3";
+self.CACHE_VERSION = "86825fb9ef";
 self.PRECACHE = [
  "./",
  "index.html",

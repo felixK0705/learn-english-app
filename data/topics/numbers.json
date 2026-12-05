@@ -152,7 +152,8 @@
       "emoji": "💯",
       "type": "word",
       "ex": "A hundred people came to the party.",
-      "exZh": "有一百個人來參加派對。"
+      "exZh": "有一百個人來參加派對。",
+      "icon": "icons/w/numbers/hundred.svg"
     },
     {
       "en": "thousand",

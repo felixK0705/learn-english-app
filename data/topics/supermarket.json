@@ -13,7 +13,8 @@
       "emoji": "🏬",
       "type": "word",
       "ex": "I buy groceries at the supermarket.",
-      "exZh": "我在超市買日用雜貨。"
+      "exZh": "我在超市買日用雜貨。",
+      "icon": "icons/w/supermarket/supermarket.svg"
     },
     {
       "en": "convenience store",
@@ -40,7 +41,8 @@
       "emoji": "🧺",
       "type": "word",
       "ex": "I only need a small basket.",
-      "exZh": "我只需要一個小籃子。"
+      "exZh": "我只需要一個小籃子。",
+      "icon": "icons/w/supermarket/basket.svg"
     },
     {
       "en": "aisle",
@@ -49,7 +51,8 @@
       "emoji": "🚶‍♂️",
       "type": "word",
       "ex": "Milk is in aisle five.",
-      "exZh": "牛奶在第五走道。"
+      "exZh": "牛奶在第五走道。",
+      "icon": "icons/w/supermarket/aisle.svg"
     },
     {
       "en": "shelf",
@@ -58,7 +61,8 @@
       "emoji": "🗄️",
       "type": "word",
       "ex": "The cookies are on the top shelf.",
-      "exZh": "餅乾在最上層的貨架。"
+      "exZh": "餅乾在最上層的貨架。",
+      "icon": "icons/w/supermarket/shelf.svg"
     },
     {
       "en": "cashier",
@@ -67,7 +71,8 @@
       "emoji": "🧑‍💼",
       "type": "word",
       "ex": "The cashier gave me a bag.",
-      "exZh": "收銀員給了我一個袋子。"
+      "exZh": "收銀員給了我一個袋子。",
+      "icon": "icons/w/supermarket/cashier.svg"
     },
     {
       "en": "receipt",
@@ -85,7 +90,8 @@
       "emoji": "💰",
       "type": "word",
       "ex": "There is a long line at the checkout.",
-      "exZh": "結帳櫃台大排長龍。"
+      "exZh": "結帳櫃台大排長龍。",
+      "icon": "icons/w/supermarket/checkout.svg"
     },
     {
       "en": "price",
@@ -103,7 +109,8 @@
       "emoji": "💸",
       "type": "word",
       "ex": "Students get a ten percent discount.",
-      "exZh": "學生可享九折優惠。"
+      "exZh": "學生可享九折優惠。",
+      "icon": "icons/w/supermarket/discount.svg"
     },
     {
       "en": "coupon",
@@ -112,7 +119,8 @@
       "emoji": "🎟️",
       "type": "word",
       "ex": "I have a coupon for this soap.",
-      "exZh": "我有這款肥皂的優惠券。"
+      "exZh": "我有這款肥皂的優惠券。",
+      "icon": "icons/w/supermarket/coupon.svg"
     },
     {
       "en": "expiration date",
@@ -121,7 +129,8 @@
       "emoji": "📅",
       "type": "word",
       "ex": "Check the expiration date on the milk.",
-      "exZh": "檢查一下牛奶的有效期限。"
+      "exZh": "檢查一下牛奶的有效期限。",
+      "icon": "icons/w/supermarket/expiration-date.svg"
     },
     {
       "en": "milk",
@@ -130,7 +139,8 @@
       "emoji": "🥛",
       "type": "word",
       "ex": "We need two bottles of milk.",
-      "exZh": "我們需要兩瓶牛奶。"
+      "exZh": "我們需要兩瓶牛奶。",
+      "icon": "icons/w/supermarket/milk.svg"
     },
     {
       "en": "bread",
@@ -166,7 +176,8 @@
       "emoji": "🍜",
       "type": "word",
       "ex": "He eats instant noodles late at night.",
-      "exZh": "他深夜會吃泡麵。"
+      "exZh": "他深夜會吃泡麵。",
+      "icon": "icons/w/supermarket/instant-noodles.svg"
     },
     {
       "en": "snack",
@@ -175,7 +186,8 @@
       "emoji": "🍿",
       "type": "word",
       "ex": "Kids love sweet snacks.",
-      "exZh": "小孩子愛吃甜的零食。"
+      "exZh": "小孩子愛吃甜的零食。",
+      "icon": "icons/w/supermarket/snack.svg"
     },
     {
       "en": "juice",
@@ -193,7 +205,8 @@
       "emoji": "💧",
       "type": "word",
       "ex": "Do you sell bottled water?",
-      "exZh": "你們有賣瓶裝水嗎？"
+      "exZh": "你們有賣瓶裝水嗎？",
+      "icon": "icons/w/supermarket/bottled-water.svg"
     },
     {
       "en": "yogurt",
@@ -202,7 +215,8 @@
       "emoji": "🥣",
       "type": "word",
       "ex": "I have yogurt for breakfast.",
-      "exZh": "我早餐吃優格。"
+      "exZh": "我早餐吃優格。",
+      "icon": "icons/w/supermarket/yogurt.svg"
     },
     {
       "en": "vegetable",
@@ -247,7 +261,8 @@
       "emoji": "🧴",
       "type": "word",
       "ex": "We ran out of shampoo.",
-      "exZh": "我們洗髮精用完了。"
+      "exZh": "我們洗髮精用完了。",
+      "icon": "icons/w/supermarket/shampoo.svg"
     },
     {
       "en": "toothpaste",
@@ -256,7 +271,8 @@
       "emoji": "🪥",
       "type": "word",
       "ex": "Can you pick up some toothpaste?",
-      "exZh": "你可以順便買牙膏嗎？"
+      "exZh": "你可以順便買牙膏嗎？",
+      "icon": "icons/w/supermarket/toothpaste.svg"
     },
     {
       "en": "toilet paper",
@@ -274,7 +290,8 @@
       "emoji": "🧼",
       "type": "word",
       "ex": "This detergent smells like lemon.",
-      "exZh": "這款洗衣精有檸檬香味。"
+      "exZh": "這款洗衣精有檸檬香味。",
+      "icon": "icons/w/supermarket/detergent.svg"
     },
     {
       "en": "buy one get one free",
@@ -283,7 +300,8 @@
       "emoji": "🎁",
       "type": "phrase",
       "ex": "It's buy one get one free today.",
-      "exZh": "今天買一送一。"
+      "exZh": "今天買一送一。",
+      "icon": "icons/w/supermarket/buy-one-get-one-free.svg"
     },
     {
       "en": "on sale",
@@ -292,7 +310,8 @@
       "emoji": "🔖",
       "type": "phrase",
       "ex": "These shoes are on sale.",
-      "exZh": "這些鞋子正在特價。"
+      "exZh": "這些鞋子正在特價。",
+      "icon": "icons/w/supermarket/on-sale.svg"
     },
     {
       "en": "pay by card",
@@ -310,7 +329,8 @@
       "emoji": "🧍",
       "type": "phrase",
       "ex": "Please stand in line at the register.",
-      "exZh": "請在收銀台排隊。"
+      "exZh": "請在收銀台排隊。",
+      "icon": "icons/w/supermarket/stand-in-line.svg"
     },
     {
       "en": "run out of",
@@ -328,7 +348,8 @@
       "emoji": "🔥",
       "type": "phrase",
       "ex": "Can you heat up this lunch box?",
-      "exZh": "你可以幫我加熱這個便當嗎？"
+      "exZh": "你可以幫我加熱這個便當嗎？",
+      "icon": "icons/w/supermarket/heat-up.svg"
     },
     {
       "en": "pick up",
@@ -337,7 +358,8 @@
       "emoji": "🛍️",
       "type": "phrase",
       "ex": "I'll pick up some fruit on the way.",
-      "exZh": "我會順路買些水果。"
+      "exZh": "我會順路買些水果。",
+      "icon": "icons/w/supermarket/pick-up.svg"
     }
   ],
   "sentences": [

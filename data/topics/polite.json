@@ -77,7 +77,7 @@
       "en": "no problem",
       "kk": "",
       "zh": "沒問題；沒關係",
-      "emoji": "👌",
+      "emoji": "🆗",
       "type": "phrase",
       "ex": "No problem. I can wait.",
       "exZh": "沒問題，我可以等。"
@@ -95,7 +95,7 @@
       "en": "of course",
       "kk": "",
       "zh": "當然",
-      "emoji": "✅",
+      "emoji": "🙆",
       "type": "phrase",
       "ex": "Of course you can come.",
       "exZh": "當然你可以來。"
@@ -104,7 +104,7 @@
       "en": "sure",
       "kk": "ʃʊr",
       "zh": "當然；好的",
-      "emoji": "🙆",
+      "emoji": "👌",
       "type": "word",
       "ex": "Sure, I'd love to.",
       "exZh": "當然，我很樂意。"
@@ -122,7 +122,7 @@
       "en": "certainly",
       "kk": "ˋsɝtn̩lɪ",
       "zh": "當然；一定",
-      "emoji": "💯",
+      "emoji": "👍",
       "type": "word",
       "ex": "Certainly, sir.",
       "exZh": "當然，先生。"

@@ -87,7 +87,8 @@
       "emoji": "🔌",
       "type": "word",
       "ex": "Do you have a phone charger?",
-      "exZh": "你有手機充電器嗎？"
+      "exZh": "你有手機充電器嗎？",
+      "icon": "icons/w/telephone/charger.svg"
     },
     {
       "en": "signal",
