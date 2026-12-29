@@ -4,5 +4,7 @@ const name = e => [...e].map(c => c.codePointAt(0).toString(16).toUpperCase().pa
 export const emoSrc = e => { if (e && e.startsWith('icons/')) return e; const n = e && name(e); return n && EMOJI.has(n) ? `icons/e/${n}.svg` : null; };
 export function emo(e, cls = '') {
   const s = emoSrc(e);
-  return s ? `<img class="emo ${cls}" src="${s}" alt="" data-e="${e.startsWith('icons/') ? '' : e}" draggable="false" loading="lazy" onerror="this.replaceWith(this.dataset.e)">` : (e || '');
+  return s ? `<img class="emo ${cls}" src="${s}" alt="" data-e="${e.startsWith('icons/') ? '' : e}" draggable="false" loading="lazy">` : (e || '');
 }
+// 圖片載入失敗時改顯示原本的 emoji（CSP 不允許寫在標籤上的 onerror，所以集中在這裡處理）
+document.addEventListener('error', e => { const t = e.target; if (t instanceof HTMLImageElement && t.classList.contains('emo')) t.replaceWith(t.dataset.e || ''); }, true);
