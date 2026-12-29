@@ -13,10 +13,50 @@ const defaults = () => ({
   xp: 0,
 });
 
+// 匯入檔與 localStorage 都不可信：只留下認得的欄位，型別或範圍不對的一律丟掉
+const isObj = v => !!v && typeof v === 'object' && !Array.isArray(v);
+const num = (v, min, max) => typeof v === 'number' && Number.isFinite(v) && v >= min && v <= max;
+const int = (v, min, max) => num(v, min, max) && Number.isInteger(v);
+const pick = (v, ok, fallback) => (ok(v) ? v : fallback);
+const MAX_TIME = 8.64e15;
+function entries(o, okKey, clean) {
+  const out = {};
+  if (isObj(o)) for (const [k, v] of Object.entries(o)) {
+    if (k === '__proto__' || !okKey(k)) continue;
+    const c = clean(v);
+    if (c !== undefined) out[k] = c;
+  }
+  return out;
+}
+const isWordKey = k => k.length <= 200 && k.includes('|');
+const isTopicId = k => typeof k === 'string' && /^[a-z0-9-]{1,60}$/.test(k);
+export function sanitize(raw) {
+  const d = defaults(), r = isObj(raw) ? raw : {}, s = isObj(r.settings) ? r.settings : {};
+  const bool = v => typeof v === 'boolean';
+  const out = {
+    settings: {
+      rate: pick(s.rate, v => num(v, 0.5, 1.3), d.settings.rate),
+      accent: pick(s.accent, v => ['en-US', 'en-GB', 'en-AU'].includes(v), d.settings.accent),
+      voice: pick(s.voice, v => typeof v === 'string' && v.length <= 300, d.settings.voice),
+      engine: pick(s.engine, v => ['auto', 'device', 'online'].includes(v), d.settings.engine),
+      showKK: pick(s.showKK, bool, d.settings.showKK),
+      showZh: pick(s.showZh, bool, d.settings.showZh),
+      goal: pick(s.goal, v => int(v, 1, 500), d.settings.goal),
+    },
+    fav: entries(r.fav, isWordKey, v => (v ? true : undefined)),
+    srs: entries(r.srs, isWordKey, v => (isObj(v) && int(v.box, 0, INTERVALS.length - 1) && num(v.due, 0, MAX_TIME) ? { box: v.box, due: v.due } : undefined)),
+    seen: entries(r.seen, isWordKey, v => (num(v, 0, MAX_TIME) ? v : undefined)),
+    quiz: entries(r.quiz, isTopicId, v => (isObj(v) && num(v.best, 0, 100) && int(v.plays, 0, 1e9) ? { best: v.best, plays: v.plays } : undefined)),
+    days: entries(r.days, k => /^\d{4}-\d{2}-\d{2}$/.test(k), v => (int(v, 0, 1e9) ? v : undefined)),
+    xp: pick(r.xp, v => int(v, 0, 1e12), 0),
+  };
+  if (isTopicId(r.last)) out.last = r.last;
+  return out;
+}
+
 let state;
-try { state = Object.assign(defaults(), JSON.parse(localStorage.getItem(KEY) || '{}')); }
+try { state = sanitize(JSON.parse(localStorage.getItem(KEY) || '{}')); }
 catch { state = defaults(); }
-state.settings = Object.assign(defaults().settings, state.settings);
 
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch {} };
 const today = () => new Date().toLocaleDateString('sv-SE');
@@ -71,6 +111,10 @@ export const store = {
   todayCount: () => state.days[today()] || 0,
 
   export: () => JSON.stringify(state),
-  import(json) { state = Object.assign(defaults(), JSON.parse(json)); save(); },
+  import(json) {
+    const raw = JSON.parse(json);
+    if (!isObj(raw) || !Object.keys(defaults()).some(k => isObj(raw[k]))) throw new Error('不是學習紀錄檔');
+    state = sanitize(raw); save();
+  },
   reset() { state = defaults(); save(); },
 };

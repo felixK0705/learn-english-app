@@ -1,0 +1,9 @@
+# 只給開發用，不部署到公開網站
+/.claude
+/tools
+/v4
+/README.md
+/data/SCHEMA.md
+/data/categories.json
+/scenes/AUTHORING.md
+/icons/topics/STYLE.md

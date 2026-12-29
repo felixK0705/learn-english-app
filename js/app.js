@@ -44,7 +44,7 @@ function renderChrome(active) {
   $('#tabbar').innerHTML = links;
   const goal = store.settings().goal || 20, today = store.todayCount();
   $('#sidecard').innerHTML = `<div class="sc-row">${icon('flame', 'flame')}<div><b>${store.streak()} 天</b><small>連續學習</small></div></div>
-    <div class="sc-goal"><div class="sc-goal-h"><span>今日目標</span><span>${Math.min(today, goal)} / ${goal}</span></div><div class="progress"><i style="width:${Math.min(100, today / goal * 100)}%"></i></div></div>`;
+    <div class="sc-goal"><div class="sc-goal-h"><span>今日目標</span><span>${esc(Math.min(today, goal))} / ${esc(goal)}</span></div><div class="progress"><i style="width:${Math.min(100, today / goal * 100)}%"></i></div></div>`;
 }
 
 function setTop({ title, sub = '', back = false, crumb = '' }) {
@@ -136,7 +136,7 @@ async function renderHome() {
     <div class="mini-stats">
       <span class="ms">${icon('flame', 'flame')}<b>${store.streak()}</b><small>連續天數</small></span>
       <span class="ms">${icon('book-open')}<b>${store.seenCount()}</b><small>已學單字</small></span>
-      <span class="ms ms-goal"><span class="ring" style="--p:${Math.min(100, today / goal * 100)}">${icon('target')}</span><b>${Math.min(today, goal)}<i>/${goal}</i></b><small>今日目標</small></span>
+      <span class="ms ms-goal"><span class="ring" style="--p:${Math.min(100, today / goal * 100)}">${icon('target')}</span><b>${esc(Math.min(today, goal))}<i>/${esc(goal)}</i></b><small>今日目標</small></span>
     </div>
   </section>
   <section class="feature">
@@ -192,7 +192,7 @@ function topicCard(t, c) {
   const best = store.state.quiz[t.id]?.best;
   return `<a class="tcard" href="#/topic/${t.id}" style="--c:${c.color};--soft:${c.soft}">
     <span class="tcard-art">${tArt(t)}</span>
-    ${best != null ? `<em class="tcard-best" title="測驗最佳成績">${icon('trophy')}${best}</em>` : ''}
+    ${best != null ? `<em class="tcard-best" title="測驗最佳成績">${icon('trophy')}${esc(best)}</em>` : ''}
     <h4>${esc(t.title)}</h4><p>${esc(t.zh)}</p>
     <div class="tcard-foot"><span>${total} 字・${t.counts.sentences} 句</span>${pct ? `<span class="tcard-pct">${pct}%</span>` : ''}</div>
     <div class="progress sm"><i style="width:${pct}%"></i></div>
@@ -396,7 +396,7 @@ function tabQuiz(body, topic) {
     <ul class="qs-types">
       <li>${icon('image')}看圖選字</li><li>${icon('headphones')}聽音辨圖</li><li>${icon('languages')}中翻英</li><li>${icon('type')}拼字</li><li>${icon('shuffle')}句子重組</li>
     </ul>
-    ${best != null ? `<p class="best">${icon('trophy')}最佳成績 ${best} 分</p>` : ''}
+    ${best != null ? `<p class="best">${icon('trophy')}最佳成績 ${esc(best)} 分</p>` : ''}
     <button class="btn primary lg" data-start>${icon('play')}開始挑戰</button></div>`;
   body.querySelector('[data-start]').onclick = () => runQuiz(body, topic, { onDone: score => { store.recordQuiz(topic.id, score); renderChrome(currentNav); } });
 }
@@ -520,7 +520,7 @@ function renderMe() {
       </section>
       <section class="panel">
         <div class="panel-h"><h3>最近兩週</h3><small>每日學習量</small></div>
-        <div class="chart">${days.map(d => `<div class="col ${d.today ? 'today' : ''}" title="${d.n}"><span class="v">${d.n || ''}</span><i style="height:${Math.max(3, (d.n / maxN) * 100)}%"></i><small>${d.d}</small></div>`).join('')}</div>
+        <div class="chart">${days.map(d => `<div class="col ${d.today ? 'today' : ''}" title="${esc(d.n)}"><span class="v">${esc(d.n || '')}</span><i style="height:${Math.max(3, (d.n / maxN) * 100)}%"></i><small>${d.d}</small></div>`).join('')}</div>
       </section>
       <section class="panel">
         <div class="panel-h"><h3>各類別進度</h3></div>
@@ -531,7 +531,7 @@ function renderMe() {
     <div class="me-col">
       <section class="panel settings">
         <div class="panel-h"><h3>發音設定</h3></div>
-        <label class="set-row"><span>${icon('gauge')}語速</span><span class="range"><input type="range" min="0.5" max="1.3" step="0.1" value="${s.rate}" data-set="rate"><output>${s.rate}×</output></span></label>
+        <label class="set-row"><span>${icon('gauge')}語速</span><span class="range"><input type="range" min="0.5" max="1.3" step="0.1" value="${esc(s.rate)}" data-set="rate"><output>${esc(s.rate)}×</output></span></label>
         <label class="set-row"><span>${icon('languages')}口音</span>${sel('accent', [['en-US', '美式'], ['en-GB', '英式'], ['en-AU', '澳式']])}</label>
         <label class="set-row"><span>${icon('headphones')}發音來源</span>${sel('engine', [['auto', '自動（建議）'], ['device', '裝置內建語音'], ['online', '線上真人發音（需網路）']])}</label>
         <label class="set-row"><span>${icon('mic-vocal')}語音</span>${sel('voice', [['', '自動選擇'], ...englishVoices().map(v => [v.voiceURI, `${v.name} (${v.lang})`])])}</label>

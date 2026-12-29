@@ -3,15 +3,16 @@
 <div id="g" style="display:grid;grid-template-columns:repeat(auto-fill,150px);gap:10px"></div>
 <script type="module">
 import { emo } from './js/emoji.js';
-const ids = (new URLSearchParams(location.search).get('t') || 'kitchen').split(',');
+import { esc } from './js/util.js';
+const ids = (new URLSearchParams(location.search).get('t') || 'kitchen').split(',').filter(id => /^[a-z0-9-]+$/.test(id)); // 網址參數不可信，只收主題代號
 let html = '';
 for (const id of ids) {
   const t = await (await fetch(`data/topics/${id}.json?` + Date.now())).json();
-  html += `<h2 style="grid-column:1/-1;margin:8px 0 0">${id}</h2>`;
+  html += `<h2 style="grid-column:1/-1;margin:8px 0 0">${esc(id)}</h2>`;
   t.words.forEach((w, i) => html += `<div style="background:#fff;border-radius:18px;padding:10px;text-align:center">
     <div style="font-size:64px;line-height:1.1">${emo(w.icon || w.emoji)}</div>
     <div style="font-size:30px;line-height:1">${emo(w.icon || w.emoji)}</div>
-    <b>${i} ${w.en}</b><div>${w.zh}</div>${w.icon ? '<small style="color:#c55">custom</small>' : ''}</div>`);
+    <b>${i} ${esc(w.en)}</b><div>${esc(w.zh)}</div>${w.icon ? '<small style="color:#c55">custom</small>' : ''}</div>`);
 }
 document.getElementById('g').innerHTML = html;
 </script>
