@@ -6,7 +6,6 @@
   "title": "Family",              // 英文標題
   "zh": "家庭",                    // 中文標題（繁體）
   "emoji": "👨‍👩‍👧",                // 主題代表 emoji
-  "backdrop": "home",             // 情境背景，見下方清單
   "intro": "認識家人的稱呼，介紹自己的家庭。",
   "words": [
     { "en": "grandfather", "kk": "ˋgrændˏfɑðɚ", "zh": "祖父；外祖父", "emoji": "👴", "type": "word",
@@ -28,8 +27,6 @@
 
 - `type`: `word`（單字）或 `phrase`（片語）
 - `kk`: KK 音標（不含方括號，用 ˋ 表主重音、ˏ 表次重音）；片語可留空
-- `backdrop` 可用值：home, kitchen, bedroom, bathroom, classroom, city, street, shop,
-  restaurant, park, farm, zoo, sea, forest, sky, space, night, hospital, airport,
-  stadium, party, office, garden, snow, music
+- `scene`（必填）：情境插畫與每個單字的位置，格式見 `scenes/AUTHORING.md`
 
 新增主題後執行 `node tools/build-index.mjs` 更新索引與離線快取清單。

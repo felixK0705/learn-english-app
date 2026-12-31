@@ -33,10 +33,13 @@ index.html, manifest.webmanifest, sw.js   PWA 外殼與 Service Worker
 css/app.css                               樣式
 js/app.js        路由與各頁面          js/scene.js      情境圖排版
 js/icons.js      Lucide 圖示（內嵌）
-js/backdrops.js  情境背景 SVG 插畫     js/quiz.js       測驗
+js/quiz.js       測驗
 js/store.js      學習紀錄（localStorage） js/speech.js   語音朗讀
 data/topics/*.json  主題內容            tools/build-index.mjs  索引產生器
 ```
+
+## 測試
+`node tools/smoke.cjs`：用真的瀏覽器跑過測驗、複習、收藏、換頁、多分頁、鍵盤與離線（需要 Playwright，約半分鐘）。改完程式先跑一次再上線。
 
 ## 授權與出處
 

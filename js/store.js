@@ -54,27 +54,37 @@ export function sanitize(raw) {
   return out;
 }
 
-let state;
-try { state = sanitize(JSON.parse(localStorage.getItem(KEY) || '{}')); }
-catch { state = defaults(); }
+let state = defaults(), raw; // raw：本分頁最後一次讀寫的原始字串
+// 別的分頁存過檔就重新讀取。每次修改前都要先呼叫，否則會用舊資料蓋掉別人的紀錄
+function sync() {
+  try {
+    const now = localStorage.getItem(KEY);
+    if (now !== raw) { raw = now; state = sanitize(JSON.parse(now || '{}')); }
+  } catch {}
+}
+sync();
+addEventListener('storage', sync);
 
-const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch {} };
+const save = () => { try { const s = JSON.stringify(state); localStorage.setItem(KEY, s); raw = s; } catch {} };
 const today = () => new Date().toLocaleDateString('sv-SE');
 
 export const keyOf = (topicId, en) => `${topicId}|${en}`;
 export const store = {
   get state() { return state; },
   settings: () => state.settings,
-  setSetting(k, v) { state.settings[k] = v; save(); },
+  setSetting(k, v) { sync(); state.settings[k] = v; save(); },
 
   isFav: k => !!state.fav[k],
+  // 取消收藏會一併移出複習清單（之後測驗答錯會再加入）
   toggleFav(k) {
-    if (state.fav[k]) delete state.fav[k];
+    sync();
+    if (state.fav[k]) { delete state.fav[k]; delete state.srs[k]; }
     else { state.fav[k] = true; if (!state.srs[k]) state.srs[k] = { box: 0, due: Date.now() }; }
     save(); return !!state.fav[k];
   },
 
   markSeen(k) {
+    sync();
     if (!state.seen[k]) { state.seen[k] = Date.now(); this.activity(1); save(); }
   },
   seenCount(prefix) {
@@ -83,25 +93,26 @@ export const store = {
 
   // 測驗/複習結果：答對升級、答錯回到第 0 盒並排入複習
   grade(k, correct) {
-    if (correct && !state.srs[k]) return; // 不在複習清單、又答對的字不必排入
+    sync();
+    if (correct && !(state.srs[k]?.due <= Date.now())) return; // 不在清單，或還沒到期：答對不升級
     const s = state.srs[k] || { box: 0, due: Date.now() };
     s.box = correct ? Math.min(s.box + 1, INTERVALS.length - 1) : 0;
     s.due = Date.now() + INTERVALS[s.box] * DAY;
     state.srs[k] = s; save();
   },
-  addReview(k) { if (!state.srs[k]) { state.srs[k] = { box: 0, due: Date.now() }; save(); } },
   dueKeys() { const now = Date.now(); return Object.keys(state.srs).filter(k => state.srs[k].due <= now); },
   reviewKeys: () => Object.keys(state.srs),
   mastered: () => Object.values(state.srs).filter(s => s.box >= 4).length,
 
   recordQuiz(topicId, score) {
+    sync();
     const q = state.quiz[topicId] || { best: 0, plays: 0 };
     q.best = Math.max(q.best, score); q.plays++;
     state.quiz[topicId] = q; save();
   },
 
-  setLast(id) { state.last = id; save(); },
-  activity(n = 1) { const d = today(); state.days[d] = (state.days[d] || 0) + n; state.xp += n; save(); },
+  setLast(id) { sync(); state.last = id; save(); },
+  activity(n = 1) { sync(); const d = today(); state.days[d] = (state.days[d] || 0) + n; state.xp += n; save(); },
   streak() {
     let n = 0; const d = new Date();
     if (!state.days[today()]) d.setDate(d.getDate() - 1);

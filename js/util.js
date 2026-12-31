@@ -3,7 +3,6 @@ export const $ = (sel, root = document) => root.querySelector(sel);
 export const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 export const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 export const sample = (a, n) => shuffle(a).slice(0, n);
-export const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 let actx;
 // 簡單的答對／答錯音效

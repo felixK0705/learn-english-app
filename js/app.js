@@ -1,6 +1,6 @@
 // 情境英語圖鑑 — 主程式（hash 路由 + 各頁面）
 import { store, keyOf } from './store.js';
-import { emo } from './emoji.js';
+import { emo, wordArt, allArt } from './emoji.js';
 import { speak, stop, speechSupported, englishVoices } from './speech.js';
 import { buildScene } from './scene.js';
 import { runQuiz } from './quiz.js';
@@ -10,7 +10,7 @@ import { esc, $, $$, shuffle, beep, burst } from './util.js';
 const view = $('#view'), topbar = $('#topbar'), modal = $('#modal');
 let INDEX, SEARCH;
 const topicCache = {};
-const topicMeta = {}; // id -> { meta, cat }
+const topicMeta = Object.create(null); // 網址來的 id 會直接查這張表，不能有內建屬性； id -> { meta, cat }
 
 async function loadIndex() {
   INDEX = await (await fetch('data/index.json')).json();
@@ -55,7 +55,7 @@ function setTop({ title, sub = '', back = false, crumb = '' }) {
     <span class="chip-stat" title="連續學習天數">${icon('flame', 'flame')}${store.streak()}</span>`;
   const input = $('.tb-search input', topbar);
   input.addEventListener('keydown', e => { if (e.key === 'Enter' && input.value.trim()) location.hash = '#/search/' + encodeURIComponent(input.value.trim()); });
-  $('[data-back]', topbar)?.addEventListener('click', () => (history.length > 1 ? history.back() : (location.hash = '#/')));
+  $('[data-back]', topbar)?.addEventListener('click', () => (typeof back === 'function' ? back() : history.length > 1 ? history.back() : (location.hash = '#/')));
 }
 const kkHtml = w => store.settings().showKK && w.kk ? `<span class="kk">[${esc(w.kk)}]</span>` : '';
 const sayBtn = (text, cls = '', label = '朗讀') => `<button class="icon-btn say ${cls}" data-say="${esc(text)}" aria-label="${label}">${icon('volume-2')}</button>`;
@@ -69,7 +69,12 @@ document.addEventListener('click', e => {
   speak(b.dataset.say, { rate: b.dataset.slow ? 0.55 : undefined, alt: !!b.dataset.alt }).then(() => b.classList.remove('speaking'));
 }, true);
 
+// 用 role=button 做的卡片：Enter／空白鍵等同點擊
+document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches?.('[role=button]')) { e.preventDefault(); e.target.click(); } });
+
 // ---------- 單字詳細（桌機：置中對話框；手機：底部面板） ----------
+let closeTimer, opener; // opener：關閉後把焦點還給它
+const setInert = v => $$('.layout, .tabbar').forEach(x => (x.inert = v));
 function openWord(topicId, w, { silent = false } = {}) {
   const k = keyOf(topicId, w.en);
   store.markSeen(k);
@@ -77,9 +82,9 @@ function openWord(topicId, w, { silent = false } = {}) {
   const render = () => {
     const fav = store.isFav(k);
     modal.innerHTML = `<div class="modal-bg" data-close></div>
-    <div class="modal-card" role="dialog" aria-modal="true" aria-label="${esc(w.en)}" style="--c:${c.color};--soft:${c.soft}">
+    <div class="modal-card" role="dialog" aria-modal="true" tabindex="-1" aria-label="${esc(w.en)}" style="--c:${c.color};--soft:${c.soft}">
       <button class="icon-btn modal-x" data-close aria-label="關閉">${icon('x')}</button>
-      <div class="wd-art">${emo(w.icon || w.emoji)}</div>
+      <div class="wd-art">${wordArt(w)}</div>
       <div class="wd-head">
         <h2>${esc(w.en)}</h2>
         ${w.type === 'phrase' ? '<span class="badge">片語</span>' : ''}
@@ -91,20 +96,28 @@ function openWord(topicId, w, { silent = false } = {}) {
         <button class="btn" data-say="${esc(w.en)}" data-slow="1">${icon('snail')}慢速</button>
         <button class="btn ${fav ? 'active' : ''}" data-fav aria-pressed="${fav}">${icon(fav ? 'bookmark-check' : 'bookmark')}${fav ? '已收藏' : '收藏'}</button>
       </div>
-      ${w.ex ? `<div class="wd-ex" data-say="${esc(w.ex)}"><span class="wd-ex-label">例句</span><p class="en">${hl(w.ex, w.en)}</p><p class="zh">${esc(w.exZh || '')}</p><span class="wd-ex-ic">${icon('volume-2')}</span></div>` : ''}
+      ${w.ex ? `<div class="wd-ex" role="button" tabindex="0" data-say="${esc(w.ex)}"><span class="wd-ex-label">例句</span><p class="en">${hl(w.ex, w.en)}</p><p class="zh">${esc(w.exZh || '')}</p><span class="wd-ex-ic">${icon('volume-2')}</span></div>` : ''}
       ${m ? `<a class="wd-link" href="#/topic/${topicId}">${icon('map-pin')}${esc(m.zh)} · ${esc(m.title)}${icon('chevron-right')}</a>` : ''}
     </div>`;
   };
   render();
-  modal.hidden = false;
-  requestAnimationFrame(() => modal.classList.add('open'));
+  clearTimeout(closeTimer);
+  if (!modal.contains(document.activeElement)) opener = document.activeElement;
+  modal.hidden = false; setInert(true);
+  $('.modal-card', modal).focus();
+  modal.offsetWidth; modal.classList.add('open'); // 先讀一次版面，開啟動畫才會播放
   modal.onclick = e => {
     if (e.target.closest('[data-close]') || e.target.closest('.wd-link')) closeModal();
-    else if (e.target.closest('[data-fav]')) { store.toggleFav(k); render(); renderChrome(currentNav); }
+    else if (e.target.closest('[data-fav]')) { store.toggleFav(k); render(); $('[data-fav]', modal).focus(); renderChrome(currentNav); }
   };
   if (!silent) speak(w.en);
 }
-function closeModal() { if (modal.hidden) return; modal.classList.remove('open'); setTimeout(() => (modal.hidden = true), 220); }
+function closeModal() {
+  if (!modal.classList.contains('open')) return;
+  modal.classList.remove('open'); setInert(false);
+  if (opener?.isConnected) opener.focus({ preventScroll: true });
+  closeTimer = setTimeout(() => (modal.hidden = true), 220);
+}
 const hl = (sentence, word) => {
   const s = esc(sentence), base = word.split(' ')[0].replace(/[^a-z]/gi, '');
   return base.length < 2 ? s : s.replace(new RegExp(`\\b(${base}\\w*)`, 'i'), '<mark>$1</mark>');
@@ -113,13 +126,15 @@ const hl = (sentence, word) => {
 // ---------- 首頁 ----------
 let homeFilter = 'all';
 async function renderHome() {
+  const no = routeNo;
   setTop({ title: '情境英語圖鑑', sub: 'Picture English' });
   const t = INDEX.totals;
   const search = await loadSearch();
   const words = search.filter(r => r[4] === 'w');
-  const daily = words[(Math.floor(Date.now() / 86400000) * 7919) % words.length];
+  const daily = words[(Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 86400000) * 7919) % words.length];
   let dailyWord = null;
   if (daily) dailyWord = (await getTopic(daily[3])).words[daily[5]];
+  if (no !== routeNo) return;
   const due = store.dueKeys().length;
   const hour = new Date().getHours();
   const hello = hour < 11 ? '早安' : hour < 18 ? '午安' : '晚安';
@@ -142,7 +157,7 @@ async function renderHome() {
   <section class="feature">
     ${dailyWord ? `<article class="wotd">
       <div class="wotd-circle"></div>
-      <div class="wotd-art">${emo(dailyWord.icon || dailyWord.emoji)}</div>
+      <div class="wotd-art">${wordArt(dailyWord)}</div>
       <div class="wotd-txt">
         <span class="wotd-tag">${icon('sparkles')}今日一字</span>
         <h3>${esc(dailyWord.en)}</h3>
@@ -203,14 +218,17 @@ function topicCard(t, c) {
 let popCtl = null;
 addEventListener('scroll', () => popCtl?.place(), { passive: true });
 addEventListener('resize', () => popCtl?.place());
-document.addEventListener('click', e => { if (popCtl && !e.target.closest('#pop') && !e.target.closest('.si')) popCtl.hide(); });
+document.addEventListener('click', e => { if (popCtl && e.target.isConnected && !e.target.closest('#pop') && !e.target.closest('.si')) popCtl.hide(); });
 
 // ---------- 主題頁 ----------
 const TABS = [['scene', 'image', '情境圖'], ['words', 'list', '單字片語'], ['talk', 'messages-square', '會話'], ['quiz', 'pencil-line', '練習']];
-async function renderTopic(id, tab = 'scene') {
+async function renderTopic(id, tab) {
+  const no = routeNo;
+  if (!TABS.some(([k]) => k === tab)) tab = 'scene';
   if (!topicMeta[id]) { setTop({ title: '找不到主題', back: true }); view.innerHTML = `<div class="empty-card">${icon('compass')}<p>找不到這個主題<br><small>可能已更名或移除</small></p><a class="btn primary" href="#/">${icon('house')}回首頁</a></div>`; return; }
   const c = catOf(id), m = topicMeta[id].meta;
   const topic = await getTopic(id);
+  if (no !== routeNo) return;
   store.setLast(id);
   setTop({ title: `${esc(topic.title)} <span class="tb-zh">${esc(topic.zh)}</span>`, back: true, crumb: `<span class="crumb-ic">${cArt(c)}</span>${esc(c.zh)}` });
   const total = m.counts.words + m.counts.phrases;
@@ -220,7 +238,7 @@ async function renderTopic(id, tab = 'scene') {
     <span class="seg-meta">${icon('circle-check')}已學 ${pct}%・${m.counts.words + m.counts.phrases} 字・${m.counts.sentences} 句</span></div>
     <div id="tabbody"></div></div>`;
   const body = $('#tabbody');
-  ({ scene: tabScene, words: tabWords, talk: tabTalk, quiz: tabQuiz }[tab] || tabScene)(body, topic, c);
+  ({ scene: tabScene, words: tabWords, talk: tabTalk, quiz: tabQuiz })[tab](body, topic, c);
 }
 
 function tabScene(body, topic) {
@@ -231,7 +249,7 @@ function tabScene(body, topic) {
     ${html}
     <div class="find-bar" hidden></div>
     ${phrases.length ? `<div class="sec-head"><h3>實用片語</h3><small>點一下聽發音</small></div>
-      <div class="phrase-grid">${phrases.map(p => `<button class="phrase" data-i="${topic.words.indexOf(p)}"><span class="phrase-emoji">${emo(p.icon || p.emoji)}</span><span class="phrase-txt"><b>${esc(p.en)}</b><small>${esc(p.zh)}</small></span>${icon('volume-2', 'phrase-ic')}</button>`).join('')}</div>` : ''}
+      <div class="phrase-grid">${phrases.map(p => `<button class="phrase" data-i="${topic.words.indexOf(p)}"><span class="phrase-emoji">${wordArt(p)}</span><span class="phrase-txt"><b>${esc(p.en)}</b><small>${esc(p.zh)}</small></span>${icon('volume-2', 'phrase-ic')}</button>`).join('')}</div>` : ''}
     <div class="sec-head"><h3>情境對話</h3><a class="link" href="#/topic/${topic.id}/talk">全部 ${topic.sentences.length} 句型 ${icon('arrow-right')}</a></div>
     ${dialogueHtml(topic.dialogues[0])}`;
 
@@ -299,7 +317,7 @@ function tabScene(body, topic) {
       const r = it.getBoundingClientRect();
       if (w === finding) {
         beep(true); burst(r.left + r.width / 2, r.top + r.height / 3); store.activity(1);
-        it.classList.add('ok'); setTimeout(() => it.classList.remove('ok'), 700); setTimeout(nextFind, 900);
+        it.classList.add('ok'); setTimeout(() => it.classList.remove('ok'), 700); setTimeout(() => { if (finding === w && canvas.isConnected) nextFind(); }, 900);
       } else { beep(false); it.classList.add('shake'); setTimeout(() => it.classList.remove('shake'), 450); }
       return;
     }
@@ -335,7 +353,7 @@ function tabWords(body, topic) {
       <div class="wgrid">${list.map(({ w, i }) => {
         const k = keyOf(topic.id, w.en), fav = store.isFav(k);
         return `<div class="wcard ${store.state.seen[k] ? 'seen' : ''}" data-i="${i}" role="button" tabindex="0" aria-label="${esc(w.en)}，點擊發音">
-          <span class="wcard-art">${emo(w.icon || w.emoji)}</span>
+          <span class="wcard-art">${wordArt(w)}</span>
           <div class="wcard-txt"><b>${esc(w.en)}</b>${kkHtml(w)}${store.settings().showZh ? `<span class="zh">${esc(w.zh)}</span>` : ''}</div>
           <div class="wcard-actions">
             <button class="icon-btn sm ${fav ? 'active' : ''}" data-fav="${i}" aria-label="收藏">${icon(fav ? 'bookmark-check' : 'bookmark')}</button>
@@ -357,7 +375,6 @@ function tabWords(body, topic) {
       speak(w.en).then(() => card.classList.remove('speaking'));
     }
   };
-  body.onkeydown = e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('wcard')) { e.preventDefault(); e.target.click(); } };
 }
 
 function dialogueHtml(d) {
@@ -403,6 +420,7 @@ function tabQuiz(body, topic) {
 
 // ---------- 複習（字卡） ----------
 async function renderReview() {
+  const no = routeNo;
   setTop({ title: '複習', sub: '間隔重複記憶法' });
   const due = store.dueKeys(), all = store.reviewKeys();
   const favKeys = Object.keys(store.state.fav);
@@ -420,8 +438,9 @@ async function renderReview() {
     <div class="sec-head"><h3>我的收藏</h3><small>${favKeys.length} 個</small></div>
     <div id="favList" class="wgrid"></div></div>`;
   const favWords = await resolveKeys(favKeys);
+  if (no !== routeNo) return;
   const favList = $('#favList');
-  favList.innerHTML = favWords.map(({ w }, n) => `<div class="wcard" data-n="${n}" role="button" tabindex="0"><span class="wcard-art">${emo(w.icon || w.emoji)}</span><div class="wcard-txt"><b>${esc(w.en)}</b>${kkHtml(w)}<span class="zh">${esc(w.zh)}</span></div><div class="wcard-actions"><button class="icon-btn sm" data-more="${n}" aria-label="詳細">${icon('chevron-right')}</button></div></div>`).join('')
+  favList.innerHTML = favWords.map(({ w }, n) => `<div class="wcard" data-n="${n}" role="button" tabindex="0"><span class="wcard-art">${wordArt(w)}</span><div class="wcard-txt"><b>${esc(w.en)}</b>${kkHtml(w)}<span class="zh">${esc(w.zh)}</span></div><div class="wcard-actions"><button class="icon-btn sm" data-more="${n}" aria-label="詳細">${icon('chevron-right')}</button></div></div>`).join('')
     || `<div class="empty-card">${icon('bookmark')}<p>還沒有收藏的單字<br><small>在單字卡上按書籤圖示，或測驗答錯的字，都會加入複習清單</small></p></div>`;
   favList.onclick = e => {
     const more = e.target.closest('[data-more]'), card = e.target.closest('.wcard');
@@ -431,7 +450,8 @@ async function renderReview() {
   $('.review-modes', view).onclick = async e => {
     const b = e.target.closest('[data-go]'); if (!b || b.disabled) return;
     const keys = b.dataset.go === 'due' ? due : b.dataset.go === 'all' ? all : shuffle(Object.keys(store.state.seen)).slice(0, 20);
-    flashcards(await resolveKeys(shuffle(keys)), $('#rvZh').checked);
+    const zhFirst = $('#rvZh').checked, cards = await resolveKeys(shuffle(keys));
+    if (no === routeNo) flashcards(cards, zhFirst);
   };
 }
 async function resolveKeys(keys) {
@@ -446,7 +466,7 @@ async function resolveKeys(keys) {
 }
 function flashcards(cards, zhFirst) {
   let i = 0, right = 0;
-  setTop({ title: '字卡複習', back: true });
+  setTop({ title: '字卡複習', back: route }); // 字卡和複習頁同一個網址，重跑路由就會回到複習頁
   const show = () => {
     if (i >= cards.length) {
       store.activity(cards.length); renderChrome(currentNav);
@@ -457,8 +477,8 @@ function flashcards(cards, zhFirst) {
     view.innerHTML = `<div class="fc-wrap">
       <div class="fc-top"><span>${i + 1} / ${cards.length}</span><div class="progress"><i style="width:${(i / cards.length) * 100}%"></i></div></div>
       <div class="fc" tabindex="0" role="button" aria-label="翻面"><div class="fc-in">
-        <div class="fc-face front"><div class="fc-art">${emo(zhFirst ? '🤔' : (w.icon || w.emoji))}</div><h3>${zhFirst ? esc(w.zh) : esc(w.en)}</h3>${zhFirst ? '' : kkHtml(w)}<small class="muted">點卡片翻面</small></div>
-        <div class="fc-face back"><div class="fc-art">${emo(w.icon || w.emoji)}</div><h3>${esc(w.en)}</h3>${kkHtml(w)}<p class="fc-zh">${esc(w.zh)}</p>${w.ex ? `<p class="fc-ex">${esc(w.ex)}<br><small>${esc(w.exZh || '')}</small></p>` : ''}</div>
+        <div class="fc-face front"><div class="fc-art">${zhFirst ? emo('🤔') : wordArt(w)}</div><h3>${zhFirst ? esc(w.zh) : esc(w.en)}</h3>${zhFirst ? '' : kkHtml(w)}<small class="muted">點卡片翻面</small></div>
+        <div class="fc-face back"><div class="fc-art">${wordArt(w)}</div><h3>${esc(w.en)}</h3>${kkHtml(w)}<p class="fc-zh">${esc(w.zh)}</p>${w.ex ? `<p class="fc-ex">${esc(w.ex)}<br><small>${esc(w.exZh || '')}</small></p>` : ''}</div>
       </div></div>
       <div class="fc-btns">
         <button class="btn" data-say="${esc(w.en)}">${icon('volume-2')}發音</button>
@@ -468,7 +488,7 @@ function flashcards(cards, zhFirst) {
     const fc = $('.fc'), rb = $$('[data-r]');
     if (!zhFirst) speak(w.en);
     const flip = () => { if (fc.classList.contains('flip')) return; fc.classList.add('flip'); rb.forEach(b => (b.hidden = false)); speak(w.en); };
-    fc.onclick = flip; fc.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } };
+    fc.onclick = flip;
     $('.fc-btns').addEventListener('click', e => { const r = e.target.closest('[data-r]'); if (!r) return; const ok = r.dataset.r === '1'; store.grade(k, ok); if (ok) right++; i++; show(); });
   };
   show();
@@ -476,9 +496,11 @@ function flashcards(cards, zhFirst) {
 
 // ---------- 搜尋 ----------
 async function renderSearch(q = '') {
+  const no = routeNo;
   setTop({ title: '搜尋', sub: '英文、中文都可以' });
   view.innerHTML = `<div class="page-narrow"><label class="search-box">${icon('search')}<input id="q" type="search" placeholder="例如 apple、蘋果、How much" value="${esc(q)}" autocomplete="off" enterkeyhint="search"></label><div id="results"></div></div>`;
   const data = await loadSearch();
+  if (no !== routeNo) return;
   const input = $('#q'), res = $('#results');
   let hits = [];
   const run = () => {
@@ -488,7 +510,7 @@ async function renderSearch(q = '') {
     hits = data.filter(r => r[0].toLowerCase().includes(s) || r[1].includes(s))
       .sort((a, b) => (b[0].toLowerCase() === s) - (a[0].toLowerCase() === s) || b[0].toLowerCase().startsWith(s) - a[0].toLowerCase().startsWith(s) || a[0].length - b[0].length).slice(0, 120);
     res.innerHTML = hits.length ? `<p class="muted small">找到 ${hits.length} 筆${hits.length === 120 ? '以上' : ''}・點一下聽發音</p>` + hits.map((r, n) => `<div class="sr" data-n="${n}" role="button" tabindex="0">
-      <span class="sr-art" style="background:${catOf(r[3]).soft}">${emo(r[2])}</span>
+      <span class="sr-art" style="background:${catOf(r[3]).soft}">${emo(r[2], r[6])}</span>
       <div class="sr-txt"><b>${esc(r[0])}</b><span>${esc(r[1])}</span><small>${r[4] === 's' ? '句型' : r[4] === 'p' ? '片語' : '單字'}・${esc(topicMeta[r[3]]?.meta.zh || '')}</small></div>
       ${r[4] !== 's' ? `<button class="icon-btn sm" data-more="${n}" aria-label="詳細">${icon('chevron-right')}</button>` : `<a class="icon-btn sm" href="#/topic/${r[3]}/talk" aria-label="前往主題">${icon('chevron-right')}</a>`}
     </div>`).join('') : `<div class="empty-card">${icon('search')}<p>找不到「${esc(s)}」相關的內容</p></div>`;
@@ -496,7 +518,7 @@ async function renderSearch(q = '') {
   res.onclick = async e => {
     const more = e.target.closest('[data-more]'), row = e.target.closest('.sr');
     if (e.target.closest('a')) return;
-    if (more) { const r = hits[more.dataset.more]; openWord(r[3], (await getTopic(r[3])).words[r[5]]); return; }
+    if (more) { const r = hits[more.dataset.more], t = await getTopic(r[3]); if (no === routeNo) openWord(r[3], t.words[r[5]]); return; }
     if (row) { row.classList.add('speaking'); speak(hits[row.dataset.n][0]).then(() => row.classList.remove('speaking')); }
   };
   input.oninput = run; run();
@@ -574,8 +596,10 @@ function renderMe() {
 }
 
 // ---------- 路由 ----------
-let currentNav = 'home';
+let currentNav = 'home', routeNo = 0; // routeNo：每次換頁加一，較晚載入完的舊頁面看到號碼不同就不再畫
+const decode = s => { try { return decodeURIComponent(s); } catch { return s; } };
 async function route() {
+  const no = ++routeNo;
   stop(); closeModal();
   const [, page, a, b] = location.hash.replace(/^#/, '').split('/');
   currentNav = ['review', 'search', 'me'].includes(page) ? page : 'home';
@@ -584,24 +608,26 @@ async function route() {
   if (page === 'topic' && topicMeta[a]) { document.body.style.setProperty('--c', catOf(a).color); }
   else { document.body.style.removeProperty('--c'); }
   popCtl?.hide(); popCtl = null;
+  const keepScroll = page === 'topic' && route.lastTopic === a;
+  route.lastTopic = page === 'topic' ? a : null;
   try {
     if (page === 'topic') await renderTopic(a, b);
     else if (page === 'review') await renderReview();
-    else if (page === 'search') await renderSearch(decodeURIComponent(a || ''));
+    else if (page === 'search') await renderSearch(decode(a || ''));
     else if (page === 'me') renderMe();
     else await renderHome();
   } catch (err) {
     console.error(err);
+    if (no !== routeNo) return;
     view.innerHTML = `<div class="empty-card">${icon('circle-x')}<p>載入失敗，請檢查網路後重試<br><small>${esc(err.message)}</small></p></div>`;
   }
-  const keepScroll = page === 'topic' && route.lastTopic === a;
-  route.lastTopic = page === 'topic' ? a : null;
-  if (!keepScroll) window.scrollTo(0, 0);
+  if (!keepScroll && no === routeNo) window.scrollTo(0, 0);
 }
 
-window.addEventListener('hashchange', route);
+// 字卡中網址仍是 #/review，再點「複習」不會觸發 hashchange，要自己重跑
+document.addEventListener('click', e => { if (location.hash === '#/review' && e.target.closest('a[href="#/review"]')) route(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
-loadIndex().then(route).catch(err => { view.innerHTML = `<p class="empty">無法載入資料：${esc(err.message)}</p>`; });
+loadIndex().then(() => { window.addEventListener('hashchange', route); return route(); }).catch(err => { view.innerHTML = `<p class="empty">無法載入資料：${esc(err.message)}</p>`; });
 
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   navigator.serviceWorker.register('sw.js').then(reg => {
@@ -610,4 +636,11 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
       nw?.addEventListener('statechange', () => { if (nw.state === 'installed' && navigator.serviceWorker.controller) toast('內容已更新，重新開啟即可使用新版本'); });
     });
   }).catch(() => {});
+  // 單字插圖共約 11MB，只有安裝成 App 的人才先下載；一般瀏覽時看過的圖才會存
+  if (matchMedia('(display-mode: standalone)').matches || navigator.standalone) navigator.serviceWorker.ready.then(saveArt).catch(() => {});
+}
+async function saveArt() {
+  const todo = allArt(await loadSearch());
+  const work = async () => { for (let u; (u = todo.pop());) if (!(await caches.match(u))) await fetch(u); };
+  await Promise.all([work(), work(), work(), work()]);
 }

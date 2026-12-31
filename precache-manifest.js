@@ -1,12 +1,12 @@
 // 自動產生，請勿手動編輯（node tools/build-index.mjs）
-self.CACHE_VERSION = "b571bae254";
+self.CACHE_VERSION = "d9b9724fd5";
+self.ART_VERSION = "22655f546e";
 self.PRECACHE = [
  "./",
  "index.html",
  "manifest.webmanifest",
  "css/app.css",
  "js/app.js",
- "js/backdrops.js",
  "js/characters.js",
  "js/emoji-list.js",
  "js/emoji.js",

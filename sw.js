@@ -1,7 +1,7 @@
 // Service Worker：預先快取全部頁面與詞彙資料，離線也能學習
 importScripts('precache-manifest.js');
 const CACHE = 'ele-' + self.CACHE_VERSION;
-const RUNTIME = 'ele-runtime-2'; // 改名會讓舊的執行期快取（可能含已下架的 tools 頁面）在啟用時被清掉
+const RUNTIME = 'ele-runtime-' + self.ART_VERSION; // 單字插圖有任何變動就換名，舊圖在啟用時被清掉
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(self.PRECACHE)).then(() => self.skipWaiting()));
